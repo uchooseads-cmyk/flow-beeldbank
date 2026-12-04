@@ -2951,6 +2951,44 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "clip-niefra-cb7b1515fee0",
+      "filename": "niefra.mp4",
+      "media_type": "video",
+      "client": "Niefra",
+      "role": "Onderhoudsdeskundige",
+      "sector": "Beveiligingstechniek",
+      "source": {
+        "filename": "niefra_def_-_(9x16)_v2 (720p).mp4",
+        "sha256": "6f669c4cd1f2f7f35e215f272ef8951214af264df709b34ac81ef2ab3255fb4f"
+      },
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": 2,
+      "source_timestamps": [
+        {
+          "start_seconds": 5.56,
+          "end_seconds_exclusive": 7.56
+        }
+      ],
+      "crop_xywh": null,
+      "quality_notes": "Onderhoudsdeskundige in technische ruimte, detail tablet; oorspronkelijke beeldverhouding, zonder audio en tekstoverlay in gecontroleerde frames. Korte montage met harde cuts.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "homepage_videocard"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "cb7b1515fee01eb51d0f34aa4503f5a33cc1e0c32555ead3b8521b40fab1d87f",
+      "bytes": 639358,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/cb7b1515fee01eb51d0f34aa4503f5a33cc1e0c32555ead3b8521b40fab1d87f.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:02.414Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
