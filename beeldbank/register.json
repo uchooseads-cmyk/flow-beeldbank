@@ -5927,6 +5927,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-actie-ca826638cbfc",
+      "filename": "belisol-actie.mp4",
+      "media_type": "video",
+      "client": "Belisol",
+      "role": "Kozijnmonteur",
+      "sector": "Bouw/installatie",
+      "source": {
+        "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+        "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 528,
+      "height": 938,
+      "duration_seconds": 2.32,
+      "source_timestamps": {
+        "start_seconds": 10.72,
+        "end_seconds_exclusive": 13.04
+      },
+      "crop_xywh": [
+        118,
+        0,
+        528,
+        938
+      ],
+      "quality_notes": "Verticaal gekaderd montagefragment, zonder tekst; twee opeenvolgende camerahoeken.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "videocard",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "ca826638cbfcae63ead4e34cb0db956859a3280d6edd96c187dfedba7445556d",
+      "bytes": 471193,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/ca826638cbfcae63ead4e34cb0db956859a3280d6edd96c187dfedba7445556d.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:05.233Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
