@@ -2219,6 +2219,718 @@
         "color_adjustments": "none"
       },
       "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "asqa-advies-op-locatie-5c3636d363e0d939",
+      "filename": "asqa-advies-op-locatie.mp4",
+      "relative_path": "clips/asqa-advies-op-locatie.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "asqa_9-16_-_procesmanager_subsidies_v2_v1 (720p).mp4",
+        "sha256": "e75f49b0122a72d64cea5e71373b09d11a0ca9be30df911c4316ee9ad4ddac49",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 44.88,
+        "campaign_role": "Procesmanager subsidies"
+      },
+      "client": "ASQA",
+      "role": "Procesmanager subsidies",
+      "sector": "Subsidieadvies",
+      "width": 540,
+      "height": 960,
+      "duration_seconds": 2.64,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 7.6,
+            "end_seconds_exclusive": 10.24
+          }
+        ],
+        "start_seconds": 7.6,
+        "end_seconds_exclusive": 10.24
+      },
+      "quality_notes": "Twee shots van adviseur in gesprek op productielocatie; duidelijke gebaren, warme kleuren; ondertiteling buiten uitsnede.",
+      "homepage_card_score": 8.8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "5c3636d363e0d939f46edeb7a66f374fdb34305f134be5fe9b6fb57646067993",
+      "bytes": 471306,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          90,
+          0,
+          540,
+          960
+        ],
+        "upscaled": false,
+        "brightness_factor": null,
+        "audio_removed": true
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "clips/asqa-advies-op-locatie-5c3636d363e0d939.mp4"
+    },
+    {
+      "asset_id": "calibris-senior-advies-1a3bc2474a8ed705",
+      "filename": "calibris-senior-advies.mp4",
+      "relative_path": "clips/calibris-senior-advies.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "client": "Calibris Advies",
+      "role": "Senior adviseur",
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.28,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 7.88,
+            "end_seconds_exclusive": 10.16
+          }
+        ],
+        "start_seconds": 7.88,
+        "end_seconds_exclusive": 10.16
+      },
+      "quality_notes": "Overleg gevolgd door vriendelijke close-up senior adviseur; originele verticale compositie, geen ondertiteling in gekozen interval.",
+      "homepage_card_score": 8.7,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "1a3bc2474a8ed705279866c9370dd4b1211d0224f78168851e1db69aeaf3220e",
+      "bytes": 573756,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          1280
+        ],
+        "upscaled": false,
+        "brightness_factor": null,
+        "audio_removed": true
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "clips/calibris-senior-advies-1a3bc2474a8ed705.mp4"
+    },
+    {
+      "asset_id": "anb-team-buiten-9731bdf63926eb31",
+      "filename": "anb-team-buiten.mp4",
+      "relative_path": "clips/anb-team-buiten.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "anb_-_relatiebeheerder_samenstelpraktijk_v3_v1 (720p).mp4",
+        "sha256": "d0d0730b8391880117a94c7226430ef5fabe22a191c4623ccd3d03b5298d00a6",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 44.64,
+        "campaign_role": "Relatiebeheerder samenstelpraktijk"
+      },
+      "client": "ANB",
+      "role": null,
+      "sector": "Accountancy",
+      "width": 1280,
+      "height": 620,
+      "duration_seconds": 2.16,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 29.88,
+            "end_seconds_exclusive": 30.96
+          },
+          {
+            "start_seconds": 31.52,
+            "end_seconds_exclusive": 32.6
+          }
+        ]
+      },
+      "quality_notes": "Collega’s wandelen en lachen buiten; dynamiek en groepsvariatie. Liggende bron, geschikt voor brede cards; niet automatisch als smalle card uitsnijden.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_videocard_wide",
+        "muted_autoplay"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "9731bdf63926eb31be798f3b2460cc8b1d80443e30dd858fbb7e0ac518676d3d",
+      "bytes": 1229627,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          1280,
+          620
+        ],
+        "upscaled": false,
+        "brightness_factor": null,
+        "audio_removed": true
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "clips/anb-team-buiten-9731bdf63926eb31.mp4"
+    },
+    {
+      "asset_id": "falkom-werkplaats-portret-b3fdfb6ac4944598",
+      "filename": "falkom-werkplaats-portret.mp4",
+      "relative_path": "clips/falkom-werkplaats-portret.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.44,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 5.2,
+            "end_seconds_exclusive": 7.64
+          }
+        ],
+        "start_seconds": 5.2,
+        "end_seconds_exclusive": 7.64
+      },
+      "quality_notes": "Cinematische camerabeweging rond reparatiemonteur in werkplaats; geen tekst in geselecteerde interval. Donkere werkplaats, beweging draait van camera af.",
+      "homepage_card_score": 8.1,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "b3fdfb6ac49445981970a92036e91ec465cb9ef6f9cb923251080c04cc06cc54",
+      "bytes": 667010,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          1280
+        ],
+        "upscaled": false,
+        "brightness_factor": null,
+        "audio_removed": true
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "clips/falkom-werkplaats-portret-b3fdfb6ac4944598.mp4"
+    },
+    {
+      "asset_id": "asqa-handdruk-65aefdff98d5ff86",
+      "filename": "asqa-handdruk.webp",
+      "relative_path": "stills/asqa-handdruk.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "asqa_9-16_-_procesmanager_subsidies_v2_v1 (720p).mp4",
+        "sha256": "e75f49b0122a72d64cea5e71373b09d11a0ca9be30df911c4316ee9ad4ddac49",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 44.88,
+        "campaign_role": "Procesmanager subsidies"
+      },
+      "client": "ASQA",
+      "role": "Procesmanager subsidies",
+      "sector": "Subsidieadvies",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 6,
+        "frame_index_zero_based": 150
+      },
+      "quality_notes": "Handdruk op productielocatie; natuurlijke interactie.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "65aefdff98d5ff868db78bc1107f1d232bfd443e7c003e71181216bbfa33a964",
+      "bytes": 148902,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          1280
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.02,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/asqa-handdruk-65aefdff98d5ff86.webp"
+    },
+    {
+      "asset_id": "asqa-advies-gesprek-3c4f9401d97d094c",
+      "filename": "asqa-advies-gesprek.webp",
+      "relative_path": "stills/asqa-advies-gesprek.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "asqa_9-16_-_procesmanager_subsidies_v2_v1 (720p).mp4",
+        "sha256": "e75f49b0122a72d64cea5e71373b09d11a0ca9be30df911c4316ee9ad4ddac49",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 44.88,
+        "campaign_role": "Procesmanager subsidies"
+      },
+      "client": "ASQA",
+      "role": "Procesmanager subsidies",
+      "sector": "Subsidieadvies",
+      "width": 720,
+      "height": 950,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 9.72,
+        "frame_index_zero_based": 243
+      },
+      "quality_notes": "Expressief gesprek op locatie, warme achtergrond.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "3c4f9401d97d094c53ddb2cf0fdd092c93944301301876b4a14983bde1acdfa2",
+      "bytes": 72544,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          950
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.02,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/asqa-advies-gesprek-3c4f9401d97d094c.webp"
+    },
+    {
+      "asset_id": "calibris-senior-portret-2a31c88e8aa29fc9",
+      "filename": "calibris-senior-portret.webp",
+      "relative_path": "stills/calibris-senior-portret.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "client": "Calibris Advies",
+      "role": "Senior adviseur",
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 9.8,
+        "frame_index_zero_based": 245
+      },
+      "quality_notes": "Ongedwongen glimlach in vergaderruimte.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "2a31c88e8aa29fc92fbb82a337ec7be532f51b334442039a203436a1a0f802b8",
+      "bytes": 80124,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          1280
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.03,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/calibris-senior-portret-2a31c88e8aa29fc9.webp"
+    },
+    {
+      "asset_id": "calibris-whiteboard-b5ad5186a3a31a62",
+      "filename": "calibris-whiteboard.webp",
+      "relative_path": "stills/calibris-whiteboard.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "client": "Calibris Advies",
+      "role": null,
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "width": 720,
+      "height": 950,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 17.68,
+        "frame_index_zero_based": 442
+      },
+      "quality_notes": "Actieve uitleg bij whiteboard; andere professional dan senior adviseur.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "b5ad5186a3a31a62a47c9985d7e6da00e7c96ddb534eb67d0fc3a90f4d8ff9fd",
+      "bytes": 54530,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          950
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.04,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/calibris-whiteboard-b5ad5186a3a31a62.webp"
+    },
+    {
+      "asset_id": "anb-collegiaal-overleg-2f5b742855286cf2",
+      "filename": "anb-collegiaal-overleg.webp",
+      "relative_path": "stills/anb-collegiaal-overleg.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "anb_-_relatiebeheerder_samenstelpraktijk_v3_v1 (720p).mp4",
+        "sha256": "d0d0730b8391880117a94c7226430ef5fabe22a191c4623ccd3d03b5298d00a6",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 44.64,
+        "campaign_role": "Relatiebeheerder samenstelpraktijk"
+      },
+      "client": "ANB",
+      "role": "Relatiebeheerder samenstelpraktijk",
+      "sector": "Accountancy",
+      "width": 1280,
+      "height": 620,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 20,
+        "frame_index_zero_based": 500
+      },
+      "quality_notes": "Twee collega’s overleggen aan tafel, duidelijke werkcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "2f5b742855286cf205bc5ae76078723b9ad0f0afd78f1d9ae324af73520b90e2",
+      "bytes": 72214,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          1280,
+          620
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.01,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/anb-collegiaal-overleg-2f5b742855286cf2.webp"
+    },
+    {
+      "asset_id": "anb-team-wandeling-56f30dbf205a860c",
+      "filename": "anb-team-wandeling.webp",
+      "relative_path": "stills/anb-team-wandeling.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "anb_-_relatiebeheerder_samenstelpraktijk_v3_v1 (720p).mp4",
+        "sha256": "d0d0730b8391880117a94c7226430ef5fabe22a191c4623ccd3d03b5298d00a6",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 44.64,
+        "campaign_role": "Relatiebeheerder samenstelpraktijk"
+      },
+      "client": "ANB",
+      "role": null,
+      "sector": "Accountancy",
+      "width": 1280,
+      "height": 620,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 32,
+        "frame_index_zero_based": 800
+      },
+      "quality_notes": "Collega’s in buitenomgeving, gevarieerd groepsbeeld.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "56f30dbf205a860c0526bd10050540ea4a6da27763bc28ce8e2049b6edd75271",
+      "bytes": 174958,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          1280,
+          620
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.01,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/anb-team-wandeling-56f30dbf205a860c.webp"
+    },
+    {
+      "asset_id": "falkom-technisch-overleg-00cc44316173c9ff",
+      "filename": "falkom-technisch-overleg.webp",
+      "relative_path": "stills/falkom-technisch-overleg.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "width": 720,
+      "height": 930,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 19.8,
+        "frame_index_zero_based": 495
+      },
+      "quality_notes": "Twee medewerkers kijken naar techniek in werkplaats, donkere bron licht opgehaald.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "00cc44316173c9ff3e6341b9f42ee3daac300bdd2613e4666865b6140baf26fd",
+      "bytes": 83124,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          930
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.12,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/falkom-technisch-overleg-00cc44316173c9ff.webp"
+    },
+    {
+      "asset_id": "falkom-vrachtwagen-9893124e77e32739",
+      "filename": "falkom-vrachtwagen.webp",
+      "relative_path": "stills/falkom-vrachtwagen.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "width": 720,
+      "height": 930,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 28,
+        "frame_index_zero_based": 700
+      },
+      "quality_notes": "Reparatiemonteur naast vrachtwagen; duidelijke sectorcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "9893124e77e32739cc50620841338a84d1f4021aa8c0c77b3937ff04d974bc0f",
+      "bytes": 93374,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          930
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.03,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/falkom-vrachtwagen-9893124e77e32739.webp"
+    },
+    {
+      "asset_id": "civil-support-buitenoverleg-ac07a3a5e8f65cd2",
+      "filename": "civil-support-buitenoverleg.webp",
+      "relative_path": "stills/civil-support-buitenoverleg.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "civil_support_-_1080x1080_-_bas_-_v1_v1 (720p).mp4",
+        "sha256": "1f77cab421bada61e89760a3ae11d20d7a39bfff70f1d962b78a7c79c87be03d",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 37,
+        "campaign_role": null
+      },
+      "client": "Civil Support",
+      "role": null,
+      "sector": "Civiele techniek / openbare ruimte",
+      "width": 720,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 18.4,
+        "frame_index_zero_based": 460
+      },
+      "quality_notes": "Twee medewerkers overleggen buiten; herkenbare werkcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "ac07a3a5e8f65cd2b7530a472deb4624a09c50eb3e8c2240377af6ebc1e8d579",
+      "bytes": 77110,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          600
+        ],
+        "upscaled": false,
+        "brightness_factor": 1,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/civil-support-buitenoverleg-ac07a3a5e8f65cd2.webp"
+    },
+    {
+      "asset_id": "civil-support-portret-3c33afb71564a70f",
+      "filename": "civil-support-portret.webp",
+      "relative_path": "stills/civil-support-portret.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "civil_support_-_1080x1080_-_bas_-_v1_v1 (720p).mp4",
+        "sha256": "1f77cab421bada61e89760a3ae11d20d7a39bfff70f1d962b78a7c79c87be03d",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 37,
+        "campaign_role": null
+      },
+      "client": "Civil Support",
+      "role": null,
+      "sector": "Civiele techniek / openbare ruimte",
+      "width": 720,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 31.6,
+        "frame_index_zero_based": 790
+      },
+      "quality_notes": "Ontspannen portret met gevouwen armen, tekstvrij.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "3c33afb71564a70f801ebced77572f77a315d2626a011b2490e6ca16eb55cc9c",
+      "bytes": 81200,
+      "status": "pending_rights_and_blob_upload",
+      "processing": {
+        "crop_xywh": [
+          0,
+          0,
+          720,
+          720
+        ],
+        "upscaled": false,
+        "brightness_factor": 1.01,
+        "audio_removed": false
+      },
+      "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
+      "proposed_blob_path": "stills/civil-support-portret-3c33afb71564a70f.webp"
     }
   ],
   "pending_batches": [
