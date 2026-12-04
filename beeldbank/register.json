@@ -3199,6 +3199,44 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-248185e36d49e18d4607b326",
+      "filename": "techniko-portret.mp4",
+      "media_type": "video",
+      "client": "Techniko",
+      "role": "Calculator W+E",
+      "sector": "Installatietechniek",
+      "source": {
+        "filename": "9-16_techniko_-_video_jens_v2_v1 (720p).mp4",
+        "sha256": "72ca3ee8878d30f0a828bd2bb1e72c795d0e692bd0593bd25a67644f4edcf366",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.2,
+      "source_timestamps": {
+        "start_seconds": 26.84,
+        "end_seconds_exclusive": 29.04
+      },
+      "crop_xywh": null,
+      "quality_notes": "Warme interieurtonen, rustige natuurlijke glimlach; beperkte beweging, goed voor gedempte autoplay.",
+      "homepage_card_score": 7.8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "recruitment_case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "248185e36d49e18d4607b326b8d557f082fb97d6f4cb3a87b708a4582a0dcf4c",
+      "bytes": 384374,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/248185e36d49e18d4607b326b8d557f082fb97d6f4cb3a87b708a4582a0dcf4c.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:26.507Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
