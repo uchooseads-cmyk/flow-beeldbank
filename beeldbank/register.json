@@ -7383,6 +7383,54 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "helios-directeur-in-beweging-9ea40daa90da",
+      "filename": "helios-directeur-in-beweging.mp4",
+      "media_type": "video",
+      "client": "Helios",
+      "role": "Directeur",
+      "sector": "Zorg",
+      "source": {
+        "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+        "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 1271
+      },
+      "width": 522,
+      "height": 928,
+      "duration_seconds": 2.16,
+      "source_timestamps": {
+        "start_frame": 412,
+        "end_frame_exclusive": 466,
+        "start_seconds": 16.48,
+        "end_seconds_exclusive": 18.64
+      },
+      "crop_xywh": [
+        140,
+        0,
+        522,
+        928
+      ],
+      "quality_notes": "Directeur in lichte behandelomgeving; vriendelijke interactie en natuurlijke lach, vloeiende beweging.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "videocard",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9ea40daa90dabe11d5c368fe8cce8d073cbfff1098b66929b2af1aae07d995ff",
+      "bytes": 540816,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/9ea40daa90dabe11d5c368fe8cce8d073cbfff1098b66929b2af1aae07d995ff.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:59.563Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
