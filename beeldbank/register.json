@@ -2684,6 +2684,48 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "ofn-trein-portret-clip-6b6216893cfb",
+      "filename": "ofn-trein-portret-clip.mp4",
+      "media_type": "video",
+      "client": "OFN",
+      "role": null,
+      "sector": null,
+      "source": {
+        "filename": "ofn_v1 (720p).mp4",
+        "width": 720,
+        "height": 720,
+        "fps": 24,
+        "sha256": "c43878a46a256fe9c461cf5f6e492d9cd740642116e97ae8d579f662b0b77bb9"
+      },
+      "width": 720,
+      "height": 720,
+      "duration_seconds": 2.083333,
+      "source_timestamps": {
+        "start_seconds": 0,
+        "end_seconds_exclusive": 2.083333,
+        "start_frame": 0,
+        "end_frame_exclusive": 50
+      },
+      "crop_xywh": null,
+      "quality_notes": "Sprekende medewerker met gebaren, trein beweegt achter hem; blauw-geel contrast; tekstvrij, vierkant.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "6b6216893cfb59c87df97c2424a89e560e96cc8a10dfb44993adffdd905a89ed",
+      "bytes": 303718,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/6b6216893cfb59c87df97c2424a89e560e96cc8a10dfb44993adffdd905a89ed.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:36.721Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
