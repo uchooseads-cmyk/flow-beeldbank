@@ -2067,6 +2067,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "beentjes-machinist-actie-clip-1962cec3661c",
+      "filename": "beentjes-machinist-actie.mp4",
+      "media_type": "video",
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "c3ee73c89d173169e60ac7c3ebe40bf92022b0dd5e8501668fe78f10e727f4d7"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.52,
+      "source_timestamps": {
+        "start_seconds": 31,
+        "end_seconds_exclusive": 32.52
+      },
+      "crop_xywh": null,
+      "quality_notes": "Dynamische machinebediening; wide naar close, heldere orange/blue contrasten; kort voor zelfstandige loop.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "1962cec3661c4ea590c8fba0ffffd75fb7fdaa68c4d9d2700a1706b3927d220b",
+      "bytes": 645296,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/1962cec3661c4ea590c8fba0ffffd75fb7fdaa68c4d9d2700a1706b3927d220b.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:44.875Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
