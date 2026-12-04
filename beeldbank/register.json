@@ -7859,6 +7859,45 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "van-den-brug-service-desk-still-0725-bf1557518297",
+      "filename": "van-den-brug-service-desk-still-0725.webp",
+      "media_type": "image",
+      "client": "Van den Brug",
+      "role": "Serviceadviseur",
+      "sector": "Automotive",
+      "source": {
+        "filename": "van_den_brug_-_9-16_-_service_adviseur_2_v5_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "1862f87f5813f14eeffefc06b6b0693a3dad9026047a2ad489efc1512dabe1e1"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 29
+      },
+      "crop_xywh": null,
+      "quality_notes": "Serviceadviseur aan een tafel in showroom; authentieke werksetting zonder zichtbare ondertiteling op dit frame.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "employer_branding"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "bf1557518297a3533329f3083a23d969a6b33326bcb7df431a3ca34eca97750d",
+      "bytes": 74130,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/bf1557518297a3533329f3083a23d969a6b33326bcb7df431a3ca34eca97750d.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:55:05.828Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
