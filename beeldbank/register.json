@@ -1855,6 +1855,45 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "schuts-team-overleg-still-71fcc7b7b0b5",
+      "filename": "schuts-team-overleg.webp",
+      "media_type": "image",
+      "client": "Schuts Installatietechniek",
+      "role": null,
+      "sector": "Installatietechniek",
+      "source": {
+        "filename": "werken_bij_schuts_def_16-9_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "79dd916afc10dcb859548cc186d1386c2327a260aae26b08fa9202546ece94d6"
+      },
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 6.2
+      },
+      "crop_xywh": null,
+      "quality_notes": "Team rond technische tekeningen; natuurlijke samenwerking, horizontaal.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "team",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "71fcc7b7b0b555a50d248367c58078e08415e614d5b6fae2fa9fbdf6bc92b39a",
+      "bytes": 140968,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/71fcc7b7b0b555a50d248367c58078e08415e614d5b6fae2fa9fbdf6bc92b39a.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:27.196Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
