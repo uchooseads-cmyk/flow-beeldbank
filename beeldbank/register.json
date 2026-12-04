@@ -7067,6 +7067,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "hupkes-wijma-vakman-b548528adcf5",
+      "filename": "hupkes-wijma-vakman.webp",
+      "media_type": "image",
+      "client": "Hupkes Wijma",
+      "role": null,
+      "sector": "Houtbouw",
+      "source": {
+        "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+        "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 956
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 788,
+        "seconds": 31.52
+      },
+      "crop_xywh": null,
+      "quality_notes": "Scherp en toegankelijk portret met helm; ondertiteling afwezig.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "b548528adcf5e434c4cd227e19565f69015e51c39d8350de0e9715232853fca3",
+      "bytes": 115870,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/b548528adcf5e434c4cd227e19565f69015e51c39d8350de0e9715232853fca3.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:30.759Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
