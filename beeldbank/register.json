@@ -6929,6 +6929,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "hupkes-wijma-balkdragen-982f85b7351c",
+      "filename": "hupkes-wijma-balkdragen.webp",
+      "media_type": "image",
+      "client": "Hupkes Wijma",
+      "role": null,
+      "sector": "Houtbouw",
+      "source": {
+        "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+        "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 956
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 110,
+        "seconds": 4.4
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Houten balk over schouder; werk in uitvoering en bouwcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "actie",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "982f85b7351c66d15175ce65057c8591b540a55da81fbd433f7efa0a3bef1c0a",
+      "bytes": 57464,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/982f85b7351c66d15175ce65057c8591b540a55da81fbd433f7efa0a3bef1c0a.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:21.369Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
