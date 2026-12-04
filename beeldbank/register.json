@@ -5073,6 +5073,59 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "asqa-advies-op-locatie-5c3636d363e0d939",
+      "filename": "asqa-advies-op-locatie.mp4",
+      "media_type": "video",
+      "client": "ASQA",
+      "role": "Procesmanager subsidies",
+      "sector": "Subsidieadvies",
+      "source": {
+        "filename": "asqa_9-16_-_procesmanager_subsidies_v2_v1 (720p).mp4",
+        "sha256": "e75f49b0122a72d64cea5e71373b09d11a0ca9be30df911c4316ee9ad4ddac49",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 44.88,
+        "campaign_role": "Procesmanager subsidies"
+      },
+      "width": 540,
+      "height": 960,
+      "duration_seconds": 2.64,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 7.6,
+            "end_seconds_exclusive": 10.24
+          }
+        ],
+        "start_seconds": 7.6,
+        "end_seconds_exclusive": 10.24
+      },
+      "crop_xywh": [
+        90,
+        0,
+        540,
+        960
+      ],
+      "quality_notes": "Twee shots van adviseur in gesprek op productielocatie; duidelijke gebaren, warme kleuren; ondertiteling buiten uitsnede.",
+      "homepage_card_score": 8.8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "5c3636d363e0d939f46edeb7a66f374fdb34305f134be5fe9b6fb57646067993",
+      "bytes": 471306,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/5c3636d363e0d939f46edeb7a66f374fdb34305f134be5fe9b6fb57646067993.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:04.813Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
