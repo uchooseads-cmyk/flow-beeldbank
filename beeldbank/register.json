@@ -4402,6 +4402,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-van-der-wel-image-2bd1131d59eed23f",
+      "filename": "van-der-wel-stad-wandeling-220.webp",
+      "media_type": "image",
+      "client": "Van der Wel Legal Group",
+      "role": null,
+      "sector": "Juridische dienstverlening",
+      "source": {
+        "filename": "script_02_lang_9x16_final_v1 (720p).mp4",
+        "sha256": "fa12861a53b99a6a9f1c54f033596e0632e446e74c922412424a3ad1d0ff7117",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 2.2,
+        "frame_index": 55
+      },
+      "crop_xywh": null,
+      "quality_notes": "Juridische dienstverlening in stedelijke omgeving; filmisch profiel.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "2bd1131d59eed23fd5c26f9f60981bee8e59dcfe10d871cd31f28397730c97af",
+      "bytes": 89540,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/2bd1131d59eed23fd5c26f9f60981bee8e59dcfe10d871cd31f28397730c97af.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:11.396Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
