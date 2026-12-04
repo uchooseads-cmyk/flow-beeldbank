@@ -7292,6 +7292,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "bloem-pedagogisch-spel-4fb871570f63",
+      "filename": "bloem-pedagogisch-spel.mp4",
+      "media_type": "video",
+      "client": "Kinderdagverblijf Bloem",
+      "role": "Pedagogisch medewerker",
+      "sector": "Kinderopvang",
+      "source": {
+        "filename": "pedagogisch_medewerker_-_vertical_-_short_-_zo_v1 (720p).mp4",
+        "sha256": "b14117b7a5c60b597322e37e8399171f120e8adf565a15836952aaab322d33b1",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "frame_count": 690
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.666667,
+      "source_timestamps": {
+        "start_frame": 269,
+        "end_frame_exclusive": 309,
+        "start_seconds": 11.208333,
+        "end_seconds_exclusive": 12.875
+      },
+      "crop_xywh": null,
+      "quality_notes": "Medewerker speelt met kind; kind van achteren in beeld. Korte natuurlijke interactie, zonder tekst; rechten extra controleren.",
+      "homepage_card_score": 8.8,
+      "suggested_uses": [
+        "videocard",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "4fb871570f63ffc6a46f22e2d7cd56d84e05856d2509090dfb6e58df82cea8a0",
+      "bytes": 726954,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/4fb871570f63ffc6a46f22e2d7cd56d84e05856d2509090dfb6e58df82cea8a0.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:48.532Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
