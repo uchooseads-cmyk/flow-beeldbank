@@ -1564,6 +1564,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "deltasafe-traffic-0643-d29a69f56d0c",
+      "filename": "deltasafe-traffic-0643.webp",
+      "media_type": "image",
+      "client": "DeltaSafe",
+      "role": null,
+      "sector": "Verkeersveiligheid / security",
+      "source": {
+        "filename": "9-16_-_deltasafe_v3_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 920,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 25.72
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        920
+      ],
+      "quality_notes": "Verkeersregeling in open lucht",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "action",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "d29a69f56d0cb822b33d84b321273588f504a2a6fb2b6433900ed79981a2c4f9",
+      "bytes": 318132,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/d29a69f56d0cb822b33d84b321273588f504a2a6fb2b6433900ed79981a2c4f9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:47.658Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
