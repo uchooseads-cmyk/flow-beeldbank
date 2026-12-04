@@ -4320,6 +4320,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-veolia-image-9b006af40f62855c",
+      "filename": "veolia-ervaren-monteur-1220.webp",
+      "media_type": "image",
+      "client": "Veolia",
+      "role": "Servicemonteur",
+      "sector": "Installatietechniek",
+      "source": {
+        "filename": "monteurs_combi_9x16_(1080p)_v1 (720p).mp4",
+        "sha256": "e5171fd44f94b980c576b039ef94759ad29806cc8ecbd9988e0d74e6a00adb3c",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 12.2,
+        "frame_index": 305
+      },
+      "crop_xywh": null,
+      "quality_notes": "Ervaren servicemonteur met natuurlijke glimlach; buitenportret.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9b006af40f62855ca831e542ede82056cebc827dd262d310e1cb7fe5683391cb",
+      "bytes": 83630,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9b006af40f62855ca831e542ede82056cebc827dd262d310e1cb7fe5683391cb.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:04.967Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
