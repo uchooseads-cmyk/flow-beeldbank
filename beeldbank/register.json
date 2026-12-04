@@ -4197,6 +4197,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-vinding-image-2864f3e1fbc886c4",
+      "filename": "vinding-ontwerpoverleg-1256.webp",
+      "media_type": "image",
+      "client": "Vinding",
+      "role": "Ontwerper",
+      "sector": "Civiele techniek / ontwerp",
+      "source": {
+        "filename": "vacaturen_vinding_def_9-16_1_v1 (720p).mp4",
+        "sha256": "ab1355e7db386c17a82b490700eedd1069c2760ebd66f6acc87b6eebb2610fda",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 12.56,
+        "frame_index": 314
+      },
+      "crop_xywh": null,
+      "quality_notes": "Natuurlijk portret van deelnemer aan ontwerpoverleg.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "2864f3e1fbc886c4116c384afd30cf129301028304fd3894e1f033f5aa9b0a75",
+      "bytes": 91746,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/2864f3e1fbc886c4116c384afd30cf129301028304fd3894e1f033f5aa9b0a75.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:54.579Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
