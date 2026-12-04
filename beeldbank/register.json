@@ -4624,6 +4624,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-deroo-uitvoerders-op-locatie-3f2ad88f7400",
+      "filename": "deroo-uitvoerders-op-locatie.mp4",
+      "media_type": "video",
+      "client": "De Roo Wegenbouw",
+      "role": "Uitvoerder GWW",
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_uitvoerder_gww_-_de_roo_v2_v1 (720p).mp4",
+        "sha256": "d741cd1b579025ac876f582280d1cc13f51dfd07f155a2d8dc0ae06772293d97",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": 2.12,
+      "source_timestamps": {
+        "start": 23,
+        "end": 25.12
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Twee uitvoerders lopen en wijzen op bouwplaats; sterke signaalkleur maar overlap met bestaande bouwsector.",
+      "homepage_card_score": 7.5,
+      "suggested_uses": [
+        "homepage-videocard-reserve"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "3f2ad88f74004d40a54984f92c967df3063a1baa46dff2a64b8635a5ba00f447",
+      "bytes": 794306,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/3f2ad88f74004d40a54984f92c967df3063a1baa46dff2a64b8635a5ba00f447.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:31.437Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
