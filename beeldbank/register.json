@@ -3407,6 +3407,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-c1417ef1255123eea2027a89",
+      "filename": "ts-overleg.webp",
+      "media_type": "image",
+      "client": "T&S Klimaattechniek",
+      "role": "Projectleider",
+      "sector": "Klimaattechniek",
+      "source": {
+        "filename": "t&s_klimaattechniek_9-16_-_projectleider_v2_v1 (720p).mp4",
+        "sha256": "7d79961e9ca2be6ee824d4f48a0bd3210baf2dfdf92760829ecfdc239f965a2c",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 37.12,
+        "frame_index": 928
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Twee collega’s die werk bespreken, industriële achtergrond; duidelijke diepte. Crop verwijdert tekst.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "team",
+        "workplace",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c1417ef1255123eea2027a89b6d25fbd32e0b870d64824b1b05451b2886cca46",
+      "bytes": 88918,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c1417ef1255123eea2027a89b6d25fbd32e0b870d64824b1b05451b2886cca46.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:43.356Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
