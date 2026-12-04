@@ -5126,6 +5126,59 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "calibris-senior-advies-1a3bc2474a8ed705",
+      "filename": "calibris-senior-advies.mp4",
+      "media_type": "video",
+      "client": "Calibris Advies",
+      "role": "Senior adviseur",
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.28,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 7.88,
+            "end_seconds_exclusive": 10.16
+          }
+        ],
+        "start_seconds": 7.88,
+        "end_seconds_exclusive": 10.16
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "quality_notes": "Overleg gevolgd door vriendelijke close-up senior adviseur; originele verticale compositie, geen ondertiteling in gekozen interval.",
+      "homepage_card_score": 8.7,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "1a3bc2474a8ed705279866c9370dd4b1211d0224f78168851e1db69aeaf3220e",
+      "bytes": 573756,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/1a3bc2474a8ed705279866c9370dd4b1211d0224f78168851e1db69aeaf3220e.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:08.841Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
