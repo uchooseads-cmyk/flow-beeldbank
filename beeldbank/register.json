@@ -2773,6 +2773,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "ndb-klas-montage-clip-4faf7c1daf7c",
+      "filename": "ndb-klas-montage-clip.mp4",
+      "media_type": "video",
+      "client": "Nederlands de Baas",
+      "role": null,
+      "sector": "Taalonderwijs / inburgering",
+      "source": {
+        "filename": "nederlands_de_baas_-_vacaturevideo_-_logo_-_flow_-_9x16_-_02_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "1ff14d34f3a1a42bda978730d3888fcb04c3186baaa9b9a3ef768f3081c383b4"
+      },
+      "width": 720,
+      "height": 864,
+      "duration_seconds": 1.32,
+      "source_timestamps": {
+        "start_seconds": 3,
+        "end_seconds_exclusive": 4.32,
+        "start_frame": 75,
+        "end_frame_exclusive": 108
+      },
+      "crop_xywh": [
+        0,
+        132,
+        720,
+        864
+      ],
+      "quality_notes": "Docent voor een klas met deelnemers, actieve handgebaren; logo uitgesneden, tekstvrij in dit fragment.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "4faf7c1daf7c201c7e159d7bc41ee3761d42de9290883a9e8f5177e881544251",
+      "bytes": 378692,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/4faf7c1daf7c201c7e159d7bc41ee3761d42de9290883a9e8f5177e881544251.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:44.339Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
