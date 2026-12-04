@@ -3987,6 +3987,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-vpkl-video-f9f95639f05b95a9",
+      "filename": "vpkl-buitenportret-2956.mp4",
+      "media_type": "video",
+      "client": "VPKL",
+      "role": null,
+      "sector": "Accountancy en advies",
+      "source": {
+        "filename": "flow_vpkl-1_9x16_v1 (720p).mp4",
+        "sha256": "9cc398ecccfe9b7210ab1f48c1b085172223e144d586d1b6540a3de242fdbaf7",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.48,
+      "source_timestamps": {
+        "start_seconds": 29.56,
+        "end_seconds": 31.04,
+        "end_exclusive": true
+      },
+      "crop_xywh": null,
+      "quality_notes": "Natuurlijke glimlach in buitenomgeving; rustige camerabeweging; korte loop.",
+      "homepage_card_score": 8.7,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "f9f95639f05b95a92f27163b52e02085a50449466520b7dfdd4d87ec8254da85",
+      "bytes": 468618,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/f9f95639f05b95a92f27163b52e02085a50449466520b7dfdd4d87ec8254da85.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:34.224Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
