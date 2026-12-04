@@ -4151,6 +4151,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-vpkl-image-ec783a81525bd15c",
+      "filename": "vpkl-collegiaal-overleg-1648.webp",
+      "media_type": "image",
+      "client": "VPKL",
+      "role": null,
+      "sector": "Accountancy en advies",
+      "source": {
+        "filename": "flow_vpkl-1_9x16_v1 (720p).mp4",
+        "sha256": "9cc398ecccfe9b7210ab1f48c1b085172223e144d586d1b6540a3de242fdbaf7",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 950,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 16.48,
+        "frame_index": 412
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        950
+      ],
+      "quality_notes": "Vrolijke medewerker in overleg; ondertitels buiten uitsnede.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "ec783a81525bd15cb63f0158e598e72610e9ef0468fb8127e0ff9658b598d791",
+      "bytes": 62402,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/ec783a81525bd15cb63f0158e598e72610e9ef0468fb8127e0ff9658b598d791.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:51.438Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
