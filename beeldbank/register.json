@@ -7732,6 +7732,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "gaia-team-game-still-0562-92a87ccbc436",
+      "filename": "gaia-team-game-still-0562.webp",
+      "media_type": "image",
+      "client": "Gaia",
+      "role": null,
+      "sector": "Ecologie / natuuronderzoek",
+      "source": {
+        "filename": "gaia_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "bca4c1be3bec672b044c31987146571acfdffb4ebc760972f42cceaeaa191a48"
+      },
+      "width": 1280,
+      "height": 630,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 22.48
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        630
+      ],
+      "quality_notes": "Team op de bank tijdens gezamenlijke activiteit. Ondertiteling onderaan uitgesneden.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "employer_branding"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "92a87ccbc436c0d4f93b20b2f818375194f62298685304fd6a9339e426aef785",
+      "bytes": 121922,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/92a87ccbc436c0d4f93b20b2f818375194f62298685304fd6a9339e426aef785.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:55.886Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
