@@ -7521,6 +7521,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "van-den-brug-service-portrait-0944-9ef81541609e",
+      "filename": "van-den-brug-service-portrait-0944.mp4",
+      "media_type": "video",
+      "client": "Van den Brug",
+      "role": "Serviceadviseur",
+      "sector": "Automotive",
+      "source": {
+        "filename": "van_den_brug_-_9-16_-_service_adviseur_2_v5_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "1862f87f5813f14eeffefc06b6b0693a3dad9026047a2ad489efc1512dabe1e1"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.52,
+      "source_timestamps": {
+        "start_seconds": 37.76,
+        "end_seconds_exclusive": 40.28
+      },
+      "crop_xywh": null,
+      "quality_notes": "Verticaal portret in showroom, medewerker kruist armen en kijkt in camera. Schone compositie zonder ondertiteling; minder actiedynamiek.",
+      "homepage_card_score": 7.5,
+      "suggested_uses": [
+        "homepage_card",
+        "general_image_bank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9ef81541609e2efb1e2f8d82c69793333ffbc077e56ef49e0b26f9679647db63",
+      "bytes": 550915,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/9ef81541609e2efb1e2f8d82c69793333ffbc077e56ef49e0b26f9679647db63.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:39.410Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
