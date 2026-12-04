@@ -5882,6 +5882,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-hijswerk-19e48a47dbf1",
+      "filename": "belisol-hijswerk.webp",
+      "media_type": "image",
+      "client": "Belisol",
+      "role": "Kozijnmonteur",
+      "sector": "Bouw/installatie",
+      "source": {
+        "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+        "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 255,
+        "seconds": 10.2
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Kraan en kozijn tegen blauwe lucht; contrasterend actiebeeld.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "19e48a47dbf162d08632c9b31beff6567f309c8f4e87c942b4c1afebb85100bb",
+      "bytes": 54734,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/19e48a47dbf162d08632c9b31beff6567f309c8f4e87c942b4c1afebb85100bb.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:01.631Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
