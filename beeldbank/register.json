@@ -4848,6 +4848,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-embridge-projectleider-overleg-fbf223288dc0",
+      "filename": "embridge-projectleider-overleg.webp",
+      "media_type": "image",
+      "client": "Embridge",
+      "role": "Projectleider vergunningen",
+      "sector": "Milieuadvies / vergunningen",
+      "source": {
+        "filename": "flow.embridge.projectleider.9x16_v1 (720p).mp4",
+        "sha256": "2e6d7c8871878fc34a2a250e0fb2a83ffddd1fdab4348c258f85bc3aed7430a9",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 12
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Projectleider staat bij collega aan bureau; concrete samenwerking.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "fbf223288dc05d734ba71d7dfc2db11b5b234659184052fb0389a8cdab750a4a",
+      "bytes": 61566,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/fbf223288dc05d734ba71d7dfc2db11b5b234659184052fb0389a8cdab750a4a.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:47.078Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
