@@ -6489,6 +6489,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-teamportret-9a6478e16acb",
+      "filename": "autotaalglas-teamportret.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 2400,
+        "seconds": 96
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Groepsportret werkplaats; afwisseling ten opzichte van individuele portretten.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9a6478e16acb7e30eca2f5ef8d1dcf6805535b171ae15b464fe2f242e5bb310c",
+      "bytes": 67240,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9a6478e16acb7e30eca2f5ef8d1dcf6805535b171ae15b464fe2f242e5bb310c.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:47.568Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
