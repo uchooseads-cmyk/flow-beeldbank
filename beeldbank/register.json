@@ -6534,6 +6534,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-werkplaats-17f95a44741f",
+      "filename": "autotaalglas-werkplaats.mp4",
+      "media_type": "video",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": 2.6,
+      "source_timestamps": {
+        "start_seconds": 35.04,
+        "end_seconds_exclusive": 37.64
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Werk aan autoruit, professionele werkplaats. Brede tekstvrije crop; verticaal herkaderen bij plaatsing.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "videocard"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "17f95a44741ffff7f156768f518a3442ad7df405a9bfa58fc576092a933fa58d",
+      "bytes": 572980,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/17f95a44741ffff7f156768f518a3442ad7df405a9bfa58fc576092a933fa58d.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:51.471Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
