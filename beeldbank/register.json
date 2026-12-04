@@ -1397,6 +1397,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "educom-portrait-0180-c77e2698e81c",
+      "filename": "educom-portrait-0180.webp",
+      "media_type": "image",
+      "client": "Educom",
+      "role": "IT-traineeship",
+      "sector": "IT",
+      "source": {
+        "filename": "educom_-_traineeship_it_x_flow_-_story_final_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 840,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 7.2
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        840
+      ],
+      "quality_notes": "Glimlachend portret in moderne kantooromgeving",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portrait",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c77e2698e81cad6fc21a26ccb484394c942deea21a87db4f5d1f13a7ebc2a960",
+      "bytes": 312210,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c77e2698e81cad6fc21a26ccb484394c942deea21a87db4f5d1f13a7ebc2a960.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:34.657Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
