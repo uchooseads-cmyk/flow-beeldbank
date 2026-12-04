@@ -2375,6 +2375,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "parkstad-inspecteur-veiligheidswerk-still-9361891991cc",
+      "filename": "parkstad-inspecteur-veiligheidswerk-still.webp",
+      "media_type": "image",
+      "client": "Parkstad Inspecties",
+      "role": "Zelfstandig E-inspecteur",
+      "sector": "Elektrotechnische inspectie",
+      "source": {
+        "filename": "parkstad_-_zelfstandig_e-inspecteur_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "a377b2d33527ec98dae6daa9592dd6c1e2e3b70fd1301bdcf671be3ac17e97d7"
+      },
+      "width": 1280,
+      "height": 624,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 27.08,
+        "frame_index": 677
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        624
+      ],
+      "quality_notes": "Inspecteur met helm, handschoenen en meetapparatuur; sterke kleurcontrasten; ondertiteling uitgesneden.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "case",
+        "actie",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9361891991cc07fee87d30164c81d4f688180898267f438c92e99a4332407606",
+      "bytes": 112462,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9361891991cc07fee87d30164c81d4f688180898267f438c92e99a4332407606.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:11.313Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
