@@ -2989,6 +2989,41 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "still-bouwend-nederland-portret-6da7709222c9",
+      "filename": "bouwend-nederland-portret.webp",
+      "media_type": "image",
+      "client": "Bouwend Nederland",
+      "role": "Beleidsfunctie (exacte titel onbekend)",
+      "sector": "Bouw en infra",
+      "source": {
+        "filename": "9-16_-_bouwend_nederland_v2_v1 (720p)(1).mp4",
+        "sha256": "8ad5f39d9b51170b7695a127240ef7bde72de04564ec7e152963dc26c036fef7"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 39.84
+      },
+      "crop_xywh": null,
+      "quality_notes": "Zakelijk portret, oogcontact, rustige achtergrond; oorspronkelijke resolutie, geen kunstmatige verscherping of opschaling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "6da7709222c907faebce59fc8b68a56f65b7a63dba5103d1a9771fda533ae298",
+      "bytes": 81778,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/6da7709222c907faebce59fc8b68a56f65b7a63dba5103d1a9771fda533ae298.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:05.527Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
