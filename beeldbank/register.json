@@ -5837,6 +5837,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-montage-be5d059af101",
+      "filename": "belisol-montage.webp",
+      "media_type": "image",
+      "client": "Belisol",
+      "role": "Kozijnmonteur",
+      "sector": "Bouw/installatie",
+      "source": {
+        "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+        "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 286,
+        "seconds": 11.44
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Montage in context, ondertiteling weggesneden; zichtbaar vakmanschap.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "actie"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "be5d059af10131873ead26b10e5838c18fc9d69dd7b062a568a9334dd9c88e34",
+      "bytes": 84728,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/be5d059af10131873ead26b10e5838c18fc9d69dd7b062a568a9334dd9c88e34.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:58.468Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
