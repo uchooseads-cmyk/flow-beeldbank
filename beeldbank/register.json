@@ -2502,6 +2502,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "ndb-lesgeven-still-8435fc78d7a6",
+      "filename": "ndb-lesgeven-still.webp",
+      "media_type": "image",
+      "client": "Nederlands de Baas",
+      "role": null,
+      "sector": "Taalonderwijs / inburgering",
+      "source": {
+        "filename": "nederlands_de_baas_-_vacaturevideo_-_logo_-_flow_-_9x16_-_02_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "1ff14d34f3a1a42bda978730d3888fcb04c3186baaa9b9a3ef768f3081c383b4"
+      },
+      "width": 720,
+      "height": 864,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 15.24,
+        "frame_index": 381
+      },
+      "crop_xywh": [
+        0,
+        132,
+        720,
+        864
+      ],
+      "quality_notes": "Lachende lesgevende medewerker met expressieve handgebaren; logo en ondertiteling uitgesneden.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "portret",
+        "case",
+        "poster"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "8435fc78d7a6fa0f946019e913b98cbbc3b11aabefa504b7dd50a75d410cc269",
+      "bytes": 53246,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/8435fc78d7a6fa0f946019e913b98cbbc3b11aabefa504b7dd50a75d410cc269.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:21.807Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
