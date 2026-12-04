@@ -2461,6 +2461,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "ofn-portret-still-17b8aba2200d",
+      "filename": "ofn-portret-still.webp",
+      "media_type": "image",
+      "client": "OFN",
+      "role": null,
+      "sector": null,
+      "source": {
+        "filename": "ofn_v1 (720p).mp4",
+        "width": 720,
+        "height": 720,
+        "fps": 24,
+        "sha256": "c43878a46a256fe9c461cf5f6e492d9cd740642116e97ae8d579f662b0b77bb9"
+      },
+      "width": 720,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 5.291667,
+        "frame_index": 127
+      },
+      "crop_xywh": null,
+      "quality_notes": "Scherp close-upportret met natuurlijke glimlach, gele en blauwe trein op achtergrond; tekstvrij.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "portret",
+        "poster",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "17b8aba2200d0fb26cf97f0955992b9219b81bee553f76cfda4fd7f5c385786f",
+      "bytes": 100658,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/17b8aba2200d0fb26cf97f0955992b9219b81bee553f76cfda4fd7f5c385786f.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:17.841Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
