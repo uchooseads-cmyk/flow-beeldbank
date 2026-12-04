@@ -5428,6 +5428,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "calibris-whiteboard-b5ad5186a3a31a62",
+      "filename": "calibris-whiteboard.webp",
+      "media_type": "image",
+      "client": "Calibris Advies",
+      "role": null,
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "width": 720,
+      "height": 950,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 17.68,
+        "frame_index_zero_based": 442
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        950
+      ],
+      "quality_notes": "Actieve uitleg bij whiteboard; andere professional dan senior adviseur.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "b5ad5186a3a31a62a47c9985d7e6da00e7c96ddb534eb67d0fc3a90f4d8ff9fd",
+      "bytes": 54530,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/b5ad5186a3a31a62a47c9985d7e6da00e7c96ddb534eb67d0fc3a90f4d8ff9fd.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:29.076Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
