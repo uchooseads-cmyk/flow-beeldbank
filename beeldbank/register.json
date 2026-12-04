@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "flow-in-motion",
   "created_at": "2026-12-04",
-  "status": "legacy_deployment_assets_migrated_historical_inventory_unreconciled",
+  "status": "current_deployment_local_media_migrated_historical_inventory_unreconciled",
   "storage": {
     "provider": "Vercel Blob",
     "store_name": "flow-beeldbank",
@@ -600,12 +600,646 @@
         "method": "source_sha1_checked_blob_size_checked",
         "date": "2026-12-04"
       }
+    },
+    {
+      "asset_id": "legacy-1ef7a9660d0e69106d20c44af60c25b8ab73ee52",
+      "filename": "optimized-075d1873-18164.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-075d1873-18164.webp",
+        "file_uid": "1ef7a9660d0e69106d20c44af60c25b8ab73ee52"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-1ef7a9660d0e69106d20c44af60c25b8ab73ee52/optimized-075d1873-18164.webp",
+      "sha256": "d0dbf1fa2c0fc028ceae2588a31026bfb8013ee5e3359a03d86a0f67b4fd721e",
+      "bytes": 13622,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-5f9892304317dc4bbf8d18dc9ed9a812a231045c",
+      "filename": "optimized-07f31dc9-22372.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-07f31dc9-22372.webp",
+        "file_uid": "5f9892304317dc4bbf8d18dc9ed9a812a231045c"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-5f9892304317dc4bbf8d18dc9ed9a812a231045c/optimized-07f31dc9-22372.webp",
+      "sha256": "5cb298903458736da1d3647a32840569e1cf68ec0c8d8af037b435b1f2e62547",
+      "bytes": 16778,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-4a772e305f6231c6a6e765e2f84fa195cc625e39",
+      "filename": "optimized-13fba9e7-13632.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-13fba9e7-13632.webp",
+        "file_uid": "4a772e305f6231c6a6e765e2f84fa195cc625e39"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-4a772e305f6231c6a6e765e2f84fa195cc625e39/optimized-13fba9e7-13632.webp",
+      "sha256": "017c7264e345c5ec62c4bedfa73c5736a492420e52ffad55110c00d649365f5d",
+      "bytes": 10224,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-8911da6a2f4c423bbfc86aae5003292b9da7b717",
+      "filename": "optimized-19e988e5-264.svg",
+      "media_type": "vector_image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-19e988e5-264.svg",
+        "file_uid": "8911da6a2f4c423bbfc86aae5003292b9da7b717"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-8911da6a2f4c423bbfc86aae5003292b9da7b717/optimized-19e988e5-264.svg",
+      "sha256": "2905c7ac809593b85004cbdd7bb85a58e28803fa26ab1cb45bda3945c4370a98",
+      "bytes": 197,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-86d2a3256fc9bb4bbf498bda12f5a3663c13da1c",
+      "filename": "optimized-1ad40ae1-21488.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-1ad40ae1-21488.webp",
+        "file_uid": "86d2a3256fc9bb4bbf498bda12f5a3663c13da1c"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-86d2a3256fc9bb4bbf498bda12f5a3663c13da1c/optimized-1ad40ae1-21488.webp",
+      "sha256": "6e741415f8ebd30dc9e51f7a1fed0bd11f74a34d3bd4570d718a1ad5a4e8a693",
+      "bytes": 16114,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-0fb6b37c892e804ec68193f3973d9cc58d2d9656",
+      "filename": "optimized-1c0f4822-156540.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-1c0f4822-156540.webp",
+        "file_uid": "0fb6b37c892e804ec68193f3973d9cc58d2d9656"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-0fb6b37c892e804ec68193f3973d9cc58d2d9656/optimized-1c0f4822-156540.webp",
+      "sha256": "a9df14e85f0df9e33fbc65fd93bdeb0156000357a2ea3c39b5c09861bfe9aec5",
+      "bytes": 117404,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-c51be74ebe792501562d5a0b05f58257b77946e8",
+      "filename": "optimized-27224a59-13576.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-27224a59-13576.webp",
+        "file_uid": "c51be74ebe792501562d5a0b05f58257b77946e8"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-c51be74ebe792501562d5a0b05f58257b77946e8/optimized-27224a59-13576.webp",
+      "sha256": "6775d8e0076fd32e65951fac64b16194b742c030bd3069b212aead5a1e04dfc8",
+      "bytes": 10180,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-a252d9f58252260bf33336a7e47c6e0629427eb8",
+      "filename": "optimized-3ff9b274-1196.svg",
+      "media_type": "vector_image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-3ff9b274-1196.svg",
+        "file_uid": "a252d9f58252260bf33336a7e47c6e0629427eb8"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-a252d9f58252260bf33336a7e47c6e0629427eb8/optimized-3ff9b274-1196.svg",
+      "sha256": "d4bc0d2573c34afb32aba44be8e9b3c140ca25c0e5e92a995ef4f0195479d5ac",
+      "bytes": 897,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-ffc2d095c86f9744ea4dcd1c576fa2c4c592442f",
+      "filename": "optimized-66a90a03-24888.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-66a90a03-24888.webp",
+        "file_uid": "ffc2d095c86f9744ea4dcd1c576fa2c4c592442f"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-ffc2d095c86f9744ea4dcd1c576fa2c4c592442f/optimized-66a90a03-24888.webp",
+      "sha256": "65bfc398b2226123482125a4632fcb93fc09c759be72869924a7f1c99f4ae60f",
+      "bytes": 18666,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-aef5e9287bb069b1f3861957d379e7db84119bac",
+      "filename": "optimized-6954c585-12072.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-6954c585-12072.webp",
+        "file_uid": "aef5e9287bb069b1f3861957d379e7db84119bac"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-aef5e9287bb069b1f3861957d379e7db84119bac/optimized-6954c585-12072.webp",
+      "sha256": "45e82eacc02b3ea26081abea4f50dbc341f82021d60f1463bede39e8e86879fc",
+      "bytes": 9052,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-06513e79569b8061f89cc68d68c19f9ae5ccd9c8",
+      "filename": "optimized-8087d449-16888.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-8087d449-16888.webp",
+        "file_uid": "06513e79569b8061f89cc68d68c19f9ae5ccd9c8"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-06513e79569b8061f89cc68d68c19f9ae5ccd9c8/optimized-8087d449-16888.webp",
+      "sha256": "049958749f4ae45fc7d58b96f950424c7c71586989241a1a863b959f3219eb67",
+      "bytes": 12666,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-4d4b21d991f71ae6cbc83d7a895e46087407264e",
+      "filename": "optimized-842cb0e6-27884.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-842cb0e6-27884.webp",
+        "file_uid": "4d4b21d991f71ae6cbc83d7a895e46087407264e"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-4d4b21d991f71ae6cbc83d7a895e46087407264e/optimized-842cb0e6-27884.webp",
+      "sha256": "043ac8fbd3abeeed0f81b2c20912c30996e1bc688dbb055a0df4bb8148445e0f",
+      "bytes": 20912,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-9be23cec007fd85f05f367db5cdf64d12e304328",
+      "filename": "optimized-8d3d3662-19264.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-8d3d3662-19264.webp",
+        "file_uid": "9be23cec007fd85f05f367db5cdf64d12e304328"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-9be23cec007fd85f05f367db5cdf64d12e304328/optimized-8d3d3662-19264.webp",
+      "sha256": "42df73a467f559b6ae3b261df39dbb601aa8d09be7d3b3d7c15775fefe02b0da",
+      "bytes": 14446,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-2d0f37400e4c5e04fd17b36417302b863625521f",
+      "filename": "optimized-9cadad09-22756.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-9cadad09-22756.webp",
+        "file_uid": "2d0f37400e4c5e04fd17b36417302b863625521f"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-2d0f37400e4c5e04fd17b36417302b863625521f/optimized-9cadad09-22756.webp",
+      "sha256": "478c4425b3335a006625d33eada27e4359ffa8dde72291d70531965b6674c588",
+      "bytes": 17066,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-57199a17ad7b031612001f7e556f19913d0ba079",
+      "filename": "optimized-a85b0944-24084.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-a85b0944-24084.webp",
+        "file_uid": "57199a17ad7b031612001f7e556f19913d0ba079"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-57199a17ad7b031612001f7e556f19913d0ba079/optimized-a85b0944-24084.webp",
+      "sha256": "eab11c479362def0f459f9bfc93dd1bd83cfec4676c9cc781003ab43d9ad0acc",
+      "bytes": 18062,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-b4e5a036145acfb1188f1f41c223e79efa22c4af",
+      "filename": "optimized-a882347d-17752.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-a882347d-17752.webp",
+        "file_uid": "b4e5a036145acfb1188f1f41c223e79efa22c4af"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-b4e5a036145acfb1188f1f41c223e79efa22c4af/optimized-a882347d-17752.webp",
+      "sha256": "bd2037bcb2f537e8a85fba3b119580f73f4a62d8173005edc1de02935305fd95",
+      "bytes": 13314,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-a680ff445380239c5559ddbfe711268483434d9f",
+      "filename": "optimized-a931e9b2-24976.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-a931e9b2-24976.webp",
+        "file_uid": "a680ff445380239c5559ddbfe711268483434d9f"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-a680ff445380239c5559ddbfe711268483434d9f/optimized-a931e9b2-24976.webp",
+      "sha256": "1fe5f39ddf0d34d1ddea35cc472a00a0b76b71276f520cb928bf184a2db025f4",
+      "bytes": 18732,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-05c09e248324b26a5bb2f6c38ab09f5a88f4444e",
+      "filename": "optimized-c2a86c25-11912.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-c2a86c25-11912.webp",
+        "file_uid": "05c09e248324b26a5bb2f6c38ab09f5a88f4444e"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-05c09e248324b26a5bb2f6c38ab09f5a88f4444e/optimized-c2a86c25-11912.webp",
+      "sha256": "665aecb6ef46dbf0934c3e738b7ee205a85650ab2f234d0d931024e1b641a4bf",
+      "bytes": 8934,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-f79ba378afdb444f8f268e2e9f281e494020172b",
+      "filename": "optimized-dd340a5f-22760.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-dd340a5f-22760.webp",
+        "file_uid": "f79ba378afdb444f8f268e2e9f281e494020172b"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-f79ba378afdb444f8f268e2e9f281e494020172b/optimized-dd340a5f-22760.webp",
+      "sha256": "fe18e18dbcb408f0b505536b316dae2fc2e4da8feee3a594e2fcf83f1f747000",
+      "bytes": 17068,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-fcac858529c560c951f9543c34068202affe608c",
+      "filename": "optimized-e9bf82cd-12008.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-e9bf82cd-12008.webp",
+        "file_uid": "fcac858529c560c951f9543c34068202affe608c"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-fcac858529c560c951f9543c34068202affe608c/optimized-e9bf82cd-12008.webp",
+      "sha256": "b075aa5c96a6bd4374d90e471146ae91f7aaef829a5d35afd99f8cd5e0c436ea",
+      "bytes": 9004,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
+    },
+    {
+      "asset_id": "legacy-311fbec28f2e6e3176b281fd3e51ae8fc30f29fd",
+      "filename": "optimized-ef2518d3-21536.webp",
+      "media_type": "image",
+      "source": {
+        "deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+        "path": "src/media/optimized-ef2518d3-21536.webp",
+        "file_uid": "311fbec28f2e6e3176b281fd3e51ae8fc30f29fd"
+      },
+      "client": null,
+      "role": null,
+      "sector": null,
+      "width": null,
+      "height": null,
+      "duration_seconds": null,
+      "source_timestamps": null,
+      "quality_notes": null,
+      "homepage_card_score": null,
+      "suggested_uses": [],
+      "rights_status": "unverified",
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-311fbec28f2e6e3176b281fd3e51ae8fc30f29fd/optimized-ef2518d3-21536.webp",
+      "sha256": "f56b1d1a5d44bb209af5b80f563a6101a55691eb39cecd35ad185fd8b82103f4",
+      "bytes": 16152,
+      "status": "migrated_verified",
+      "migration": {
+        "deployment_id": "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     }
   ],
   "migration": {
-    "verified_count": 19,
-    "source": "deployment src/media/",
-    "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+    "verified_count": 40,
+    "source": "current and preceding production deployment src/media/",
+    "source_deployment_id": "dpl_D8tuFUdrZUWG4earY6ahvRGtuXnf",
+    "preview_deployment_ids": [
+      "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+      "dpl_2Cn5ECUXgimc1CnrfDQL72xKHhG4"
+    ],
     "date": "2026-12-04",
     "historical_inventory_fully_reconciled": false
   }
