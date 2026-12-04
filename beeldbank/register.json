@@ -4893,6 +4893,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-embridge-projectleider-buiten-30080cfb8164",
+      "filename": "embridge-projectleider-buiten.webp",
+      "media_type": "image",
+      "client": "Embridge",
+      "role": "Projectleider vergunningen",
+      "sector": "Milieuadvies / vergunningen",
+      "source": {
+        "filename": "flow.embridge.projectleider.9x16_v1 (720p).mp4",
+        "sha256": "2e6d7c8871878fc34a2a250e0fb2a83ffddd1fdab4348c258f85bc3aed7430a9",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 26.24
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Projectleider buiten, ontspannen gezicht en groene achtergrond.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "30080cfb8164ae43b4b23ed710fd038dcba69f00e3bba83f49434d98c2c9dfd3",
+      "bytes": 139520,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/30080cfb8164ae43b4b23ed710fd038dcba69f00e3bba83f49434d98c2c9dfd3.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:50.248Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
