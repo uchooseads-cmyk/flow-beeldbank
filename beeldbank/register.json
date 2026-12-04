@@ -3010,6 +3010,812 @@
           }
         }
       ]
+    },
+    {
+      "batch_id": "2026-12-04-batch2-b14117b7a5c6",
+      "status": "pending_blob_upload",
+      "created_at": "2026-12-04",
+      "notes": "15 stills en 4 frame-gecontroleerde videofragmenten lokaal geëxtraheerd. Blob-host niet bereikbaar vanuit de videoomgeving; gebruiksrechten niet afzonderlijk bevestigd, bij kinderopvang expliciet extra controleren. Visuele overlap met bestaande collectie (vooral Intergarde en Hupkes) niet volledig controleerbaar; geen exacte duplicaten op SHA-256. Geen websitewijziging.",
+      "source_package_filename": "FLOW_batch2_selectie.zip",
+      "assets": [
+        {
+          "asset_id": "bloem-pedagogisch-portret-c5427db335ae",
+          "filename": "bloem-pedagogisch-portret.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "pedagogisch_medewerker_-_vertical_-_short_-_zo_v1 (720p).mp4",
+            "sha256": "b14117b7a5c60b597322e37e8399171f120e8adf565a15836952aaab322d33b1",
+            "width": 720,
+            "height": 1280,
+            "fps": 24,
+            "frame_count": 690
+          },
+          "client": "Kinderdagverblijf Bloem",
+          "role": "Pedagogisch medewerker",
+          "sector": "Kinderopvang",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 36,
+            "seconds": 1.5
+          },
+          "quality_notes": "Open, natuurlijke glimlach; kleurrijke groepsruimte.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "c5427db335ae9424c9e89a35bc99cd6128efa0d1ff6046cc5f9b77a2ef43c9b4",
+          "status": "pending_blob_upload",
+          "bytes": 135240,
+          "processing": {
+            "crop": null,
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bloem-pedagogisch-aandacht-adfd9dc13e57",
+          "filename": "bloem-pedagogisch-aandacht.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "pedagogisch_medewerker_-_vertical_-_short_-_zo_v1 (720p).mp4",
+            "sha256": "b14117b7a5c60b597322e37e8399171f120e8adf565a15836952aaab322d33b1",
+            "width": 720,
+            "height": 1280,
+            "fps": 24,
+            "frame_count": 690
+          },
+          "client": "Kinderdagverblijf Bloem",
+          "role": "Pedagogisch medewerker",
+          "sector": "Kinderopvang",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 139,
+            "seconds": 5.791667
+          },
+          "quality_notes": "Medewerker in interactie met kind; kind van achteren, gezicht niet zichtbaar in gekozen frame.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "adfd9dc13e570dc771e42b412e0396b281507199f4380f459116de12b30f9fdb",
+          "status": "pending_blob_upload",
+          "bytes": 104620,
+          "processing": {
+            "crop": null,
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "intergarde-deurcontrole-e6f2a216321c",
+          "filename": "intergarde-deurcontrole.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "intergarde_-_9x16_mobiel_surveillant_v2_v1 (720p).mp4",
+            "sha256": "97b0ea8cb81474dffd1b8d1b6373c1bc4a83b427926d105db066150f2d3aace8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 764
+          },
+          "client": "Intergarde",
+          "role": "Mobiel surveillant",
+          "sector": "Beveiliging",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 310,
+            "seconds": 12.4
+          },
+          "quality_notes": "Surveillant bij glazen entree; tekstvrije overgang en werkcontext.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "e6f2a216321c7816efbc87111b6d73dfe5245bcbaebb1a90824f882d2ec7a6f6",
+          "status": "pending_blob_upload",
+          "bytes": 82032,
+          "processing": {
+            "crop": null,
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "intergarde-surveillance-interieur-c0943cca7c67",
+          "filename": "intergarde-surveillance-interieur.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "intergarde_-_9x16_mobiel_surveillant_v2_v1 (720p).mp4",
+            "sha256": "97b0ea8cb81474dffd1b8d1b6373c1bc4a83b427926d105db066150f2d3aace8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 764
+          },
+          "client": "Intergarde",
+          "role": "Mobiel surveillant",
+          "sector": "Beveiliging",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 392,
+            "seconds": 15.68
+          },
+          "quality_notes": "Surveillant in hoge historische ruimte; architectuur en uniform.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "c0943cca7c67b2f1b51d33a3e8e8ab2fe28806bf7a2da30c37d565ed5320e8a3",
+          "status": "pending_blob_upload",
+          "bytes": 84640,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "innova-ggz-teamoverleg-b5907ff2decf",
+          "filename": "innova-ggz-teamoverleg.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "innova_video-2_9x16_v1 (720p).mp4",
+            "sha256": "4c75040ed980d81675b2911507206ba34609185d71522371b3447a44b51862f8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 864
+          },
+          "client": "Innova GGZ",
+          "role": null,
+          "sector": "GGZ",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 325,
+            "seconds": 13
+          },
+          "quality_notes": "Collega in overleg, daglicht en kantoorcontext; functie van afgebeelde collega onbekend.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "b5907ff2decf1ef24e899305790b00ac0178c1eb8d5469f8ad9771a466f472fb",
+          "status": "pending_blob_upload",
+          "bytes": 79078,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": "gamma 1.04",
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "innova-ggz-collega-1bd1afbbc30a",
+          "filename": "innova-ggz-collega.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "innova_video-2_9x16_v1 (720p).mp4",
+            "sha256": "4c75040ed980d81675b2911507206ba34609185d71522371b3447a44b51862f8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 864
+          },
+          "client": "Innova GGZ",
+          "role": null,
+          "sector": "GGZ",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 368,
+            "seconds": 14.72
+          },
+          "quality_notes": "Aandachtig zijportret tijdens overleg; functie afgebeelde collega onbekend.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "1bd1afbbc30aa30af6261d8495c2c8e327291d4a459f978ab095aedd34df713b",
+          "status": "pending_blob_upload",
+          "bytes": 73072,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": "gamma 1.04",
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "innova-ggz-psychiater-0b2b6dd4d077",
+          "filename": "innova-ggz-psychiater.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "innova_video-2_9x16_v1 (720p).mp4",
+            "sha256": "4c75040ed980d81675b2911507206ba34609185d71522371b3447a44b51862f8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 864
+          },
+          "client": "Innova GGZ",
+          "role": "Psychiater",
+          "sector": "GGZ",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 690,
+            "seconds": 27.6
+          },
+          "quality_notes": "Rustig zittend portret van psychiater; neutrale professionele setting.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "0b2b6dd4d077320514ec6f23b10ce924902a2cfd4b98063a1f0ac62c5545a03e",
+          "status": "pending_blob_upload",
+          "bytes": 71248,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": "gamma 1.04",
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "hupkes-wijma-balkdragen-982f85b7351c",
+          "filename": "hupkes-wijma-balkdragen.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+            "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 956
+          },
+          "client": "Hupkes Wijma",
+          "role": null,
+          "sector": "Houtbouw",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 110,
+            "seconds": 4.4
+          },
+          "quality_notes": "Houten balk over schouder; werk in uitvoering en bouwcontext.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "982f85b7351c66d15175ce65057c8591b540a55da81fbd433f7efa0a3bef1c0a",
+          "status": "pending_blob_upload",
+          "bytes": 57464,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "hupkes-wijma-houtbewerking-db18e46f3d9c",
+          "filename": "hupkes-wijma-houtbewerking.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+            "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 956
+          },
+          "client": "Hupkes Wijma",
+          "role": null,
+          "sector": "Houtbouw",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 432,
+            "seconds": 17.28
+          },
+          "quality_notes": "Geconcentreerde vakman bij houtverbinding; duidelijk materiaal en werkcontext.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "db18e46f3d9c7e6c883af27129ea373c3121461f01c5802ede37552ac1c467bf",
+          "status": "pending_blob_upload",
+          "bytes": 79274,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "hupkes-wijma-collega-9884c1efc6f2",
+          "filename": "hupkes-wijma-collega.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+            "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 956
+          },
+          "client": "Hupkes Wijma",
+          "role": null,
+          "sector": "Houtbouw",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 672,
+            "seconds": 26.88
+          },
+          "quality_notes": "Spontaan lachende collega, geen pose; bouwomgeving.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "9884c1efc6f2131d8e3af9fc9dc0bedd346fc52e560ad784cbb4efa628becdc5",
+          "status": "pending_blob_upload",
+          "bytes": 66654,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "hupkes-wijma-vakman-b548528adcf5",
+          "filename": "hupkes-wijma-vakman.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+            "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 956
+          },
+          "client": "Hupkes Wijma",
+          "role": null,
+          "sector": "Houtbouw",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 788,
+            "seconds": 31.52
+          },
+          "quality_notes": "Scherp en toegankelijk portret met helm; ondertiteling afwezig.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "b548528adcf5e434c4cd227e19565f69015e51c39d8350de0e9715232853fca3",
+          "status": "pending_blob_upload",
+          "bytes": 115870,
+          "processing": {
+            "crop": null,
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "helios-directeur-lach-0e915f6b713e",
+          "filename": "helios-directeur-lach.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+            "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 1271
+          },
+          "client": "Helios",
+          "role": "Directeur",
+          "sector": "Zorg",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 438,
+            "seconds": 17.52
+          },
+          "quality_notes": "Spontane lach in lichte behandelomgeving; campagne presenteert haar als directeur.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "0e915f6b713e50d23216960c5d3fdb16770b0c4b9c71760f12536ba81c91e014",
+          "status": "pending_blob_upload",
+          "bytes": 69892,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "helios-overleg-buiten-3d35c5307ee6",
+          "filename": "helios-overleg-buiten.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+            "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 1271
+          },
+          "client": "Helios",
+          "role": null,
+          "sector": "Zorg",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 270,
+            "seconds": 10.8
+          },
+          "quality_notes": "Collega tijdens overleg aan buitentafel; functie onbekend.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "3d35c5307ee679c13c0e8e1924c51cabfe166eba10807b9a708392216e3514ac",
+          "status": "pending_blob_upload",
+          "bytes": 147920,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "helios-collega-lach-12c2982728e7",
+          "filename": "helios-collega-lach.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+            "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 1271
+          },
+          "client": "Helios",
+          "role": null,
+          "sector": "Zorg",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 955,
+            "seconds": 38.2
+          },
+          "quality_notes": "Spontane lach aan tuintafel, informele zorgsetting; functie onbekend.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "12c2982728e7ecfdb0cd9865d32821249e9c9584dc6c9df421f7be8389503cd9",
+          "status": "pending_blob_upload",
+          "bytes": 100150,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "helios-behandelruimte-a0f73b8ba9de",
+          "filename": "helios-behandelruimte.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+            "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 1271
+          },
+          "client": "Helios",
+          "role": null,
+          "sector": "Zorg",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 620,
+            "seconds": 24.8
+          },
+          "quality_notes": "Twee medewerkers bij kleurrijke wand in behandelruimte.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "actie",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "a0f73b8ba9de6f1c022394db8567638ab2f484f8a57a3d8ba5053b2d1ff34136",
+          "status": "pending_blob_upload",
+          "bytes": 97028,
+          "processing": {
+            "crop": "720:940:0:0",
+            "color_adjustment": null,
+            "audio_removed": false,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bloem-pedagogisch-spel-4fb871570f63",
+          "filename": "bloem-pedagogisch-spel.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "pedagogisch_medewerker_-_vertical_-_short_-_zo_v1 (720p).mp4",
+            "sha256": "b14117b7a5c60b597322e37e8399171f120e8adf565a15836952aaab322d33b1",
+            "width": 720,
+            "height": 1280,
+            "fps": 24,
+            "frame_count": 690
+          },
+          "client": "Kinderdagverblijf Bloem",
+          "role": "Pedagogisch medewerker",
+          "sector": "Kinderopvang",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": 1.666667,
+          "source_timestamps": {
+            "start_frame": 269,
+            "end_frame_exclusive": 309,
+            "start_seconds": 11.208333,
+            "end_seconds_exclusive": 12.875
+          },
+          "quality_notes": "Medewerker speelt met kind; kind van achteren in beeld. Korte natuurlijke interactie, zonder tekst; rechten extra controleren.",
+          "homepage_card_score": 8.8,
+          "suggested_uses": [
+            "videocard",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "4fb871570f63ffc6a46f22e2d7cd56d84e05856d2509090dfb6e58df82cea8a0",
+          "status": "pending_blob_upload",
+          "bytes": 726954,
+          "processing": {
+            "crop": null,
+            "color_adjustment": null,
+            "audio_removed": true,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "innova-ggz-overleg-912e82b011a6",
+          "filename": "innova-ggz-overleg.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "innova_video-2_9x16_v1 (720p).mp4",
+            "sha256": "4c75040ed980d81675b2911507206ba34609185d71522371b3447a44b51862f8",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 864
+          },
+          "client": "Innova GGZ",
+          "role": null,
+          "sector": "GGZ",
+          "width": 522,
+          "height": 928,
+          "duration_seconds": 4.04,
+          "source_timestamps": {
+            "start_frame": 310,
+            "end_frame_exclusive": 411,
+            "start_seconds": 12.4,
+            "end_seconds_exclusive": 16.44
+          },
+          "quality_notes": "Afwisselende blikken en gebaren tijdens multidisciplinair overleg; dynamisch en zakelijk zonder interview als hoofdmoot.",
+          "homepage_card_score": 8.5,
+          "suggested_uses": [
+            "videocard",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "912e82b011a6941eec3bd8519cf93c676d5dd2d6f1b46cae79817d851c518471",
+          "status": "pending_blob_upload",
+          "bytes": 752384,
+          "processing": {
+            "crop": "per shot",
+            "color_adjustment": null,
+            "audio_removed": true,
+            "upscaled": false,
+            "crop_segments": [
+              {
+                "start_frame": 310,
+                "crop_xywh": [
+                  198,
+                  0,
+                  522,
+                  928
+                ]
+              },
+              {
+                "start_frame": 355,
+                "crop_xywh": [
+                  0,
+                  0,
+                  522,
+                  928
+                ]
+              },
+              {
+                "start_frame": 392,
+                "crop_xywh": [
+                  70,
+                  0,
+                  522,
+                  928
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "asset_id": "hupkes-wijma-houtbouw-a65e3321452e",
+          "filename": "hupkes-wijma-houtbouw.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+            "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 956
+          },
+          "client": "Hupkes Wijma",
+          "role": null,
+          "sector": "Houtbouw",
+          "width": 522,
+          "height": 928,
+          "duration_seconds": 3,
+          "source_timestamps": {
+            "start_frame": 62,
+            "end_frame_exclusive": 137,
+            "start_seconds": 2.48,
+            "end_seconds_exclusive": 5.48
+          },
+          "quality_notes": "Vakman verplaatst houten balk; drie camerahoeken, duidelijke beweging en herkenbaar vakmanschap.",
+          "homepage_card_score": 8.2,
+          "suggested_uses": [
+            "videocard",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "a65e3321452ec3458c3fddb82dadaf0588b30a19bd279c562d9006173d6809bd",
+          "status": "pending_blob_upload",
+          "bytes": 477452,
+          "processing": {
+            "crop": "522:928:98:0",
+            "color_adjustment": null,
+            "audio_removed": true,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "helios-directeur-in-beweging-9ea40daa90da",
+          "filename": "helios-directeur-in-beweging.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+            "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+            "width": 720,
+            "height": 1280,
+            "fps": 25,
+            "frame_count": 1271
+          },
+          "client": "Helios",
+          "role": "Directeur",
+          "sector": "Zorg",
+          "width": 522,
+          "height": 928,
+          "duration_seconds": 2.16,
+          "source_timestamps": {
+            "start_frame": 412,
+            "end_frame_exclusive": 466,
+            "start_seconds": 16.48,
+            "end_seconds_exclusive": 18.64
+          },
+          "quality_notes": "Directeur in lichte behandelomgeving; vriendelijke interactie en natuurlijke lach, vloeiende beweging.",
+          "homepage_card_score": 9,
+          "suggested_uses": [
+            "videocard",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "9ea40daa90dabe11d5c368fe8cce8d073cbfff1098b66929b2af1aae07d995ff",
+          "status": "pending_blob_upload",
+          "bytes": 540816,
+          "processing": {
+            "crop": "522:928:140:0",
+            "color_adjustment": null,
+            "audio_removed": true,
+            "upscaled": false
+          }
+        }
+      ]
     }
   ]
 }
