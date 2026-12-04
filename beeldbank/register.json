@@ -7605,6 +7605,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "gaia-field-research-still-0118-24b81b61dbf4",
+      "filename": "gaia-field-research-still-0118.webp",
+      "media_type": "image",
+      "client": "Gaia",
+      "role": "Veldwerker",
+      "sector": "Ecologie / natuuronderzoek",
+      "source": {
+        "filename": "gaia_-_veldwerker_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "1063406dfa6feaa534a070f7b0152dc0d0916a0cf84b565219aca35d6c81026d"
+      },
+      "width": 1280,
+      "height": 630,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 4.72
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        630
+      ],
+      "quality_notes": "Veldwerker met optisch instrument in natuurlijke buitenomgeving. Onderste subtitelzone uitgesneden.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "homepage_card_poster"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "24b81b61dbf4e914b9a7d25d811e33ea8354b65f425834c1b4d578e8f8a176d9",
+      "bytes": 93582,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/24b81b61dbf4e914b9a7d25d811e33ea8354b65f425834c1b4d578e8f8a176d9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:46.297Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
