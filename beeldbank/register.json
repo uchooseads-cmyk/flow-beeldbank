@@ -5381,6 +5381,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "calibris-senior-portret-2a31c88e8aa29fc9",
+      "filename": "calibris-senior-portret.webp",
+      "media_type": "image",
+      "client": "Calibris Advies",
+      "role": "Senior adviseur",
+      "sector": "Advies / zorg en arbeidsmarkt",
+      "source": {
+        "filename": "senior_adviseur-2_v3_9x16_v1 (720p).mp4",
+        "sha256": "11242c924e31035b03936c696816e3d2aeaf82f64faae9079783782a33e81045",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 45.64,
+        "campaign_role": "Senior adviseur"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 9.8,
+        "frame_index_zero_based": 245
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "quality_notes": "Ongedwongen glimlach in vergaderruimte.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "2a31c88e8aa29fc92fbb82a337ec7be532f51b334442039a203436a1a0f802b8",
+      "bytes": 80124,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/2a31c88e8aa29fc92fbb82a337ec7be532f51b334442039a203436a1a0f802b8.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:26.222Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
