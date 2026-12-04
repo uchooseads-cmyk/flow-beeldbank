@@ -7246,6 +7246,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "helios-behandelruimte-a0f73b8ba9de",
+      "filename": "helios-behandelruimte.webp",
+      "media_type": "image",
+      "client": "Helios",
+      "role": null,
+      "sector": "Zorg",
+      "source": {
+        "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+        "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 1271
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 620,
+        "seconds": 24.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Twee medewerkers bij kleurrijke wand in behandelruimte.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "actie",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a0f73b8ba9de6f1c022394db8567638ab2f484f8a57a3d8ba5053b2d1ff34136",
+      "bytes": 97028,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a0f73b8ba9de6f1c022394db8567638ab2f484f8a57a3d8ba5053b2d1ff34136.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:44.112Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
