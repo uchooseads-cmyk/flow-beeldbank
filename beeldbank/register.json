@@ -7200,6 +7200,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "helios-collega-lach-12c2982728e7",
+      "filename": "helios-collega-lach.webp",
+      "media_type": "image",
+      "client": "Helios",
+      "role": null,
+      "sector": "Zorg",
+      "source": {
+        "filename": "helios_-_9-16_manager_zorg_v3_v1 (720p).mp4",
+        "sha256": "fc2b96078a1257ca5aadcd5b4f5230d48f4e7f1cdaceffb6890611e75888b401",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 1271
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 955,
+        "seconds": 38.2
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Spontane lach aan tuintafel, informele zorgsetting; functie onbekend.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "12c2982728e7ecfdb0cd9865d32821249e9c9584dc6c9df421f7be8389503cd9",
+      "bytes": 100150,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/12c2982728e7ecfdb0cd9865d32821249e9c9584dc6c9df421f7be8389503cd9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:40.641Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
