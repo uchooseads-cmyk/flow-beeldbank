@@ -2237,6 +2237,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "walhout-haven-boot-clip-30ac332307c4",
+      "filename": "walhout-haven-boot.mp4",
+      "media_type": "video",
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "4315407b5fb2c0e3b275ce7ce56f9d0e1de135b505e3aa9865a09f0732bc3048"
+      },
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": 1.28,
+      "source_timestamps": {
+        "start_seconds": 61.88,
+        "end_seconds_exclusive": 63.16
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        640
+      ],
+      "quality_notes": "Varende boot met twee medewerkers, levendige haven; brede uitsnede, zeer kort voor zelfstandige loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_reserve",
+        "case",
+        "actie"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "30ac332307c443761e17ddfc4816dc3edccdc8421e3fc61e34f1ab1f405e4449",
+      "bytes": 422851,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/30ac332307c443761e17ddfc4816dc3edccdc8421e3fc61e34f1ab1f405e4449.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:00.983Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
