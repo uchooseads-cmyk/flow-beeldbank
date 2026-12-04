@@ -5179,6 +5179,61 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "anb-team-buiten-9731bdf63926eb31",
+      "filename": "anb-team-buiten.mp4",
+      "media_type": "video",
+      "client": "ANB",
+      "role": null,
+      "sector": "Accountancy",
+      "source": {
+        "filename": "anb_-_relatiebeheerder_samenstelpraktijk_v3_v1 (720p).mp4",
+        "sha256": "d0d0730b8391880117a94c7226430ef5fabe22a191c4623ccd3d03b5298d00a6",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 44.64,
+        "campaign_role": "Relatiebeheerder samenstelpraktijk"
+      },
+      "width": 1280,
+      "height": 620,
+      "duration_seconds": 2.16,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 29.88,
+            "end_seconds_exclusive": 30.96
+          },
+          {
+            "start_seconds": 31.52,
+            "end_seconds_exclusive": 32.6
+          }
+        ]
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        620
+      ],
+      "quality_notes": "Collega’s wandelen en lachen buiten; dynamiek en groepsvariatie. Liggende bron, geschikt voor brede cards; niet automatisch als smalle card uitsnijden.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_videocard_wide",
+        "muted_autoplay"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9731bdf63926eb31be798f3b2460cc8b1d80443e30dd858fbb7e0ac518676d3d",
+      "bytes": 1229627,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/9731bdf63926eb31be798f3b2460cc8b1d80443e30dd858fbb7e0ac518676d3d.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:13.174Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
