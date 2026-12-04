@@ -4528,6 +4528,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-hellemans-installatieadvies-a172c0c5dd63",
+      "filename": "hellemans-installatieadvies.mp4",
+      "media_type": "video",
+      "client": "Hellemans Energy Consultancy",
+      "role": null,
+      "sector": "Energieadvies",
+      "source": {
+        "filename": "werken_bij_hellemans_-_(9x16)_v2 (720p).mp4",
+        "sha256": "6d8a435c5b59f21219c2980f07b5c4f1d9354351230584b4a833bafb758cec32",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": 2.72,
+      "source_timestamps": {
+        "start": 23.24,
+        "end": 25.96
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Twee professionals wijzen installatie aan; duidelijke handeling, omgeving onderscheidt van kantoorportretten.",
+      "homepage_card_score": 8.8,
+      "suggested_uses": [
+        "homepage-videocard"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a172c0c5dd6317dc4dcbb38c3d7aef37a1ad2a0fc78f29e5dc855522504c5ec1",
+      "bytes": 704182,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/a172c0c5dd6317dc4dcbb38c3d7aef37a1ad2a0fc78f29e5dc855522504c5ec1.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:23.560Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
