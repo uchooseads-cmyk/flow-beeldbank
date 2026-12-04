@@ -3129,6 +3129,41 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "still-thermatras-buiten-3c615f2bf1cf",
+      "filename": "thermatras-buiten.webp",
+      "media_type": "image",
+      "client": "Thermatras",
+      "role": "Monteur",
+      "sector": "Technische isolatie",
+      "source": {
+        "filename": "thermatras_def_9-16_v1 (720p).mp4",
+        "sha256": "d3ede03554bfb1b46e587abc77d22885247c7bad47e04bfcccf41192df850f16"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 22.16
+      },
+      "crop_xywh": null,
+      "quality_notes": "Ervaren monteur in beweging voor historisch pand; oorspronkelijke resolutie, geen kunstmatige verscherping of opschaling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "3c615f2bf1cf61b2bcb17c2fbd2708509f16a92003e42a0be50d25233a3271b8",
+      "bytes": 112618,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/3c615f2bf1cf61b2bcb17c2fbd2708509f16a92003e42a0be50d25233a3271b8.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:19.535Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
