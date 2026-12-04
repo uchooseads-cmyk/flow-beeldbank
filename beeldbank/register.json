@@ -3275,6 +3275,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-3a5ec09b4f0c8259d6357c8f",
+      "filename": "tcr-portret.webp",
+      "media_type": "image",
+      "client": "TCR",
+      "role": "Monteur",
+      "sector": "Luchthavenmaterieel",
+      "source": {
+        "filename": "tcr_brain_v2_9x16_v1 (720p).mp4",
+        "sha256": "0ac260149cc416d5d99f74d1e1ac0d115eff18e4839693842c93239927bd3570",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 18.32,
+        "frame_index": 458
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Scherp, natuurlijke glimlach, werkplaats zichtbaar. 4:5 crop verwijdert ondertiteling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portrait",
+        "sector_page",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "3a5ec09b4f0c8259d6357c8fd48260bbedfe1ffa8040b036acf46a797b6c1d9c",
+      "bytes": 61236,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/3a5ec09b4f0c8259d6357c8fd48260bbedfe1ffa8040b036acf46a797b6c1d9c.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:33.249Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
