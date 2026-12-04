@@ -6704,6 +6704,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "intergarde-deurcontrole-e6f2a216321c",
+      "filename": "intergarde-deurcontrole.webp",
+      "media_type": "image",
+      "client": "Intergarde",
+      "role": "Mobiel surveillant",
+      "sector": "Beveiliging",
+      "source": {
+        "filename": "intergarde_-_9x16_mobiel_surveillant_v2_v1 (720p).mp4",
+        "sha256": "97b0ea8cb81474dffd1b8d1b6373c1bc4a83b427926d105db066150f2d3aace8",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 764
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 310,
+        "seconds": 12.4
+      },
+      "crop_xywh": null,
+      "quality_notes": "Surveillant bij glazen entree; tekstvrije overgang en werkcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "actie",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "e6f2a216321c7816efbc87111b6d73dfe5245bcbaebb1a90824f882d2ec7a6f6",
+      "bytes": 82032,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/e6f2a216321c7816efbc87111b6d73dfe5245bcbaebb1a90824f882d2ec7a6f6.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:05.380Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
