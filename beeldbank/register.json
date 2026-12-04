@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "flow-in-motion",
   "created_at": "2026-12-04",
-  "status": "partial_central_register",
+  "status": "legacy_deployment_assets_migrated_historical_inventory_unreconciled",
   "storage": {
     "provider": "Vercel Blob",
     "store_name": "flow-beeldbank",
@@ -10,7 +10,9 @@
     "project_id": "prj_C5kiCJ9636xUkUvKM9HIfRS66rRe",
     "project_connection_verified": true,
     "store_details_verified": false,
-    "upload_verified": false
+    "upload_verified": true,
+    "access": "public",
+    "verified_blob_host": "cpaykzqcn56bqprk.public.blob.vercel-storage.com"
   },
   "register": {
     "provider": "GitHub",
@@ -49,9 +51,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-bc197174392df9ab65609aa2f72c159946cc26e8/belisol-hover.mp4",
+      "sha256": "48ba12f9aabeae5faf9844d68085e6e3ec566fadce7b758a98f0d72a9380f3f7",
+      "status": "migrated_verified",
+      "bytes": 519886,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-e0b12aea847e19e2d188d10b930ed253935952f0",
@@ -73,9 +81,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-e0b12aea847e19e2d188d10b930ed253935952f0/bouwend-hover.mp4",
+      "sha256": "e23e38a33a94793b8cfccd40a7092045920eccb2ce0e010e443a5e37d92e52d4",
+      "status": "migrated_verified",
+      "bytes": 396523,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-af74aeb85e46e4f9eff88d941061cd3fdd77e943",
@@ -97,9 +111,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-af74aeb85e46e4f9eff88d941061cd3fdd77e943/brug-hover.mp4",
+      "sha256": "4aa7ece079d28b496d5c9b7a14719f02a48c6e3f8e7884dbee842949135f0054",
+      "status": "migrated_verified",
+      "bytes": 442713,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-9f08344da7b0e0f4256c802a5b39e45a5cf4070b",
@@ -121,9 +141,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-9f08344da7b0e0f4256c802a5b39e45a5cf4070b/flow-chair-motion.webp",
+      "sha256": "089e67d50bc1ceb642e0b6421955730f0ba303d90cdb2dd57496e8d135a0288f",
+      "status": "migrated_verified",
+      "bytes": 102482,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-793007256f0c4819ecae7dce679b1fe15cc40911",
@@ -145,9 +171,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-793007256f0c4819ecae7dce679b1fe15cc40911/flow-chair-still.webp",
+      "sha256": "6b8b84dd796ebd4b5b02407d802a3fbbd00a6a4a3c48935a15bb114319c9e343",
+      "status": "migrated_verified",
+      "bytes": 8172,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-4fa842e8c995bf2177a7c0a572de7d3a225dc75c",
@@ -169,9 +201,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-4fa842e8c995bf2177a7c0a572de7d3a225dc75c/flow-form-logo-color.svg",
+      "sha256": "0199384e2f78c430f17dccdeab2616f476e436e4bf3546ea2f460523824bc253",
+      "status": "migrated_verified",
+      "bytes": 2724,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-6fef1ba2636587085125a79d0f5f3dc408f154af",
@@ -193,9 +231,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-6fef1ba2636587085125a79d0f5f3dc408f154af/flow-form-logo.svg",
+      "sha256": "8d6de656ed967b469f0b47d19278f0d66c38c1b6f77ea531a1aac5b9eadfdc2f",
+      "status": "migrated_verified",
+      "bytes": 2724,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-c381015fc369f57f9bb4dd68644738c40c9f2dfe",
@@ -217,9 +261,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-c381015fc369f57f9bb4dd68644738c40c9f2dfe/intergarde-hover.mp4",
+      "sha256": "c104cb8b85bab6be9e681d2a8bccc1d3a97b09bf8d9c6a16d84498d5de458d85",
+      "status": "migrated_verified",
+      "bytes": 913218,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-8a198232d0bdf6c745d05a6a01aa9c6c639df90c",
@@ -241,9 +291,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-8a198232d0bdf6c745d05a6a01aa9c6c639df90c/metaal-clean.webp",
+      "sha256": "db26d32227c1251104f5fb95c4ff07baef42d3676ff7a4d0e169c78bb6412511",
+      "status": "migrated_verified",
+      "bytes": 20394,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-4a33acb365a85dd0417bb526b23874d51d376e56",
@@ -265,9 +321,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-4a33acb365a85dd0417bb526b23874d51d376e56/metaal-wide.webp",
+      "sha256": "0f339246b4bbd82d9b031ee6b911b5021e053a2d8480f627f594eca018c202ac",
+      "status": "migrated_verified",
+      "bytes": 19028,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-578079800f1eb25388bddae23922bd106effa984",
@@ -289,9 +351,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-578079800f1eb25388bddae23922bd106effa984/result-belisol-logo.svg",
+      "sha256": "605547d54bebd8c285049a609f7b1307eabee4307e27fa35b3de202651c98bfe",
+      "status": "migrated_verified",
+      "bytes": 2648,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-ccf457daa9b577012aad75ca85f76b5c90186f02",
@@ -313,9 +381,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-ccf457daa9b577012aad75ca85f76b5c90186f02/result-belisol.webp",
+      "sha256": "80bf201a5b7d69398fad7aa9e986c20808e9fd301efaabbcebc7e22722db3687",
+      "status": "migrated_verified",
+      "bytes": 12436,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-397a48d1bfcb4bbded93b7283cb90a72956823ab",
@@ -337,9 +411,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-397a48d1bfcb4bbded93b7283cb90a72956823ab/result-groupwise-logo.svg",
+      "sha256": "c0ca097daedc21e15fb8f23d9e807a0a429935553d12bc3e09e7d10dec1c3a90",
+      "status": "migrated_verified",
+      "bytes": 2797,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-2ecd3f9de42b383ea3140b330984bca0e3e9daa0",
@@ -361,9 +441,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-2ecd3f9de42b383ea3140b330984bca0e3e9daa0/result-groupwise.webp",
+      "sha256": "72d8a750a965ee59b0697e9177888407c21e611f608f0ec1be7b70631ff85bcd",
+      "status": "migrated_verified",
+      "bytes": 12758,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-4df380c10eecf6a6361eb9414190a75b40e95181",
@@ -385,9 +471,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-4df380c10eecf6a6361eb9414190a75b40e95181/result-nd-logo.webp",
+      "sha256": "42cc0db1dd0cdbd422f85fe8eb727c39a8566d36d9c5e66b04c4b41cf3ecf836",
+      "status": "migrated_verified",
+      "bytes": 9480,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-d1a1db8ede450f72f8fc46bbc180d037770c12a2",
@@ -409,9 +501,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-d1a1db8ede450f72f8fc46bbc180d037770c12a2/result-nd.webp",
+      "sha256": "af89182d961ce8ed73127caf912a279b722913bdbb41ce35b696ca122a8d5808",
+      "status": "migrated_verified",
+      "bytes": 8838,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-386a6386d941be941d7b2de7bafc8e28bc5e992b",
@@ -433,9 +531,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-386a6386d941be941d7b2de7bafc8e28bc5e992b/rse-clean.webp",
+      "sha256": "4ec27843a09426fe72d752ca58a853117c6d97d23ce61b6bbf52df27f696a1b1",
+      "status": "migrated_verified",
+      "bytes": 14082,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-c47e3993cdffce13a4441f4e39912f493903078e",
@@ -457,9 +561,15 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-c47e3993cdffce13a4441f4e39912f493903078e/rse-wide.webp",
+      "sha256": "779f159660c15f80d6b31d45b9ea3543bfeffcac8470fb8bac4775642fb36488",
+      "status": "migrated_verified",
+      "bytes": 16504,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     },
     {
       "asset_id": "legacy-b755f7b6a2e292cfdceba3add446fad0ad57495a",
@@ -481,9 +591,22 @@
       "homepage_card_score": null,
       "suggested_uses": [],
       "rights_status": "unverified",
-      "blob_url": null,
-      "sha256": null,
-      "status": "reference_only_not_migrated"
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/legacy/legacy-b755f7b6a2e292cfdceba3add446fad0ad57495a/system-profiles.webp",
+      "sha256": "91b4ff7608a73f5dd71e1172cfe2951b15eee743bb50531f0b8025131f4ebbc4",
+      "status": "migrated_verified",
+      "bytes": 12568,
+      "migration": {
+        "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+        "method": "source_sha1_checked_blob_size_checked",
+        "date": "2026-12-04"
+      }
     }
-  ]
+  ],
+  "migration": {
+    "verified_count": 19,
+    "source": "deployment src/media/",
+    "deployment_id": "dpl_7iTUdiwRkCPMXMBFKotTaGv76rTX",
+    "date": "2026-12-04",
+    "historical_inventory_fully_reconciled": false
+  }
 }
