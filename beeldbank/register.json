@@ -1607,6 +1607,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "dinoland-climbing-0326-2cc649d9cbb0",
+      "filename": "dinoland-climbing-0326.webp",
+      "media_type": "image",
+      "client": "Dinoland",
+      "role": null,
+      "sector": "Recreatie",
+      "source": {
+        "filename": "dinoland_reel_v3_1920x1080_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1080,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 13.04
+      },
+      "crop_xywh": [
+        0,
+        200,
+        720,
+        1080
+      ],
+      "quality_notes": "Helm en klimparcours; ongebruikelijke werkomgeving",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "action",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "2cc649d9cbb08fbaf667d6953a181cfa619d64ed3f4dd9e1d67c2a6bb485cfbe",
+      "bytes": 635570,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/2cc649d9cbb08fbaf667d6953a181cfa619d64ed3f4dd9e1d67c2a6bb485cfbe.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:50.734Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
