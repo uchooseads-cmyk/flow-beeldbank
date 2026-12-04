@@ -4758,6 +4758,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-vogels-v-portret-collega-09b7db5bacce",
+      "filename": "vogels-v-portret-collega.webp",
+      "media_type": "image",
+      "client": "Vogels Constructeur Uitvoering",
+      "role": null,
+      "sector": "Constructieve engineering / bouw",
+      "source": {
+        "filename": "vogels_-_9-16_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "e3c25a5bb8137cba726f7044c6ca8a023b700797a5cf0de4e95729a98c51c72d",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 12.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Spontaan lachende collega aan tafel; sterk portret.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "09b7db5bacceec295752ef5ebe9e83af9b1502392246e9d96066caf5d0c5545b",
+      "bytes": 79040,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/09b7db5bacceec295752ef5ebe9e83af9b1502392246e9d96066caf5d0c5545b.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:40.412Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
