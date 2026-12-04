@@ -3059,6 +3059,41 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "still-instain-installatie-da0cd06098f2",
+      "filename": "instain-installatie.webp",
+      "media_type": "image",
+      "client": "Instain",
+      "role": "Installatiemonteur",
+      "sector": "Installatietechniek",
+      "source": {
+        "filename": "9-16_-_instain_-_installatiemonteur_v2_v1 (720p).mp4",
+        "sha256": "ca5ad8877a691b4550b05595806475ea4e3f5b084e6c03749f9df542a1586afb"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 21.76
+      },
+      "crop_xywh": null,
+      "quality_notes": "Monteur aan het werk met expansievat; oorspronkelijke resolutie, geen kunstmatige verscherping of opschaling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "da0cd06098f222633f0849a32586501422a6375ef1919a1b1ee39136534c7e16",
+      "bytes": 90364,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/da0cd06098f222633f0849a32586501422a6375ef1919a1b1ee39136534c7e16.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:13.186Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
