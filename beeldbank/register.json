@@ -2820,6 +2820,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "ndb-lesgeven-lach-clip-41e99624de88",
+      "filename": "ndb-lesgeven-lach-clip.mp4",
+      "media_type": "video",
+      "client": "Nederlands de Baas",
+      "role": null,
+      "sector": "Taalonderwijs / inburgering",
+      "source": {
+        "filename": "nederlands_de_baas_-_vacaturevideo_-_logo_-_flow_-_9x16_-_02_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "1ff14d34f3a1a42bda978730d3888fcb04c3186baaa9b9a3ef768f3081c383b4"
+      },
+      "width": 720,
+      "height": 864,
+      "duration_seconds": 1.36,
+      "source_timestamps": {
+        "start_seconds": 14.72,
+        "end_seconds_exclusive": 16.08,
+        "start_frame": 368,
+        "end_frame_exclusive": 402
+      },
+      "crop_xywh": [
+        0,
+        132,
+        720,
+        864
+      ],
+      "quality_notes": "Spontane lach en gebaren tijdens les; logo en ondertiteling uitgesneden, sterke menselijke uitstraling.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "41e99624de887384111a6277fd12ac402ec3cacfc6d51060b7aeb216458f348f",
+      "bytes": 365259,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/41e99624de887384111a6277fd12ac402ec3cacfc6d51060b7aeb216458f348f.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:48.644Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
