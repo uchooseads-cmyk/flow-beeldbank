@@ -3695,6 +3695,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-aviaco-image-12fe35ca570aa89d",
+      "filename": "aviaco-lassen-2412.webp",
+      "media_type": "image",
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 24.12,
+        "frame_index": 603
+      },
+      "crop_xywh": null,
+      "quality_notes": "Licht en vonken, technische context; geen herkenbaar gezicht.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "12fe35ca570aa89d3594745939bc3f514312bafb9eb79d8f5541eb8c6508b100",
+      "bytes": 96800,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/12fe35ca570aa89d3594745939bc3f514312bafb9eb79d8f5541eb8c6508b100.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:10.886Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
