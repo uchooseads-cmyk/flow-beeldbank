@@ -6444,6 +6444,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-overleg-1d9e4122c2e5",
+      "filename": "autotaalglas-overleg.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 1275,
+        "seconds": 51
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Overleg tussen twee collega’s; scherpe gezichten, echte werksetting.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "actie"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "1d9e4122c2e5002cea8dedf6df7a01f6f85ee6327cfcaba5255c231ee58cc6d9",
+      "bytes": 59962,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/1d9e4122c2e5002cea8dedf6df7a01f6f85ee6327cfcaba5255c231ee58cc6d9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:44.818Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
