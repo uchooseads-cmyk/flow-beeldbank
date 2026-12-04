@@ -1650,6 +1650,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "dinoland-employee-0485-fbaa57d05df0",
+      "filename": "dinoland-employee-0485.webp",
+      "media_type": "image",
+      "client": "Dinoland",
+      "role": null,
+      "sector": "Recreatie",
+      "source": {
+        "filename": "dinoland_reel_v3_1920x1080_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1080,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 19.4
+      },
+      "crop_xywh": [
+        0,
+        200,
+        720,
+        1080
+      ],
+      "quality_notes": "Medewerker in recreatieomgeving, naturel portret",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portrait",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "fbaa57d05df0232444c85a5d061e80479706344863754c1c9aa4f78b590777f6",
+      "bytes": 541334,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/fbaa57d05df0232444c85a5d061e80479706344863754c1c9aa4f78b590777f6.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:55.036Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
