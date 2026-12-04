@@ -1230,6 +1230,49 @@
         "method": "source_sha1_checked_blob_size_checked",
         "date": "2026-12-04"
       }
+    },
+    {
+      "asset_id": "educom-portrait-smile-0146-cc7609c9e36a",
+      "filename": "educom-portrait-smile-0146.mp4",
+      "media_type": "video",
+      "client": "Educom",
+      "role": "IT-traineeship",
+      "sector": "IT",
+      "source": {
+        "filename": "educom_-_traineeship_it_x_flow_-_story_final_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 840,
+      "duration_seconds": 1.52,
+      "source_timestamps": {
+        "start_seconds": 5.84,
+        "end_seconds_exclusive": 7.36
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        840
+      ],
+      "quality_notes": "Glimlachend portret met natuurlijke handbeweging; uitsnede boven ondertiteling",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_card"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "cc7609c9e36a7613615bf60ae1c85502c9100d19744154d6cda6ce0a4f091d2a",
+      "bytes": 232035,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/cc7609c9e36a7613615bf60ae1c85502c9100d19744154d6cda6ce0a4f091d2a.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:23.853Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
