@@ -5569,6 +5569,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "falkom-technisch-overleg-00cc44316173c9ff",
+      "filename": "falkom-technisch-overleg.webp",
+      "media_type": "image",
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "width": 720,
+      "height": 930,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 19.8,
+        "frame_index_zero_based": 495
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        930
+      ],
+      "quality_notes": "Twee medewerkers kijken naar techniek in werkplaats, donkere bron licht opgehaald.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "00cc44316173c9ff3e6341b9f42ee3daac300bdd2613e4666865b6140baf26fd",
+      "bytes": 83124,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/00cc44316173c9ff3e6341b9f42ee3daac300bdd2613e4666865b6140baf26fd.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:38.842Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
