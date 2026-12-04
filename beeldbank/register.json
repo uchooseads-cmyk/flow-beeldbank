@@ -2421,6 +2421,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "parkstad-inspecteur-portret-still-af3120204660",
+      "filename": "parkstad-inspecteur-portret-still.webp",
+      "media_type": "image",
+      "client": "Parkstad Inspecties",
+      "role": "Zelfstandig E-inspecteur",
+      "sector": "Elektrotechnische inspectie",
+      "source": {
+        "filename": "parkstad_-_zelfstandig_e-inspecteur_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "a377b2d33527ec98dae6daa9592dd6c1e2e3b70fd1301bdcf671be3ac17e97d7"
+      },
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 41.12,
+        "frame_index": 1028
+      },
+      "crop_xywh": null,
+      "quality_notes": "Oudere medewerker met natuurlijke glimlach in technische kantoorruimte; geposeerd, tekstvrij.",
+      "homepage_card_score": 7.5,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "af31202046602ee94a039a9dac9647651e13a7b2f0f40e9f861525dc4e337fb5",
+      "bytes": 77110,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/af31202046602ee94a039a9dac9647651e13a7b2f0f40e9f861525dc4e337fb5.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:14.681Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
