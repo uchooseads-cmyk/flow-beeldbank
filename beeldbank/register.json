@@ -6223,6 +6223,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-team-33a98f309be1",
+      "filename": "autotaalglas-team.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 13,
+        "seconds": 0.52
+      },
+      "crop_xywh": null,
+      "quality_notes": "Drie collega’s samen in beweging; brede compositie.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "33a98f309be1aa744424e9d0d9a80c0e7a2eca55512dc59057d44fa2be86d79b",
+      "bytes": 75474,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/33a98f309be1aa744424e9d0d9a80c0e7a2eca55512dc59057d44fa2be86d79b.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:28.943Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
