@@ -3818,6 +3818,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-kabouterhuis-image-c7265fd2dfa9ca94",
+      "filename": "kabouterhuis-buitenportret-3784.webp",
+      "media_type": "image",
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 37.84,
+        "frame_index": 946
+      },
+      "crop_xywh": null,
+      "quality_notes": "Ontspannen glimlach tijdens gesprek.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c7265fd2dfa9ca94ed979c1ef552e0d5a0aa17da1290b83b7343d4a11147a989",
+      "bytes": 96638,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c7265fd2dfa9ca94ed979c1ef552e0d5a0aa17da1290b83b7343d4a11147a989.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:20.432Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
