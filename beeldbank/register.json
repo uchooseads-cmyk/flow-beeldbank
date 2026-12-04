@@ -5616,6 +5616,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "falkom-vrachtwagen-9893124e77e32739",
+      "filename": "falkom-vrachtwagen.webp",
+      "media_type": "image",
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "width": 720,
+      "height": 930,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 28,
+        "frame_index_zero_based": 700
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        930
+      ],
+      "quality_notes": "Reparatiemonteur naast vrachtwagen; duidelijke sectorcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9893124e77e32739cc50620841338a84d1f4021aa8c0c77b3937ff04d974bc0f",
+      "bytes": 93374,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9893124e77e32739cc50620841338a84d1f4021aa8c0c77b3937ff04d974bc0f.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:42.233Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
