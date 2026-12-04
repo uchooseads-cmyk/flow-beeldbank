@@ -1681,5 +1681,796 @@
       "crop_xyxy": null,
       "relative_path": "stills/base-werken-bij-portret-3700.webp"
     }
+  ],
+  "pending_batches": [
+    {
+      "batch_id": "2026-12-04-batch1-05cdf05c5091",
+      "status": "pending_blob_upload",
+      "created_at": "2026-12-04",
+      "notes": "Selectie lokaal geëxtraheerd. Blob-upload niet uitvoerbaar vanuit videobewerkomgeving; rechten voor publieke opslag niet afzonderlijk bevestigd. Geen publiceerbare assets totdat upload en rechten zijn geverifieerd. Autotaalglas brede crops moeten voor verticale kaarten per shot worden herkaderd. Visuele overlap met historische collectie niet volledig gecontroleerd.",
+      "source_package_filename": "FLOW_batch1_selectie.zip",
+      "assets": [
+        {
+          "asset_id": "belisol-portret-a152629bf70d",
+          "filename": "belisol-portret.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+            "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "Belisol",
+          "role": "Kozijnmonteur",
+          "sector": "Bouw/installatie",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 638,
+            "seconds": 25.52
+          },
+          "quality_notes": "Scherp, ontspannen blik; origineel kader zonder ondertiteling.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "portret"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "a152629bf70d207a9f138898140cb67b0f40c6d7f47b8536ae68dfffc119541e",
+          "status": "pending_blob_upload",
+          "bytes": 97836,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "belisol-collega-674ea506a5d4",
+          "filename": "belisol-collega.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+            "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "Belisol",
+          "role": null,
+          "sector": "Bouw/installatie",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 556,
+            "seconds": 22.24
+          },
+          "quality_notes": "Spontane lach, warme buitenbelichting; andere collega. Functie niet bevestigd.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "portret"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "674ea506a5d4e2687013515bad87a577a0e9fe43b302766f378cf31560d62318",
+          "status": "pending_blob_upload",
+          "bytes": 100982,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "belisol-montage-be5d059af101",
+          "filename": "belisol-montage.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+            "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "Belisol",
+          "role": "Kozijnmonteur",
+          "sector": "Bouw/installatie",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 286,
+            "seconds": 11.44
+          },
+          "quality_notes": "Montage in context, ondertiteling weggesneden; zichtbaar vakmanschap.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "actie"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "be5d059af10131873ead26b10e5838c18fc9d69dd7b062a568a9334dd9c88e34",
+          "status": "pending_blob_upload",
+          "bytes": 84728,
+          "processing": {
+            "crop": "720:940:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "belisol-hijswerk-19e48a47dbf1",
+          "filename": "belisol-hijswerk.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+            "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "Belisol",
+          "role": "Kozijnmonteur",
+          "sector": "Bouw/installatie",
+          "width": 720,
+          "height": 940,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 255,
+            "seconds": 10.2
+          },
+          "quality_notes": "Kraan en kozijn tegen blauwe lucht; contrasterend actiebeeld.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "19e48a47dbf162d08632c9b31beff6567f309c8f4e87c942b4c1afebb85100bb",
+          "status": "pending_blob_upload",
+          "bytes": 54734,
+          "processing": {
+            "crop": "720:940:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "belisol-actie-ca826638cbfc",
+          "filename": "belisol-actie.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+            "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "Belisol",
+          "role": "Kozijnmonteur",
+          "sector": "Bouw/installatie",
+          "width": 528,
+          "height": 938,
+          "duration_seconds": 2.32,
+          "source_timestamps": {
+            "start_seconds": 10.72,
+            "end_seconds_exclusive": 13.04
+          },
+          "quality_notes": "Verticaal gekaderd montagefragment, zonder tekst; twee opeenvolgende camerahoeken.",
+          "homepage_card_score": 7,
+          "suggested_uses": [
+            "videocard",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "ca826638cbfcae63ead4e34cb0db956859a3280d6edd96c187dfedba7445556d",
+          "status": "pending_blob_upload",
+          "bytes": 471193,
+          "processing": {
+            "crop": "528:938:118:0",
+            "audio_removed": true,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "verisure-chivaira-buiten-9c530604eb01",
+          "filename": "verisure-chivaira-buiten.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "klantenservice_-_chivaira_-_verdienen_v1 (720p).mp4",
+            "sha256": "d2130d30d5cedab3cef5dd5eea43b4d2d89a71fedc4ea9ccce07bfe478d82e4f",
+            "width": 720,
+            "height": 1280,
+            "fps": 24
+          },
+          "client": "Verisure",
+          "role": "Klantenservice",
+          "sector": "Beveiligingsdiensten",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 84,
+            "seconds": 3.5
+          },
+          "quality_notes": "Ontspannen glimlach buiten, geen advertentietekst in het gekozen frame.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "9c530604eb01e50e9913da68e3726990fd2c8bb7667886b48f26c07f545f3a40",
+          "status": "pending_blob_upload",
+          "bytes": 154528,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "verisure-chivaira-headset-80c160fecc44",
+          "filename": "verisure-chivaira-headset.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "klantenservice_-_chivaira_-_verdienen_v1 (720p).mp4",
+            "sha256": "d2130d30d5cedab3cef5dd5eea43b4d2d89a71fedc4ea9ccce07bfe478d82e4f",
+            "width": 720,
+            "height": 1280,
+            "fps": 24
+          },
+          "client": "Verisure",
+          "role": "Klantenservice",
+          "sector": "Beveiligingsdiensten",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 224,
+            "seconds": 9.333333
+          },
+          "quality_notes": "Headset en werkcontext; opname vóór animatie van de tekst.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "portret",
+            "klantcontact"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "80c160fecc44ddded72b272e2945411acdf8d327e3567af25d8d51bc3ea3bf06",
+          "status": "pending_blob_upload",
+          "bytes": 106876,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bp-larissa-portret-de0eb7218bfc",
+          "filename": "bp-larissa-portret.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "larissa_story_v1 (720p).mp4",
+            "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "BP",
+          "role": "Tankstationmedewerker",
+          "sector": "Retail/tankstation",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 319,
+            "seconds": 12.76
+          },
+          "quality_notes": "Buitenportret met natuurlijke glimlach; net vóór tekstoverlay.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "portret",
+            "case"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "de0eb7218bfcb7bd576c2cc1b9d2f41d4e955f9055c5cbc7f5d8ad9b50c0f2e9",
+          "status": "pending_blob_upload",
+          "bytes": 50346,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bp-larissa-klantcontact-a76eab2a0429",
+          "filename": "bp-larissa-klantcontact.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "larissa_story_v1 (720p).mp4",
+            "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "BP",
+          "role": "Tankstationmedewerker",
+          "sector": "Retail/tankstation",
+          "width": 720,
+          "height": 938,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 200,
+            "seconds": 8
+          },
+          "quality_notes": "Spontaan gesprek in winkel; onderschrift onder uitsnede.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "actie",
+            "klantcontact"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "a76eab2a0429de97c55f4c4739e398ec83dfd4883364e8226bbdc5ad0d643206",
+          "status": "pending_blob_upload",
+          "bytes": 65262,
+          "processing": {
+            "crop": "720:938:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bp-larissa-balie-6da1eed8b609",
+          "filename": "bp-larissa-balie.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "larissa_story_v1 (720p).mp4",
+            "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "BP",
+          "role": "Tankstationmedewerker",
+          "sector": "Retail/tankstation",
+          "width": 720,
+          "height": 1280,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 231,
+            "seconds": 9.24
+          },
+          "quality_notes": "Zichtbaar klantcontact achter de balie; tekstvrije overgang.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "6da1eed8b6094ea63b4982b4b1b395a1815ba38169f801f7fe289ead056b31d8",
+          "status": "pending_blob_upload",
+          "bytes": 127162,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "bp-larissa-winkel-82ee8baf520b",
+          "filename": "bp-larissa-winkel.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "larissa_story_v1 (720p).mp4",
+            "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+            "width": 720,
+            "height": 1280,
+            "fps": 25
+          },
+          "client": "BP",
+          "role": "Tankstationmedewerker",
+          "sector": "Retail/tankstation",
+          "width": 528,
+          "height": 938,
+          "duration_seconds": 3.8,
+          "source_timestamps": {
+            "start_seconds": 7.04,
+            "end_seconds_exclusive": 10.84
+          },
+          "quality_notes": "Winkelmedewerker in gesprek, afwisselende beelden bij de balie; tekstvrije verticale uitsnede.",
+          "homepage_card_score": 8,
+          "suggested_uses": [
+            "videocard"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "82ee8baf520b4264d3d9425ff58689a424bd0121844af3539dff880197a27545",
+          "status": "pending_blob_upload",
+          "bytes": 844911,
+          "processing": {
+            "crop": "528:938:96:0",
+            "audio_removed": true,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-team-33a98f309be1",
+          "filename": "autotaalglas-team.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 720,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 13,
+            "seconds": 0.52
+          },
+          "quality_notes": "Drie collega’s samen in beweging; brede compositie.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "33a98f309be1aa744424e9d0d9a80c0e7a2eca55512dc59057d44fa2be86d79b",
+          "status": "pending_blob_upload",
+          "bytes": 75474,
+          "processing": {
+            "crop": null,
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-kantoor-d3e00f6478aa",
+          "filename": "autotaalglas-kantoor.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 213,
+            "seconds": 8.52
+          },
+          "quality_notes": "Authentieke kantooromgeving; collega bij bureau, daglicht.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "d3e00f6478aa63668c36d429ef276c5574fb1c0325bfcb6e41717eb377c9a7db",
+          "status": "pending_blob_upload",
+          "bytes": 63946,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-kantoor-portret-ee7049acf89a",
+          "filename": "autotaalglas-kantoor-portret.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 313,
+            "seconds": 12.52
+          },
+          "quality_notes": "Collega bij bureau, natuurlijk moment; onderschrift verwijderd.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "portret"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "ee7049acf89ab4dd0c9415662a6a86d630909c0649a9896163d807629f3a5e08",
+          "status": "pending_blob_upload",
+          "bytes": 65556,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-headset-8e53277a1ed5",
+          "filename": "autotaalglas-headset.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 713,
+            "seconds": 28.52
+          },
+          "quality_notes": "Klantencontact via headset; professioneel en natuurlijk.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "portret",
+            "klantcontact"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "8e53277a1ed51823390f443f87b66a705b2ba6d81cd6770769c4030470ec7c2c",
+          "status": "pending_blob_upload",
+          "bytes": 42432,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-monteur-5b7189aeec1d",
+          "filename": "autotaalglas-monteur.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 913,
+            "seconds": 36.52
+          },
+          "quality_notes": "Actief aan autoruit; visueel verhaal, gereedschap en concentratie.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "actie"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "5b7189aeec1dbf67310dc050f900863976d79384d550aad7515da9e6e61cc514",
+          "status": "pending_blob_upload",
+          "bytes": 65946,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-overleg-1d9e4122c2e5",
+          "filename": "autotaalglas-overleg.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 1275,
+            "seconds": 51
+          },
+          "quality_notes": "Overleg tussen twee collega’s; scherpe gezichten, echte werksetting.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "actie"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "1d9e4122c2e5002cea8dedf6df7a01f6f85ee6327cfcaba5255c231ee58cc6d9",
+          "status": "pending_blob_upload",
+          "bytes": 59962,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-teamportret-9a6478e16acb",
+          "filename": "autotaalglas-teamportret.webp",
+          "media_type": "image",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": null,
+          "source_timestamps": {
+            "frame_index": 2400,
+            "seconds": 96
+          },
+          "quality_notes": "Groepsportret werkplaats; afwisseling ten opzichte van individuele portretten.",
+          "homepage_card_score": null,
+          "suggested_uses": [
+            "case",
+            "werkomgeving"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "9a6478e16acb7e30eca2f5ef8d1dcf6805535b171ae15b464fe2f242e5bb310c",
+          "status": "pending_blob_upload",
+          "bytes": 67240,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": false,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-werkplaats-17f95a44741f",
+          "filename": "autotaalglas-werkplaats.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": 2.6,
+          "source_timestamps": {
+            "start_seconds": 35.04,
+            "end_seconds_exclusive": 37.64
+          },
+          "quality_notes": "Werk aan autoruit, professionele werkplaats. Brede tekstvrije crop; verticaal herkaderen bij plaatsing.",
+          "homepage_card_score": 8,
+          "suggested_uses": [
+            "videocard"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "17f95a44741ffff7f156768f518a3442ad7df405a9bfa58fc576092a933fa58d",
+          "status": "pending_blob_upload",
+          "bytes": 572980,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": true,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        },
+        {
+          "asset_id": "autotaalglas-klantcontact-8a3505f52be9",
+          "filename": "autotaalglas-klantcontact.mp4",
+          "media_type": "video",
+          "source": {
+            "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+            "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+            "width": 1280,
+            "height": 720,
+            "fps": 25
+          },
+          "client": "Autotaalglas",
+          "role": null,
+          "sector": "Automotive",
+          "width": 1280,
+          "height": 600,
+          "duration_seconds": 4,
+          "source_timestamps": {
+            "start_seconds": 26,
+            "end_seconds_exclusive": 30
+          },
+          "quality_notes": "Klantcontact, twee natuurlijke camerahoeken. Brede tekstvrije crop; verticaal per shot herkaderen bij plaatsing.",
+          "homepage_card_score": 9,
+          "suggested_uses": [
+            "videocard"
+          ],
+          "rights_status": "unverified",
+          "blob_url": null,
+          "sha256": "8a3505f52be92e51279b961991e1a7b8bf88b441ac338f28eb4e84a8ee52a995",
+          "status": "pending_blob_upload",
+          "bytes": 745267,
+          "processing": {
+            "crop": "1280:600:0:0",
+            "audio_removed": true,
+            "color_adjustment": null,
+            "upscaled": false
+          }
+        }
+      ]
+    }
   ]
 }
