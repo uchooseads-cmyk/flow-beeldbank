@@ -7335,6 +7335,54 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "hupkes-wijma-houtbouw-a65e3321452e",
+      "filename": "hupkes-wijma-houtbouw.mp4",
+      "media_type": "video",
+      "client": "Hupkes Wijma",
+      "role": null,
+      "sector": "Houtbouw",
+      "source": {
+        "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+        "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 956
+      },
+      "width": 522,
+      "height": 928,
+      "duration_seconds": 3,
+      "source_timestamps": {
+        "start_frame": 62,
+        "end_frame_exclusive": 137,
+        "start_seconds": 2.48,
+        "end_seconds_exclusive": 5.48
+      },
+      "crop_xywh": [
+        98,
+        0,
+        522,
+        928
+      ],
+      "quality_notes": "Vakman verplaatst houten balk; drie camerahoeken, duidelijke beweging en herkenbaar vakmanschap.",
+      "homepage_card_score": 8.2,
+      "suggested_uses": [
+        "videocard",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a65e3321452ec3458c3fddb82dadaf0588b30a19bd279c562d9006173d6809bd",
+      "bytes": 477452,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/a65e3321452ec3458c3fddb82dadaf0588b30a19bd279c562d9006173d6809bd.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:54.835Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
