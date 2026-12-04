@@ -4069,6 +4069,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-vds-video-38cd11d65bc0bfea",
+      "filename": "vds-inspecteur-portret-3404.mp4",
+      "media_type": "video",
+      "client": "VdS Nederland",
+      "role": "Inspecteur sprinklerinstallaties",
+      "sector": "Brandveiligheid / techniek",
+      "source": {
+        "filename": "9-16_-_inspecteur_nat_-_vds_v1_v1 (720p).mp4",
+        "sha256": "f765f097acc75024d359645dcbe516f5140b46471d04e5a91fabd66aae2ca143",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.8,
+      "source_timestamps": {
+        "start_seconds": 34.04,
+        "end_seconds": 36.84,
+        "end_exclusive": true
+      },
+      "crop_xywh": null,
+      "quality_notes": "Rustige zelfverzekerde uitstraling in lichte bedrijfshal; subtiele camerabeweging.",
+      "homepage_card_score": 8.1,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "38cd11d65bc0bfea2ca100c01e45cc0dd1bc0f6584d993edd1319bca2a0d08be",
+      "bytes": 728359,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/38cd11d65bc0bfea2ca100c01e45cc0dd1bc0f6584d993edd1319bca2a0d08be.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:42.876Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
