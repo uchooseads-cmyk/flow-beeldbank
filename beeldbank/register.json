@@ -5710,6 +5710,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "civil-support-portret-3c33afb71564a70f",
+      "filename": "civil-support-portret.webp",
+      "media_type": "image",
+      "client": "Civil Support",
+      "role": null,
+      "sector": "Civiele techniek / openbare ruimte",
+      "source": {
+        "filename": "civil_support_-_1080x1080_-_bas_-_v1_v1 (720p).mp4",
+        "sha256": "1f77cab421bada61e89760a3ae11d20d7a39bfff70f1d962b78a7c79c87be03d",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 37,
+        "campaign_role": null
+      },
+      "width": 720,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 31.6,
+        "frame_index_zero_based": 790
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        720
+      ],
+      "quality_notes": "Ontspannen portret met gevouwen armen, tekstvrij.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "3c33afb71564a70f801ebced77572f77a315d2626a011b2490e6ca16eb55cc9c",
+      "bytes": 81200,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/3c33afb71564a70f801ebced77572f77a315d2626a011b2490e6ca16eb55cc9c.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:48.409Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
