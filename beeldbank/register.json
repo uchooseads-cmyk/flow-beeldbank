@@ -1680,6 +1680,545 @@
       "bytes": 73372,
       "crop_xyxy": null,
       "relative_path": "stills/base-werken-bij-portret-3700.webp"
+    },
+    {
+      "asset_id": "beentjes-uitvoerder-portret-still-a030b866736a",
+      "filename": "beentjes-uitvoerder-portret.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_uitvoerder_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Beentjes GWW",
+      "role": "Uitvoerder",
+      "sector": "Grond-, weg- en waterbouw",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 36.88
+      },
+      "quality_notes": "Portret op bouwplaats, natuurlijke glimlach; scherp, origineel verticaal.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "portret",
+        "case",
+        "poster"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "a030b866736ae308f601427a4968e7bbaff99f9d7b0d130e1caadda827207b1d",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 118770,
+      "proposed_blob_path": "stills/beentjes-uitvoerder-portret-still-a030b866736a.webp",
+      "processing": {
+        "crop": null,
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "beentjes-machinist-actie-still-006e78a96832",
+      "filename": "beentjes-machinist-actie.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 32
+      },
+      "quality_notes": "Bediening bouwmachine; duidelijk actiebeeld in werkomgeving.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "poster",
+        "case",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "006e78a9683201c3b9252024ad653d0857f1518e05e5decc757e0d3b68d5f70d",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 126570,
+      "proposed_blob_path": "stills/beentjes-machinist-actie-still-006e78a96832.webp",
+      "processing": {
+        "crop": null,
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "beentjes-collega-koffie-still-bcd3e383f1d1",
+      "filename": "beentjes-collega-koffie.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "width": 720,
+      "height": 880,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 9.8
+      },
+      "quality_notes": "Candid lachende collega bij koffiebar; onderste deel afgesneden om ondertiteling te verwijderen.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "portret",
+        "werksfeer"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "bcd3e383f1d175bbb088ffb1a57d444e79faeeedef2e98bbf7a0a21fedd1baa1",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 124778,
+      "proposed_blob_path": "stills/beentjes-collega-koffie-still-bcd3e383f1d1.webp",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 880
+        },
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "schuts-team-overleg-still-71fcc7b7b0b5",
+      "filename": "schuts-team-overleg.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_schuts_def_16-9_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Schuts Installatietechniek",
+      "role": null,
+      "sector": "Installatietechniek",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 6.2
+      },
+      "quality_notes": "Team rond technische tekeningen; natuurlijke samenwerking, horizontaal.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "team",
+        "case"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "71fcc7b7b0b555a50d248367c58078e08415e614d5b6fae2fa9fbdf6bc92b39a",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 140968,
+      "proposed_blob_path": "stills/schuts-team-overleg-still-71fcc7b7b0b5.webp",
+      "processing": {
+        "crop": null,
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "schuts-installatie-samen-still-f5b2b9855caf",
+      "filename": "schuts-installatie-samen.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_schuts_def_16-9_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Schuts Installatietechniek",
+      "role": null,
+      "sector": "Installatietechniek",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 13
+      },
+      "quality_notes": "Twee medewerkers bij installatie; echte technische context, iets donker.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "actie",
+        "case"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "f5b2b9855caf4dd68e956d78b619f3d0ed7537d180a3fc8f957eb6f00ae95e03",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 133630,
+      "proposed_blob_path": "stills/schuts-installatie-samen-still-f5b2b9855caf.webp",
+      "processing": {
+        "crop": null,
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "walhout-adviseur-overleg-still-c88cdf7a4030",
+      "filename": "walhout-adviseur-overleg.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 54.8
+      },
+      "quality_notes": "Vrouw tijdens zakelijk overleg, teal en warm groen; ondertiteling uitgesneden.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "portret",
+        "case",
+        "poster"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "c88cdf7a403070bd30abb3e0ba76c5315e97389df945ff9c4d7fde91ca9faf80",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 117120,
+      "proposed_blob_path": "stills/walhout-adviseur-overleg-still-c88cdf7a4030.webp",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "walhout-technische-werkplek-still-fbb998f2e931",
+      "filename": "walhout-technische-werkplek.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 45.4
+      },
+      "quality_notes": "Medewerkers aan beeldschermen; engineering-achtige kantoorcontext; ondertiteling uitgesneden.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "werkplek",
+        "case"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "fbb998f2e931b017c7b8bd3963df47451acba13fa6a252128c0bd93e09c8ba63",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 103690,
+      "proposed_blob_path": "stills/walhout-technische-werkplek-still-fbb998f2e931.webp",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "walhout-haven-boot-still-03f62c97e880",
+      "filename": "walhout-haven-boot.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 62.4
+      },
+      "quality_notes": "Twee medewerkers met reddingsvesten in havenboot; uitgesneden ondertiteling, dynamische omgeving.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "case",
+        "actie",
+        "werksfeer"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "03f62c97e88084cfae59a3060246734f44869c18198ca26856a29f8edb6fa7ea",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 135494,
+      "proposed_blob_path": "stills/walhout-haven-boot-still-03f62c97e880.webp",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": null,
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "beentjes-machinist-actie-clip-1962cec3661c",
+      "filename": "beentjes-machinist-actie.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.52,
+      "source_timestamps": {
+        "start_seconds": 31,
+        "end_seconds_exclusive": 32.52
+      },
+      "quality_notes": "Dynamische machinebediening; wide naar close, heldere orange/blue contrasten; kort voor zelfstandige loop.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "1962cec3661c4ea590c8fba0ffffd75fb7fdaa68c4d9d2700a1706b3927d220b",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 645296,
+      "proposed_blob_path": "clips/beentjes-machinist-actie-clip-1962cec3661c.mp4",
+      "processing": {
+        "crop": null,
+        "audio": "removed",
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "beentjes-medewerker-portret-clip-1db4d9b0d45e",
+      "filename": "beentjes-medewerker-portret.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.12,
+      "source_timestamps": {
+        "start_seconds": 36.2,
+        "end_seconds_exclusive": 38.32
+      },
+      "quality_notes": "Medewerker slaat armen over elkaar en glimlacht; geposeerd, weinig actie; verticaal.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "homepage_reserve",
+        "portret"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "1db4d9b0d45e287b5de77defa71ed936d5dc804156d6c2cfa2066708d35d8e00",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 745809,
+      "proposed_blob_path": "clips/beentjes-medewerker-portret-clip-1db4d9b0d45e.mp4",
+      "processing": {
+        "crop": null,
+        "audio": "removed",
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "schuts-installatie-actie-clip-0c089b5d0686",
+      "filename": "schuts-installatie-actie.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "werken_bij_schuts_def_16-9_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Schuts Installatietechniek",
+      "role": null,
+      "sector": "Installatietechniek",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": 3.12,
+      "source_timestamps": {
+        "start_seconds": 12.88,
+        "end_seconds_exclusive": 16
+      },
+      "quality_notes": "Technisch werk en onderlinge high five in snelle montage; ondertiteling uitgesneden; breed en wat donker.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "case",
+        "homepage_reserve"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "0c089b5d0686a28fbc0b5f26bf683e5c2302ab27eba4670bc91a788a08d57801",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 812722,
+      "proposed_blob_path": "clips/schuts-installatie-actie-clip-0c089b5d0686.mp4",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": "removed",
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "walhout-adviseur-overleg-clip-ed9c77682081",
+      "filename": "walhout-adviseur-overleg.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": 1.2,
+      "source_timestamps": {
+        "start_seconds": 53.96,
+        "end_seconds_exclusive": 55.16
+      },
+      "quality_notes": "Vrouw gesticuleert tijdens overleg; warme en koele kleuren; ondertiteling uitgesneden; te kort voor zelfstandige loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "ed9c776820813d825f62d4ea98adfd9afcb9caf1327341a837bb0dee388a4bde",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 341855,
+      "proposed_blob_path": "clips/walhout-adviseur-overleg-clip-ed9c77682081.mp4",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": "removed",
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
+    },
+    {
+      "asset_id": "walhout-haven-boot-clip-30ac332307c4",
+      "filename": "walhout-haven-boot.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": 1.28,
+      "source_timestamps": {
+        "start_seconds": 61.88,
+        "end_seconds_exclusive": 63.16
+      },
+      "quality_notes": "Varende boot met twee medewerkers, levendige haven; brede uitsnede, zeer kort voor zelfstandige loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_reserve",
+        "case",
+        "actie"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "30ac332307c443761e17ddfc4816dc3edccdc8421e3fc61e34f1ab1f405e4449",
+      "status": "pending_rights_and_blob_upload",
+      "bytes": 422851,
+      "proposed_blob_path": "clips/walhout-haven-boot-clip-30ac332307c4.mp4",
+      "processing": {
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 640
+        },
+        "audio": "removed",
+        "color_adjustments": "none"
+      },
+      "batch": "2026-12-04-beentjes-schuts-walhout"
     }
   ],
   "pending_batches": [
