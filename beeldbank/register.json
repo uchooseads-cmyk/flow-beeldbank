@@ -5287,6 +5287,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "asqa-handdruk-65aefdff98d5ff86",
+      "filename": "asqa-handdruk.webp",
+      "media_type": "image",
+      "client": "ASQA",
+      "role": "Procesmanager subsidies",
+      "sector": "Subsidieadvies",
+      "source": {
+        "filename": "asqa_9-16_-_procesmanager_subsidies_v2_v1 (720p).mp4",
+        "sha256": "e75f49b0122a72d64cea5e71373b09d11a0ca9be30df911c4316ee9ad4ddac49",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 44.88,
+        "campaign_role": "Procesmanager subsidies"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 6,
+        "frame_index_zero_based": 150
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "quality_notes": "Handdruk op productielocatie; natuurlijke interactie.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "65aefdff98d5ff868db78bc1107f1d232bfd443e7c003e71181216bbfa33a964",
+      "bytes": 148902,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/65aefdff98d5ff868db78bc1107f1d232bfd443e7c003e71181216bbfa33a964.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:20.486Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
