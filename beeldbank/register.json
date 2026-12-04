@@ -7431,6 +7431,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "as-kwadraat-outdoor-profile-0119-09f4ef86aaff",
+      "filename": "as-kwadraat-outdoor-profile-0119.mp4",
+      "media_type": "video",
+      "client": "AS Kwadraat",
+      "role": null,
+      "sector": null,
+      "source": {
+        "filename": "askwadraat_zeyneb_v1 (720p).mp4",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "sha256": "c2041ef0e9008392c7544267e70ab658888b4ad1c0cc8155a30bf7d36b4725a0"
+      },
+      "width": 720,
+      "height": 480,
+      "duration_seconds": 1.44,
+      "source_timestamps": {
+        "start_seconds": 4.76,
+        "end_seconds_exclusive": 6.2
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        480
+      ],
+      "quality_notes": "Buitenportret met natuurlijke windbeweging en stedelijke architectuur. Ondertiteling verwijderd door onderste beeldzone weg te snijden. Korte horizontale uitsnede, geen zoom. Door verplichte tekstcrop is het portret laag gekadreerd; minder geschikt dan een schone verticale clip.",
+      "homepage_card_score": 7.5,
+      "suggested_uses": [
+        "homepage_card",
+        "general_image_bank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "09f4ef86aaffbec7e75b892194746f7b8d752c3c07c8cd09a4a861e8b4fda15d",
+      "bytes": 135942,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/09f4ef86aaffbec7e75b892194746f7b8d752c3c07c8cd09a4a861e8b4fda15d.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:26.666Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
