@@ -1811,6 +1811,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "beentjes-collega-koffie-still-bcd3e383f1d1",
+      "filename": "beentjes-collega-koffie.webp",
+      "media_type": "image",
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "c3ee73c89d173169e60ac7c3ebe40bf92022b0dd5e8501668fe78f10e727f4d7"
+      },
+      "width": 720,
+      "height": 880,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 9.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        880
+      ],
+      "quality_notes": "Candid lachende collega bij koffiebar; onderste deel afgesneden om ondertiteling te verwijderen.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "portret",
+        "werksfeer"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "bcd3e383f1d175bbb088ffb1a57d444e79faeeedef2e98bbf7a0a21fedd1baa1",
+      "bytes": 124778,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/bcd3e383f1d175bbb088ffb1a57d444e79faeeedef2e98bbf7a0a21fedd1baa1.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:23.498Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
