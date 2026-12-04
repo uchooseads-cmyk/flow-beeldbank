@@ -2867,6 +2867,48 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "clip-bouwend-nederland-336181626f4f",
+      "filename": "bouwend-nederland.mp4",
+      "media_type": "video",
+      "client": "Bouwend Nederland",
+      "role": "Beleidsfunctie (exacte titel onbekend)",
+      "sector": "Bouw en infra",
+      "source": {
+        "filename": "9-16_-_bouwend_nederland_v2_v1 (720p)(1).mp4",
+        "sha256": "8ad5f39d9b51170b7695a127240ef7bde72de04564ec7e152963dc26c036fef7"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.16,
+      "source_timestamps": [
+        {
+          "start_seconds": 5.8,
+          "end_seconds_exclusive": 6.64
+        },
+        {
+          "start_seconds": 38.96,
+          "end_seconds_exclusive": 40.28
+        }
+      ],
+      "crop_xywh": null,
+      "quality_notes": "Zakelijk portret en beweging door kantoor; oorspronkelijke beeldverhouding, zonder audio en tekstoverlay in gecontroleerde frames. Korte montage met harde cuts.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_videocard"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "336181626f4f9ef5c2f4677d7098ad6485579d710fb790ae176909a66300d064",
+      "bytes": 669532,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/336181626f4f9ef5c2f4677d7098ad6485579d710fb790ae176909a66300d064.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:53.694Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
