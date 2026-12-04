@@ -4713,6 +4713,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-vogels-h-breed-teamoverleg-5c13904c3353",
+      "filename": "vogels-h-breed-teamoverleg.webp",
+      "media_type": "image",
+      "client": "Vogels Constructeur Uitvoering",
+      "role": null,
+      "sector": "Constructieve engineering / bouw",
+      "source": {
+        "filename": "vogels_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "765efee85502cecafc0213a42e78f12469eb5c308e6d928fe7ef19e34747cb94",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 604,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 8.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        604
+      ],
+      "quality_notes": "Breed overleg met drie personen, moderne werkplek; complementair aan portretten.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "5c13904c335340ffb24494c944f1acc73bf8aacfe15efbb2b18933b224fd8488",
+      "bytes": 134118,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/5c13904c335340ffb24494c944f1acc73bf8aacfe15efbb2b18933b224fd8488.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:37.624Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
