@@ -1693,6 +1693,44 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-workshop-0305-b098411018af",
+      "filename": "belisol-workshop-0305.webp",
+      "media_type": "image",
+      "client": "Belisol",
+      "role": "Kozijnmonteur",
+      "sector": "Bouw / montage",
+      "source": {
+        "filename": "9x16_kozijnmonteur_belisol_v2_v1 (720p)(1).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 12.2
+      },
+      "crop_xywh": null,
+      "quality_notes": "Kozijnmonteur aan het werk, koptelefoon en werkhandschoenen",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "action",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "b098411018af476a7e7cec2f5d33bc845affad3b6079b0ebf38b7b951b947e71",
+      "bytes": 607034,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/b098411018af476a7e7cec2f5d33bc845affad3b6079b0ebf38b7b951b947e71.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:58.517Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
