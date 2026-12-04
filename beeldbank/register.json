@@ -6263,6 +6263,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-kantoor-d3e00f6478aa",
+      "filename": "autotaalglas-kantoor.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 213,
+        "seconds": 8.52
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Authentieke kantooromgeving; collega bij bureau, daglicht.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "d3e00f6478aa63668c36d429ef276c5574fb1c0325bfcb6e41717eb377c9a7db",
+      "bytes": 63946,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/d3e00f6478aa63668c36d429ef276c5574fb1c0325bfcb6e41717eb377c9a7db.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:32.076Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
