@@ -3164,6 +3164,41 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "still-thermatras-detail-8717c638ce8d",
+      "filename": "thermatras-detail.webp",
+      "media_type": "image",
+      "client": "Thermatras",
+      "role": "Monteur",
+      "sector": "Technische isolatie",
+      "source": {
+        "filename": "thermatras_def_9-16_v1 (720p).mp4",
+        "sha256": "d3ede03554bfb1b46e587abc77d22885247c7bad47e04bfcccf41192df850f16"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 36
+      },
+      "crop_xywh": null,
+      "quality_notes": "Handen en isolatiematrassen bij afsluiters; oorspronkelijke resolutie, geen kunstmatige verscherping of opschaling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "8717c638ce8df7ce755c88ca57af491aeefc90f9f0e664c9851275de6522bcb9",
+      "bytes": 93634,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/8717c638ce8df7ce755c88ca57af491aeefc90f9f0e664c9851275de6522bcb9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:22.543Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
