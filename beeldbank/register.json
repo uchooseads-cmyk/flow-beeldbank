@@ -3572,6 +3572,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-kabouterhuis-video-53ed2c6b93154f17",
+      "filename": "kabouterhuis-zorg-portret-3724.mp4",
+      "media_type": "video",
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.96,
+      "source_timestamps": {
+        "start_seconds": 37.24,
+        "end_seconds": 39.2,
+        "end_exclusive": true
+      },
+      "crop_xywh": null,
+      "quality_notes": "Natuurlijke glimlach in gesprek en rustig buitenportret; korte loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "53ed2c6b93154f17610f7cdd64f0d26054f0f9872b19c5458b2f1286ddc7995b",
+      "bytes": 585351,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/53ed2c6b93154f17610f7cdd64f0d26054f0f9872b19c5458b2f1286ddc7995b.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:00.204Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
