@@ -2022,6 +2022,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "walhout-haven-boot-still-03f62c97e880",
+      "filename": "walhout-haven-boot.webp",
+      "media_type": "image",
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "4315407b5fb2c0e3b275ce7ce56f9d0e1de135b505e3aa9865a09f0732bc3048"
+      },
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 62.4
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        640
+      ],
+      "quality_notes": "Twee medewerkers met reddingsvesten in havenboot; uitgesneden ondertiteling, dynamische omgeving.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "case",
+        "actie",
+        "werksfeer"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "03f62c97e88084cfae59a3060246734f44869c18198ca26856a29f8edb6fa7ea",
+      "bytes": 135494,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/03f62c97e88084cfae59a3060246734f44869c18198ca26856a29f8edb6fa7ea.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:40.578Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
