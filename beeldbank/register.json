@@ -1731,6 +1731,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "beentjes-uitvoerder-portret-still-a030b866736a",
+      "filename": "beentjes-uitvoerder-portret.webp",
+      "media_type": "image",
+      "client": "Beentjes GWW",
+      "role": "Uitvoerder",
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_uitvoerder_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "e9f9155a11041db266ad701cbefbbd44c9a688b66f1ebd9dfac4fa720a511658"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 36.88
+      },
+      "crop_xywh": null,
+      "quality_notes": "Portret op bouwplaats, natuurlijke glimlach; scherp, origineel verticaal.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "portret",
+        "case",
+        "poster"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a030b866736ae308f601427a4968e7bbaff99f9d7b0d130e1caadda827207b1d",
+      "bytes": 118770,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a030b866736ae308f601427a4968e7bbaff99f9d7b0d130e1caadda827207b1d.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:16.734Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
