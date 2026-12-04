@@ -4668,6 +4668,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-vogels-h-collegas-buiten-d71e61e3e149",
+      "filename": "vogels-h-collegas-buiten.webp",
+      "media_type": "image",
+      "client": "Vogels Constructeur Uitvoering",
+      "role": null,
+      "sector": "Constructieve engineering / bouw",
+      "source": {
+        "filename": "vogels_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "765efee85502cecafc0213a42e78f12469eb5c308e6d928fe7ef19e34747cb94",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 604,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 6.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        604
+      ],
+      "quality_notes": "Twee lachende collega’s lopen buiten; dynamiek en context.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "d71e61e3e149cfded567a66c5aaf3063af6d46682221e1f0dbda273653d671c7",
+      "bytes": 95020,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/d71e61e3e149cfded567a66c5aaf3063af6d46682221e1f0dbda273653d671c7.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:34.405Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
