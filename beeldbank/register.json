@@ -4938,6 +4938,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-hellemans-collega-in-gesprek-f1b110eccea0",
+      "filename": "hellemans-collega-in-gesprek.webp",
+      "media_type": "image",
+      "client": "Hellemans Energy Consultancy",
+      "role": null,
+      "sector": "Energieadvies",
+      "source": {
+        "filename": "werken_bij_hellemans_-_(9x16)_v2 (720p).mp4",
+        "sha256": "6d8a435c5b59f21219c2980f07b5c4f1d9354351230584b4a833bafb758cec32",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 2.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Collega in gesprek, natuurlijk zijlicht en aandachtige blik.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "f1b110eccea0ee1f8fb1560e5cc079f35ca9af780621ae7601d3fce464c98a7c",
+      "bytes": 105214,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/f1b110eccea0ee1f8fb1560e5cc079f35ca9af780621ae7601d3fce464c98a7c.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:53.333Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
