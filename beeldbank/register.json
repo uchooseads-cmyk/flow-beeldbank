@@ -3094,6 +3094,41 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "still-niefra-onderhoud-0f1f82adf23f",
+      "filename": "niefra-onderhoud.webp",
+      "media_type": "image",
+      "client": "Niefra",
+      "role": "Onderhoudsdeskundige",
+      "sector": "Beveiligingstechniek",
+      "source": {
+        "filename": "niefra_def_-_(9x16)_v2 (720p).mp4",
+        "sha256": "6f669c4cd1f2f7f35e215f272ef8951214af264df709b34ac81ef2ab3255fb4f"
+      },
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 6
+      },
+      "crop_xywh": null,
+      "quality_notes": "Technische ruimte; medewerker inspecteert installatie; oorspronkelijke resolutie, geen kunstmatige verscherping of opschaling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "0f1f82adf23feb6a2090408893ce7e3cbd94fb125da1ed51d1bc8db9bf1d8e76",
+      "bytes": 145898,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/0f1f82adf23feb6a2090408893ce7e3cbd94fb125da1ed51d1bc8db9bf1d8e76.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:16.458Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
