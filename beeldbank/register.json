@@ -5797,6 +5797,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-collega-674ea506a5d4",
+      "filename": "belisol-collega.webp",
+      "media_type": "image",
+      "client": "Belisol",
+      "role": null,
+      "sector": "Bouw/installatie",
+      "source": {
+        "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+        "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 556,
+        "seconds": 22.24
+      },
+      "crop_xywh": null,
+      "quality_notes": "Spontane lach, warme buitenbelichting; andere collega. Functie niet bevestigd.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "portret"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "674ea506a5d4e2687013515bad87a577a0e9fe43b302766f378cf31560d62318",
+      "bytes": 100982,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/674ea506a5d4e2687013515bad87a577a0e9fe43b302766f378cf31560d62318.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:55.006Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
