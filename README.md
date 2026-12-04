@@ -10,6 +10,8 @@ Websiteproject: `flow-in-motion` (Vercel).
 
 ## Werkwijze voor iedere nieuwe chat
 
+**Gebruiksrechten nieuwe batches:** de eigenaar van FLOW heeft op 4 december 2026 expliciet bevestigd dat de gebruiksrechten voor publicatie op de FLOW-website zijn geregeld voor alle videobatches die hij voor deze beeldbank uploadt. Registreer voor geselecteerde afgeleiden uit deze batches `rights_status: user_confirmed_for_flow_website`. Deze bevestiging geldt niet automatisch voor de historische collectie of gebruik buiten de FLOW-website.
+
 1. Lees het huidige register in GitHub. Werk altijd op de meest recente versie.
 2. Analyseer de geüploade video's en selecteer alleen sterke fragmenten en stills. Noteer bronbestand, klant, functie, sector, resolutie, begin-/eindtijd of exacte frametijd, beeldkwaliteit, gebruiksrechten, en geschiktheid voor homepage-videocards.
 3. Beoordeel de totale mix van bestaande en nieuwe assets: functies, sectoren, leeftijden, mensen en werkomgevingen. Registreer uitsluitend waarneembare kenmerken; verzin geen metadata.
