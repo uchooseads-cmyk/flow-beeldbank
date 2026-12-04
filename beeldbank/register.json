@@ -3451,6 +3451,45 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-e66c7f7f0082633a7375df8c",
+      "filename": "rail-tram.webp",
+      "media_type": "image",
+      "client": "Rail Partner Holland",
+      "role": "Servicemonteur",
+      "sector": "Spoortechniek",
+      "source": {
+        "filename": "9-16_-_railpartner_v2_v1 (720p).mp4",
+        "sha256": "137e2de639f70dc541003bdcc5d2e6154f9612c06b75d07827a93015889a9e54",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 29.64,
+        "frame_index": 741
+      },
+      "crop_xywh": null,
+      "quality_notes": "Trein/tram in spooromgeving; sterke warme kleur en natuurlijke voorgrond. Tekstvrij, volledige beeldmaat.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "environment",
+        "sector_page",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "e66c7f7f0082633a7375df8cb9253f480ee1b4bac208f09264ec5704144987ba",
+      "bytes": 225968,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/e66c7f7f0082633a7375df8cb9253f480ee1b4bac208f09264ec5704144987ba.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:47.037Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
