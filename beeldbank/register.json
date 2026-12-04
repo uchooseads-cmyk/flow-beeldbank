@@ -3237,6 +3237,44 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-5b9aef2c4922eec5179c6d38",
+      "filename": "rail-partner-portret.mp4",
+      "media_type": "video",
+      "client": "Rail Partner Holland",
+      "role": "Servicemonteur",
+      "sector": "Spoortechniek",
+      "source": {
+        "filename": "9-16_-_railpartner_v2_v1 (720p).mp4",
+        "sha256": "137e2de639f70dc541003bdcc5d2e6154f9612c06b75d07827a93015889a9e54",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.16,
+      "source_timestamps": {
+        "start_seconds": 30.24,
+        "end_seconds_exclusive": 32.4
+      },
+      "crop_xywh": null,
+      "quality_notes": "Sterk kleurcontrast oranje/groen; duidelijke persoon met armbeweging en herkenbare werkomgeving. Posed einde; geen perfecte loop.",
+      "homepage_card_score": 8.2,
+      "suggested_uses": [
+        "homepage_videocard",
+        "recruitment_case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "5b9aef2c4922eec5179c6d383d361c232baa5d105c3120b5bda7fa29cf49cc23",
+      "bytes": 753374,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/5b9aef2c4922eec5179c6d383d361c232baa5d105c3120b5bda7fa29cf49cc23.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:30.246Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
