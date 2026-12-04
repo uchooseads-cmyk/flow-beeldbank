@@ -1933,6 +1933,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "walhout-adviseur-overleg-still-c88cdf7a4030",
+      "filename": "walhout-adviseur-overleg.webp",
+      "media_type": "image",
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "4315407b5fb2c0e3b275ce7ce56f9d0e1de135b505e3aa9865a09f0732bc3048"
+      },
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 54.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        640
+      ],
+      "quality_notes": "Vrouw tijdens zakelijk overleg, teal en warm groen; ondertiteling uitgesneden.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "portret",
+        "case",
+        "poster"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c88cdf7a403070bd30abb3e0ba76c5315e97389df945ff9c4d7fde91ca9faf80",
+      "bytes": 117120,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c88cdf7a403070bd30abb3e0ba76c5315e97389df945ff9c4d7fde91ca9faf80.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:33.721Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
