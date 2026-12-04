@@ -3859,6 +3859,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-kabouterhuis-image-3217b5648da4adec",
+      "filename": "kabouterhuis-teamoverleg-3340.webp",
+      "media_type": "image",
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 33.4,
+        "frame_index": 835
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Twee collega’s in overleg; ondertitels buiten uitsnede.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "3217b5648da4adec846ec91a8cd690a1dac47ac6bc337671f621cfb274217827",
+      "bytes": 90732,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/3217b5648da4adec846ec91a8cd690a1dac47ac6bc337671f621cfb274217827.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:23.353Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
