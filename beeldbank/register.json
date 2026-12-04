@@ -1440,6 +1440,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "customs-phone-0325-8ebbaa68902b",
+      "filename": "customs-phone-0325.webp",
+      "media_type": "image",
+      "client": "Customs Support",
+      "role": "Douanedeclarant",
+      "sector": "Logistiek en douane",
+      "source": {
+        "filename": "4-5_-_optie_1_-_customs_support_-_script_blijf_niet_achter_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 900,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 780,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 13
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        780
+      ],
+      "quality_notes": "Natuurlijk telefoongesprek; close-up",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "action",
+        "sector_page"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "8ebbaa68902be8e85d7f4f3ef5c55ffab887e0bb64b7684e5cc482a970605c8f",
+      "bytes": 377774,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/8ebbaa68902be8e85d7f4f3ef5c55ffab887e0bb64b7684e5cc482a970605c8f.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:38.267Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
