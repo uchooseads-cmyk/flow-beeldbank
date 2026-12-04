@@ -6745,6 +6745,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "intergarde-surveillance-interieur-c0943cca7c67",
+      "filename": "intergarde-surveillance-interieur.webp",
+      "media_type": "image",
+      "client": "Intergarde",
+      "role": "Mobiel surveillant",
+      "sector": "Beveiliging",
+      "source": {
+        "filename": "intergarde_-_9x16_mobiel_surveillant_v2_v1 (720p).mp4",
+        "sha256": "97b0ea8cb81474dffd1b8d1b6373c1bc4a83b427926d105db066150f2d3aace8",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 764
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 392,
+        "seconds": 15.68
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Surveillant in hoge historische ruimte; architectuur en uniform.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "actie",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c0943cca7c67b2f1b51d33a3e8e8ab2fe28806bf7a2da30c37d565ed5320e8a3",
+      "bytes": 84640,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c0943cca7c67b2f1b51d33a3e8e8ab2fe28806bf7a2da30c37d565ed5320e8a3.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:08.527Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
