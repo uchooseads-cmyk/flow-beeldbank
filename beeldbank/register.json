@@ -6139,6 +6139,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "bp-larissa-balie-6da1eed8b609",
+      "filename": "bp-larissa-balie.webp",
+      "media_type": "image",
+      "client": "BP",
+      "role": "Tankstationmedewerker",
+      "sector": "Retail/tankstation",
+      "source": {
+        "filename": "larissa_story_v1 (720p).mp4",
+        "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 231,
+        "seconds": 9.24
+      },
+      "crop_xywh": null,
+      "quality_notes": "Zichtbaar klantcontact achter de balie; tekstvrije overgang.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "werkomgeving"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "6da1eed8b6094ea63b4982b4b1b395a1815ba38169f801f7fe289ead056b31d8",
+      "bytes": 127162,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/6da1eed8b6094ea63b4982b4b1b395a1815ba38169f801f7fe289ead056b31d8.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:21.629Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
