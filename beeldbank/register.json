@@ -2283,6 +2283,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "profextru-zakelijk-portret-still-a19750d16b6b",
+      "filename": "profextru-zakelijk-portret-still.webp",
+      "media_type": "image",
+      "client": "Profextru",
+      "role": null,
+      "sector": "Technische productie / klantservice",
+      "source": {
+        "filename": "ksenia_9x16_v1_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "fe57a40643696d9cc35e63305c5483fa575dc436b3273cad17c63bad63b4c605"
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 35.2,
+        "frame_index": 880
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Natuurlijke glimlach in buitenportret, subtiel bedrijfsbord op achtergrond; ondertiteling uitgesneden.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "poster",
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a19750d16b6b114d9b794952256604a25858887d9c3da3435521d9344eb5a9a9",
+      "bytes": 50220,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a19750d16b6b114d9b794952256604a25858887d9c3da3435521d9344eb5a9a9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:04.987Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
