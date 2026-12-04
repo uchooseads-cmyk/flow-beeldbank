@@ -3654,6 +3654,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-aviaco-image-55a1d61bf00ec9ae",
+      "filename": "aviaco-werkbank-1620.webp",
+      "media_type": "image",
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 16.2,
+        "frame_index": 405
+      },
+      "crop_xywh": null,
+      "quality_notes": "Authentieke technische actie, handen en gezicht zichtbaar.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "55a1d61bf00ec9ae11b07f81d91d7ae1c85ebb51882b39f3ebe4d0319e8f87d7",
+      "bytes": 161284,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/55a1d61bf00ec9ae11b07f81d91d7ae1c85ebb51882b39f3ebe4d0319e8f87d7.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:07.852Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
