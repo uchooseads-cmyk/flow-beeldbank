@@ -5234,6 +5234,59 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "falkom-werkplaats-portret-b3fdfb6ac4944598",
+      "filename": "falkom-werkplaats-portret.mp4",
+      "media_type": "video",
+      "client": "Falkom",
+      "role": "Reparatiemonteur",
+      "sector": "Voertuigtechniek / bergingsvoertuigen",
+      "source": {
+        "filename": "flow_falkom_2_9x16_no-url_v1 (720p).mp4",
+        "sha256": "be28c1cc99e2804182283f8fef5180b5f3b3d391c1c8f3920daa4dde697cd599",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "duration_seconds": 43.2,
+        "campaign_role": "Reparatiemonteur"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.44,
+      "source_timestamps": {
+        "segments": [
+          {
+            "start_seconds": 5.2,
+            "end_seconds_exclusive": 7.64
+          }
+        ],
+        "start_seconds": 5.2,
+        "end_seconds_exclusive": 7.64
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        1280
+      ],
+      "quality_notes": "Cinematische camerabeweging rond reparatiemonteur in werkplaats; geen tekst in geselecteerde interval. Donkere werkplaats, beweging draait van camera af.",
+      "homepage_card_score": 8.1,
+      "suggested_uses": [
+        "homepage_videocard",
+        "muted_autoplay"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "b3fdfb6ac49445981970a92036e91ec465cb9ef6f9cb923251080c04cc06cc54",
+      "bytes": 667010,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/b3fdfb6ac49445981970a92036e91ec465cb9ef6f9cb923251080c04cc06cc54.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:17.053Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
