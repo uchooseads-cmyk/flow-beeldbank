@@ -7776,6 +7776,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "gaia-office-collaboration-still-0675-bf793576f129",
+      "filename": "gaia-office-collaboration-still-0675.webp",
+      "media_type": "image",
+      "client": "Gaia",
+      "role": null,
+      "sector": "Ecologie / natuuronderzoek",
+      "source": {
+        "filename": "gaia_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "bca4c1be3bec672b044c31987146571acfdffb4ebc760972f42cceaeaa191a48"
+      },
+      "width": 1280,
+      "height": 610,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 27
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        610
+      ],
+      "quality_notes": "Twee collega’s in overleg achter een scherm; werkcontext, ondertiteling weggesneden.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "employer_branding"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "bf793576f12939d48aef213dbd2941468790f7515628cd4f1f0d0c35f887f32d",
+      "bytes": 83774,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/bf793576f12939d48aef213dbd2941468790f7515628cd4f1f0d0c35f887f32d.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:59.335Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
