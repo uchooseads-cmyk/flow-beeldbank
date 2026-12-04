@@ -7688,6 +7688,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "gaia-team-outdoor-still-0445-9406eaeaf027",
+      "filename": "gaia-team-outdoor-still-0445.webp",
+      "media_type": "image",
+      "client": "Gaia",
+      "role": null,
+      "sector": "Ecologie / natuuronderzoek",
+      "source": {
+        "filename": "gaia_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "bca4c1be3bec672b044c31987146571acfdffb4ebc760972f42cceaeaa191a48"
+      },
+      "width": 1280,
+      "height": 610,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 17.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        610
+      ],
+      "quality_notes": "Informeel groepsmoment buiten; spontane expressie. Ondertiteling weggesneden.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "employer_branding"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9406eaeaf027f3065146d1edd5446be7c2965c52e570d945713ff8d9cb4c2f7d",
+      "bytes": 82924,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9406eaeaf027f3065146d1edd5446be7c2965c52e570d945713ff8d9cb4c2f7d.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:52.691Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
