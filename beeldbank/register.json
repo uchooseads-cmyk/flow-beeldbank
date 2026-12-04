@@ -7476,6 +7476,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "gaia-team-interaction-0487-7170a5c30c31",
+      "filename": "gaia-team-interaction-0487.mp4",
+      "media_type": "video",
+      "client": "Gaia",
+      "role": null,
+      "sector": "Ecologie / natuuronderzoek",
+      "source": {
+        "filename": "gaia_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "bca4c1be3bec672b044c31987146571acfdffb4ebc760972f42cceaeaa191a48"
+      },
+      "width": 1280,
+      "height": 610,
+      "duration_seconds": 3.72,
+      "source_timestamps": {
+        "start_seconds": 19.48,
+        "end_seconds_exclusive": 23.2
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        610
+      ],
+      "quality_notes": "Informele buiteninteractie gevolgd door collega’s die samen een videogame spelen; natuurlijke teaminteractie. Meerdere shots, ondertiteling weggesneden. Breed beeld voor cultuur en sfeer, geen primaire homepagecard.",
+      "homepage_card_score": 7.5,
+      "suggested_uses": [
+        "general_image_bank",
+        "employer_branding"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "7170a5c30c3111111e1c2361cca218d627b8bfa5f7e83a2f74520a770454df0d",
+      "bytes": 1372038,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/7170a5c30c3111111e1c2361cca218d627b8bfa5f7e83a2f74520a770454df0d.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:34.941Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
