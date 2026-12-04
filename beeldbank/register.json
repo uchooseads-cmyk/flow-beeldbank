@@ -4484,6 +4484,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-vogels-v-teamoverleg-8e60615d508e",
+      "filename": "vogels-v-teamoverleg.mp4",
+      "media_type": "video",
+      "client": "Vogels Constructeur Uitvoering",
+      "role": null,
+      "sector": "Constructieve engineering / bouw",
+      "source": {
+        "filename": "vogels_-_9-16_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "e3c25a5bb8137cba726f7044c6ca8a023b700797a5cf0de4e95729a98c51c72d",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 960,
+      "duration_seconds": 3,
+      "source_timestamps": {
+        "start": 10.36,
+        "end": 13.36
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "quality_notes": "Drie natuurlijke reacties tijdens overleg; afwisselende gezichten, warme uitstraling.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage-videocard"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "8e60615d508ee625eafff8a6baa8b4b6c66764ac8b37fc0b5a525fe32d55aad9",
+      "bytes": 601639,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/8e60615d508ee625eafff8a6baa8b4b6c66764ac8b37fc0b5a525fe32d55aad9.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:19.510Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
