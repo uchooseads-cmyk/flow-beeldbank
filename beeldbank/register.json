@@ -2931,6 +2931,492 @@
       },
       "batch": "2026-12-04-falkom-civil-calibris-anb-asqa",
       "proposed_blob_path": "stills/civil-support-portret-3c33afb71564a70f.webp"
+    },
+    {
+      "asset_id": "flow-vpkl-video-f9f95639f05b95a9",
+      "filename": "vpkl-buitenportret-2956.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "flow_vpkl-1_9x16_v1 (720p).mp4",
+        "sha256": "9cc398ecccfe9b7210ab1f48c1b085172223e144d586d1b6540a3de242fdbaf7",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "VPKL",
+      "role": null,
+      "sector": "Accountancy en advies",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.48,
+      "source_timestamps": {
+        "start_seconds": 29.56,
+        "end_seconds": 31.04,
+        "end_exclusive": true
+      },
+      "quality_notes": "Natuurlijke glimlach in buitenomgeving; rustige camerabeweging; korte loop.",
+      "homepage_card_score": 8.7,
+      "still_quality_score": null,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "f9f95639f05b95a92f27163b52e02085a50449466520b7dfdd4d87ec8254da85",
+      "status": "pending_upload_rights",
+      "bytes": 468618,
+      "crop_xyxy": null,
+      "relative_path": "clips/vpkl-buitenportret-2956.mp4"
+    },
+    {
+      "asset_id": "flow-vinding-video-27e79283abd1078f",
+      "filename": "vinding-ontwerp-overleg-1064.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "vacaturen_vinding_def_9-16_1_v1 (720p).mp4",
+        "sha256": "ab1355e7db386c17a82b490700eedd1069c2760ebd66f6acc87b6eebb2610fda",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Vinding",
+      "role": "Ontwerper",
+      "sector": "Civiele techniek / ontwerp",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": 3.04,
+      "source_timestamps": {
+        "start_seconds": 10.64,
+        "end_seconds": 13.68,
+        "end_exclusive": true
+      },
+      "quality_notes": "Ontwerpoverleg in moderne werkruimte; aansluitende shots met beweging en interactie.",
+      "homepage_card_score": 8.6,
+      "still_quality_score": null,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "27e79283abd1078f56e4fef09b34123d8009e3d9bf0f4396744c005f2c1b86ac",
+      "status": "pending_upload_rights",
+      "bytes": 1150740,
+      "crop_xyxy": null,
+      "relative_path": "clips/vinding-ontwerp-overleg-1064.mp4"
+    },
+    {
+      "asset_id": "flow-vds-video-38cd11d65bc0bfea",
+      "filename": "vds-inspecteur-portret-3404.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_inspecteur_nat_-_vds_v1_v1 (720p).mp4",
+        "sha256": "f765f097acc75024d359645dcbe516f5140b46471d04e5a91fabd66aae2ca143",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "VdS Nederland",
+      "role": "Inspecteur sprinklerinstallaties",
+      "sector": "Brandveiligheid / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.8,
+      "source_timestamps": {
+        "start_seconds": 34.04,
+        "end_seconds": 36.84,
+        "end_exclusive": true
+      },
+      "quality_notes": "Rustige zelfverzekerde uitstraling in lichte bedrijfshal; subtiele camerabeweging.",
+      "homepage_card_score": 8.1,
+      "still_quality_score": null,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "38cd11d65bc0bfea2ca100c01e45cc0dd1bc0f6584d993edd1319bca2a0d08be",
+      "status": "pending_upload_rights",
+      "bytes": 728359,
+      "crop_xyxy": null,
+      "relative_path": "clips/vds-inspecteur-portret-3404.mp4"
+    },
+    {
+      "asset_id": "flow-van-der-wel-video-33c80038788841ca",
+      "filename": "van-der-wel-klantgesprek-2520.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "script_02_lang_9x16_final_v1 (720p).mp4",
+        "sha256": "fa12861a53b99a6a9f1c54f033596e0632e446e74c922412424a3ad1d0ff7117",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Van der Wel Legal Group",
+      "role": null,
+      "sector": "Juridische dienstverlening",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": 2.4,
+      "source_timestamps": {
+        "start_seconds": 25.2,
+        "end_seconds": 27.6,
+        "end_exclusive": true
+      },
+      "quality_notes": "Warm gesprek gevolgd door spontane lach; filmisch licht, zichtbare interactie.",
+      "homepage_card_score": 9,
+      "still_quality_score": null,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "33c80038788841cad99d92911018bd8165fc8e0d7cfb790f2d149a2dd3f31a33",
+      "status": "pending_upload_rights",
+      "bytes": 680601,
+      "crop_xyxy": null,
+      "relative_path": "clips/van-der-wel-klantgesprek-2520.mp4"
+    },
+    {
+      "asset_id": "flow-vpkl-image-4c9d1e3c855dfc6a",
+      "filename": "vpkl-buitenportret-2976.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "flow_vpkl-1_9x16_v1 (720p).mp4",
+        "sha256": "9cc398ecccfe9b7210ab1f48c1b085172223e144d586d1b6540a3de242fdbaf7",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "VPKL",
+      "role": null,
+      "sector": "Accountancy en advies",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 29.76,
+        "frame_index": 744
+      },
+      "quality_notes": "Ontspannen glimlach buiten; volledige uitsnede.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.8,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "4c9d1e3c855dfc6a453bcaae834f0e5135c34a89b760d8916dc74682a512cef2",
+      "status": "pending_upload_rights",
+      "bytes": 96910,
+      "crop_xyxy": null,
+      "relative_path": "stills/vpkl-buitenportret-2976.webp"
+    },
+    {
+      "asset_id": "flow-vpkl-image-ec783a81525bd15c",
+      "filename": "vpkl-collegiaal-overleg-1648.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "flow_vpkl-1_9x16_v1 (720p).mp4",
+        "sha256": "9cc398ecccfe9b7210ab1f48c1b085172223e144d586d1b6540a3de242fdbaf7",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "VPKL",
+      "role": null,
+      "sector": "Accountancy en advies",
+      "width": 720,
+      "height": 950,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 16.48,
+        "frame_index": 412
+      },
+      "quality_notes": "Vrolijke medewerker in overleg; ondertitels buiten uitsnede.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.5,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "ec783a81525bd15cb63f0158e598e72610e9ef0468fb8127e0ff9658b598d791",
+      "status": "pending_upload_rights",
+      "bytes": 62402,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        950
+      ],
+      "relative_path": "stills/vpkl-collegiaal-overleg-1648.webp"
+    },
+    {
+      "asset_id": "flow-vinding-image-2864f3e1fbc886c4",
+      "filename": "vinding-ontwerpoverleg-1256.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "vacaturen_vinding_def_9-16_1_v1 (720p).mp4",
+        "sha256": "ab1355e7db386c17a82b490700eedd1069c2760ebd66f6acc87b6eebb2610fda",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Vinding",
+      "role": "Ontwerper",
+      "sector": "Civiele techniek / ontwerp",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 12.56,
+        "frame_index": 314
+      },
+      "quality_notes": "Natuurlijk portret van deelnemer aan ontwerpoverleg.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.6,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "2864f3e1fbc886c4116c384afd30cf129301028304fd3894e1f033f5aa9b0a75",
+      "status": "pending_upload_rights",
+      "bytes": 91746,
+      "crop_xyxy": null,
+      "relative_path": "stills/vinding-ontwerpoverleg-1256.webp"
+    },
+    {
+      "asset_id": "flow-vinding-image-1b44c121304c8662",
+      "filename": "vinding-team-tafel-2176.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "vacaturen_vinding_def_9-16_1_v1 (720p).mp4",
+        "sha256": "ab1355e7db386c17a82b490700eedd1069c2760ebd66f6acc87b6eebb2610fda",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Vinding",
+      "role": "Ontwerper",
+      "sector": "Civiele techniek / ontwerp",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 21.76,
+        "frame_index": 544
+      },
+      "quality_notes": "Collega’s met verschillende leeftijden tijdens informeel gesprek.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.3,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "1b44c121304c866210895f6d15096547cc3c267e0a67dca9c905b192db890f24",
+      "status": "pending_upload_rights",
+      "bytes": 135926,
+      "crop_xyxy": null,
+      "relative_path": "stills/vinding-team-tafel-2176.webp"
+    },
+    {
+      "asset_id": "flow-vinding-image-73448863565fe8f9",
+      "filename": "vinding-ontwerpstudio-1096.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "vacaturen_vinding_def_9-16_1_v1 (720p).mp4",
+        "sha256": "ab1355e7db386c17a82b490700eedd1069c2760ebd66f6acc87b6eebb2610fda",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Vinding",
+      "role": "Ontwerper",
+      "sector": "Civiele techniek / ontwerp",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 10.96,
+        "frame_index": 274
+      },
+      "quality_notes": "Ruime werktafel met kaart op beeldscherm; zichtbare werkomgeving.",
+      "homepage_card_score": null,
+      "still_quality_score": 8,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "73448863565fe8f92b8d58aea357597921ee54652607081495a0ee24553e4049",
+      "status": "pending_upload_rights",
+      "bytes": 137672,
+      "crop_xyxy": null,
+      "relative_path": "stills/vinding-ontwerpstudio-1096.webp"
+    },
+    {
+      "asset_id": "flow-veolia-image-9b006af40f62855c",
+      "filename": "veolia-ervaren-monteur-1220.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "monteurs_combi_9x16_(1080p)_v1 (720p).mp4",
+        "sha256": "e5171fd44f94b980c576b039ef94759ad29806cc8ecbd9988e0d74e6a00adb3c",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Veolia",
+      "role": "Servicemonteur",
+      "sector": "Installatietechniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 12.2,
+        "frame_index": 305
+      },
+      "quality_notes": "Ervaren servicemonteur met natuurlijke glimlach; buitenportret.",
+      "homepage_card_score": null,
+      "still_quality_score": 8,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "9b006af40f62855ca831e542ede82056cebc827dd262d310e1cb7fe5683391cb",
+      "status": "pending_upload_rights",
+      "bytes": 83630,
+      "crop_xyxy": null,
+      "relative_path": "stills/veolia-ervaren-monteur-1220.webp"
+    },
+    {
+      "asset_id": "flow-vds-image-2affb9ec9274a303",
+      "filename": "vds-inspectie-actie-2780.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_inspecteur_nat_-_vds_v1_v1 (720p).mp4",
+        "sha256": "f765f097acc75024d359645dcbe516f5140b46471d04e5a91fabd66aae2ca143",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "VdS Nederland",
+      "role": "Inspecteur sprinklerinstallaties",
+      "sector": "Brandveiligheid / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 27.8,
+        "frame_index": 695
+      },
+      "quality_notes": "Inspecteur wijst in magazijn naar installatie; authentieke handeling. Belichting licht verhoogd.",
+      "homepage_card_score": null,
+      "still_quality_score": 8,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "2affb9ec9274a3031a855fe2d2bed58f217e456e04ef4e2f802361cfcdbd8c6a",
+      "status": "pending_upload_rights",
+      "bytes": 126826,
+      "crop_xyxy": null,
+      "relative_path": "stills/vds-inspectie-actie-2780.webp"
+    },
+    {
+      "asset_id": "flow-van-der-wel-image-2bd1131d59eed23f",
+      "filename": "van-der-wel-stad-wandeling-220.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "script_02_lang_9x16_final_v1 (720p).mp4",
+        "sha256": "fa12861a53b99a6a9f1c54f033596e0632e446e74c922412424a3ad1d0ff7117",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Van der Wel Legal Group",
+      "role": null,
+      "sector": "Juridische dienstverlening",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 2.2,
+        "frame_index": 55
+      },
+      "quality_notes": "Juridische dienstverlening in stedelijke omgeving; filmisch profiel.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.4,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "2bd1131d59eed23fd5c26f9f60981bee8e59dcfe10d871cd31f28397730c97af",
+      "status": "pending_upload_rights",
+      "bytes": 89540,
+      "crop_xyxy": null,
+      "relative_path": "stills/van-der-wel-stad-wandeling-220.webp"
+    },
+    {
+      "asset_id": "flow-van-der-wel-image-dfca3d5e9003cced",
+      "filename": "van-der-wel-gesprek-lach-2712.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "script_02_lang_9x16_final_v1 (720p).mp4",
+        "sha256": "fa12861a53b99a6a9f1c54f033596e0632e446e74c922412424a3ad1d0ff7117",
+        "width": 720,
+        "height": 1282,
+        "fps": 25
+      },
+      "client": "Van der Wel Legal Group",
+      "role": null,
+      "sector": "Juridische dienstverlening",
+      "width": 720,
+      "height": 1282,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 27.12,
+        "frame_index": 678
+      },
+      "quality_notes": "Spontane lach in gesprek; warme compositie.",
+      "homepage_card_score": null,
+      "still_quality_score": 8.8,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "dfca3d5e9003cceda710ab028c5fe3179891a0ed37a74994b154b8c138879bb4",
+      "status": "pending_upload_rights",
+      "bytes": 180656,
+      "crop_xyxy": null,
+      "relative_path": "stills/van-der-wel-gesprek-lach-2712.webp"
     }
   ],
   "pending_batches": [
