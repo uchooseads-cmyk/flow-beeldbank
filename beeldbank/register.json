@@ -5028,6 +5028,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-deroo-machinist-lacht-314ebcd3800b",
+      "filename": "deroo-machinist-lacht.webp",
+      "media_type": "image",
+      "client": "De Roo Wegenbouw",
+      "role": "Uitvoerder GWW",
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_uitvoerder_gww_-_de_roo_v2_v1 (720p).mp4",
+        "sha256": "d741cd1b579025ac876f582280d1cc13f51dfd07f155a2d8dc0ae06772293d97",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1080,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 37.6
+      },
+      "crop_xywh": [
+        0,
+        160,
+        720,
+        1080
+      ],
+      "quality_notes": "Lachende machinist in cabine; authentiek en onderscheidend van interview.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "314ebcd3800b234a4fea941dcbf022d4f26f2e6f0998d6482ae18c353c876010",
+      "bytes": 112502,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/314ebcd3800b234a4fea941dcbf022d4f26f2e6f0998d6482ae18c353c876010.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:00.119Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
