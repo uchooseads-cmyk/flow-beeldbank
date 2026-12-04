@@ -2107,6 +2107,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "beentjes-medewerker-portret-clip-1db4d9b0d45e",
+      "filename": "beentjes-medewerker-portret.mp4",
+      "media_type": "video",
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "c3ee73c89d173169e60ac7c3ebe40bf92022b0dd5e8501668fe78f10e727f4d7"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 2.12,
+      "source_timestamps": {
+        "start_seconds": 36.2,
+        "end_seconds_exclusive": 38.32
+      },
+      "crop_xywh": null,
+      "quality_notes": "Medewerker slaat armen over elkaar en glimlacht; geposeerd, weinig actie; verticaal.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "homepage_reserve",
+        "portret"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "1db4d9b0d45e287b5de77defa71ed936d5dc804156d6c2cfa2066708d35d8e00",
+      "bytes": 745809,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/1db4d9b0d45e287b5de77defa71ed936d5dc804156d6c2cfa2066708d35d8e00.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:49.511Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
