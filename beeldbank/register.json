@@ -6622,6 +6622,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "bloem-pedagogisch-portret-c5427db335ae",
+      "filename": "bloem-pedagogisch-portret.webp",
+      "media_type": "image",
+      "client": "Kinderdagverblijf Bloem",
+      "role": "Pedagogisch medewerker",
+      "sector": "Kinderopvang",
+      "source": {
+        "filename": "pedagogisch_medewerker_-_vertical_-_short_-_zo_v1 (720p).mp4",
+        "sha256": "b14117b7a5c60b597322e37e8399171f120e8adf565a15836952aaab322d33b1",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "frame_count": 690
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 36,
+        "seconds": 1.5
+      },
+      "crop_xywh": null,
+      "quality_notes": "Open, natuurlijke glimlach; kleurrijke groepsruimte.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "c5427db335ae9424c9e89a35bc99cd6128efa0d1ff6046cc5f9b77a2ef43c9b4",
+      "bytes": 135240,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/c5427db335ae9424c9e89a35bc99cd6128efa0d1ff6046cc5f9b77a2ef43c9b4.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:58.857Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
