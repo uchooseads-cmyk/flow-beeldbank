@@ -2329,6 +2329,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "profextru-klantservice-overleg-still-fbc9c339d130",
+      "filename": "profextru-klantservice-overleg-still.webp",
+      "media_type": "image",
+      "client": "Profextru",
+      "role": null,
+      "sector": "Technische productie / klantservice",
+      "source": {
+        "filename": "ksenia_9x16_v1_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "fe57a40643696d9cc35e63305c5483fa575dc436b3273cad17c63bad63b4c605"
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 13.56,
+        "frame_index": 339
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Vrouw met laptop in teamoverleg; warme roze en groene achtergrond; ondertiteling uitgesneden.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "case",
+        "kantoor",
+        "portret"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "fbc9c339d1306e16339e5d5f0bf4a0b99bb57de23d5b8fbe5ff9f38b31af5641",
+      "bytes": 64502,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/fbc9c339d1306e16339e5d5f0bf4a0b99bb57de23d5b8fbe5ff9f38b31af5641.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:08.094Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
