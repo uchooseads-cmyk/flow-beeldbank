@@ -1311,6 +1311,49 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "deltasafe-traffic-action-0621-688a73c7332a",
+      "filename": "deltasafe-traffic-action-0621.mp4",
+      "media_type": "video",
+      "client": "DeltaSafe",
+      "role": null,
+      "sector": "Verkeersveiligheid / security",
+      "source": {
+        "filename": "9-16_-_deltasafe_v3_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 920,
+      "duration_seconds": 1.96,
+      "source_timestamps": {
+        "start_seconds": 24.84,
+        "end_seconds_exclusive": 26.8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        920
+      ],
+      "quality_notes": "Gebaren tijdens verkeersregeling; helder daglicht, uitsnede boven ondertiteling",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_card"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "688a73c7332ab066b585d68970c54edc53aad23829becf6837aa5868a6392a3a",
+      "bytes": 398005,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/688a73c7332ab066b585d68970c54edc53aad23829becf6837aa5868a6392a3a.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:28.851Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
