@@ -6093,6 +6093,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "bp-larissa-klantcontact-a76eab2a0429",
+      "filename": "bp-larissa-klantcontact.webp",
+      "media_type": "image",
+      "client": "BP",
+      "role": "Tankstationmedewerker",
+      "sector": "Retail/tankstation",
+      "source": {
+        "filename": "larissa_story_v1 (720p).mp4",
+        "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 938,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 200,
+        "seconds": 8
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        938
+      ],
+      "quality_notes": "Spontaan gesprek in winkel; onderschrift onder uitsnede.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "actie",
+        "klantcontact"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a76eab2a0429de97c55f4c4739e398ec83dfd4883364e8226bbdc5ad0d643206",
+      "bytes": 65262,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a76eab2a0429de97c55f4c4739e398ec83dfd4883364e8226bbdc5ad0d643206.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:18.268Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
