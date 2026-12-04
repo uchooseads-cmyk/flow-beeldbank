@@ -6,7 +6,7 @@ Websiteproject: `flow-in-motion` (Vercel).
 
 - Register: [`beeldbank/register.json`](beeldbank/register.json), branch `main`.
 - Media: Vercel Blob, `flow-beeldbank`, store-ID `store_cPAYKZQCn56BQPrK`.
-- De koppeling aan het websiteproject is bevestigd via de projectconfiguratie. De opslagdetails en uploadrechten zijn nog niet geverifieerd. De oudere bestanden zijn nog niet naar Blob gekopieerd.
+- De koppeling aan het websiteproject is bevestigd. De upload naar Vercel Blob is in de praktijk geverifieerd: 40 bestaande mediabestanden zijn gekopieerd en opgenomen in het register, inclusief Blob-URL en SHA-256. De live website is niet aangepast.
 
 ## Werkwijze voor iedere nieuwe chat
 
@@ -19,4 +19,4 @@ Websiteproject: `flow-in-motion` (Vercel).
 
 ## Legacy
 
-De 19 bronreferenties uit de productie-deployment zijn opgenomen. De eerdere inventarisatie van 111 items is als historisch gerapporteerde samenvatting opgenomen en moet nog op bestandsniveau worden gecontroleerd. De aantallen mogen niet bij elkaar worden opgeteld.
+De 40 lokaal beschikbare mediabestanden uit de geraadpleegde productie-deployments zijn gemigreerd. De eerdere inventarisatie van 111 items is uitsluitend als historische samenvatting bekend. De individuele bronnen daarvan zijn niet volledig teruggevonden en de volledige oude beeldbank kan daarom nog niet als gemigreerd worden beschouwd. De aantallen mogen niet bij elkaar worden opgeteld.
