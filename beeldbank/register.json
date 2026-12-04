@@ -6399,6 +6399,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-monteur-5b7189aeec1d",
+      "filename": "autotaalglas-monteur.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 913,
+        "seconds": 36.52
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Actief aan autoruit; visueel verhaal, gereedschap en concentratie.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "actie"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "5b7189aeec1dbf67310dc050f900863976d79384d550aad7515da9e6e61cc514",
+      "bytes": 65946,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/5b7189aeec1dbf67310dc050f900863976d79384d550aad7515da9e6e61cc514.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:41.672Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
