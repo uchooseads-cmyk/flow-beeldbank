@@ -1771,6 +1771,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "beentjes-machinist-actie-still-006e78a96832",
+      "filename": "beentjes-machinist-actie.webp",
+      "media_type": "image",
+      "client": "Beentjes GWW",
+      "role": null,
+      "sector": "Grond-, weg- en waterbouw",
+      "source": {
+        "filename": "9-16_-_beentjes_gww_-_werken_bij_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "c3ee73c89d173169e60ac7c3ebe40bf92022b0dd5e8501668fe78f10e727f4d7"
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 32
+      },
+      "crop_xywh": null,
+      "quality_notes": "Bediening bouwmachine; duidelijk actiebeeld in werkomgeving.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "poster",
+        "case",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "006e78a9683201c3b9252024ad653d0857f1518e05e5decc757e0d3b68d5f70d",
+      "bytes": 126570,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/006e78a9683201c3b9252024ad653d0857f1518e05e5decc757e0d3b68d5f70d.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:20.050Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
