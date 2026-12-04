@@ -2192,6 +2192,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "walhout-adviseur-overleg-clip-ed9c77682081",
+      "filename": "walhout-adviseur-overleg.mp4",
+      "media_type": "video",
+      "client": "Walhout Group",
+      "role": null,
+      "sector": "Technische consultancy / haveninfrastructuur",
+      "source": {
+        "filename": "werken_bij_walhout_v3_-_(16-9)_v1 (720p).mp4",
+        "width": 1280,
+        "height": 720,
+        "fps": 25,
+        "sha256": "4315407b5fb2c0e3b275ce7ce56f9d0e1de135b505e3aa9865a09f0732bc3048"
+      },
+      "width": 1280,
+      "height": 640,
+      "duration_seconds": 1.2,
+      "source_timestamps": {
+        "start_seconds": 53.96,
+        "end_seconds_exclusive": 55.16
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        640
+      ],
+      "quality_notes": "Vrouw gesticuleert tijdens overleg; warme en koele kleuren; ondertiteling uitgesneden; te kort voor zelfstandige loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_montage",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "ed9c776820813d825f62d4ea98adfd9afcb9caf1327341a837bb0dee388a4bde",
+      "bytes": 341855,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/ed9c776820813d825f62d4ea98adfd9afcb9caf1327341a837bb0dee388a4bde.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:40:57.677Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
