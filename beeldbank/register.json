@@ -6353,6 +6353,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "autotaalglas-headset-8e53277a1ed5",
+      "filename": "autotaalglas-headset.webp",
+      "media_type": "image",
+      "client": "Autotaalglas",
+      "role": null,
+      "sector": "Automotive",
+      "source": {
+        "filename": "werkgeversvideo__autotaalglas_v1 (720p).mp4",
+        "sha256": "03494dd28a988b2b81749bcb35c81f5d31fd923725234b36ce110aa189e8e7b2",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "width": 1280,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 713,
+        "seconds": 28.52
+      },
+      "crop_xywh": [
+        0,
+        0,
+        1280,
+        600
+      ],
+      "quality_notes": "Klantencontact via headset; professioneel en natuurlijk.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "portret",
+        "klantcontact"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "8e53277a1ed51823390f443f87b66a705b2ba6d81cd6770769c4030470ec7c2c",
+      "bytes": 42432,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/8e53277a1ed51823390f443f87b66a705b2ba6d81cd6770769c4030470ec7c2c.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:38.373Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
