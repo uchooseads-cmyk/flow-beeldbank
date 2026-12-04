@@ -5972,6 +5972,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "verisure-chivaira-buiten-9c530604eb01",
+      "filename": "verisure-chivaira-buiten.webp",
+      "media_type": "image",
+      "client": "Verisure",
+      "role": "Klantenservice",
+      "sector": "Beveiligingsdiensten",
+      "source": {
+        "filename": "klantenservice_-_chivaira_-_verdienen_v1 (720p).mp4",
+        "sha256": "d2130d30d5cedab3cef5dd5eea43b4d2d89a71fedc4ea9ccce07bfe478d82e4f",
+        "width": 720,
+        "height": 1280,
+        "fps": 24
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 84,
+        "seconds": 3.5
+      },
+      "crop_xywh": null,
+      "quality_notes": "Ontspannen glimlach buiten, geen advertentietekst in het gekozen frame.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "9c530604eb01e50e9913da68e3726990fd2c8bb7667886b48f26c07f545f3a40",
+      "bytes": 154528,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/9c530604eb01e50e9913da68e3726990fd2c8bb7667886b48f26c07f545f3a40.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:08.402Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
