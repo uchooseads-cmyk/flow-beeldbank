@@ -6975,6 +6975,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "hupkes-wijma-houtbewerking-db18e46f3d9c",
+      "filename": "hupkes-wijma-houtbewerking.webp",
+      "media_type": "image",
+      "client": "Hupkes Wijma",
+      "role": null,
+      "sector": "Houtbouw",
+      "source": {
+        "filename": "9-16_-_hupkes_wijma_v2_v1 (720p) (2).mp4",
+        "sha256": "c1de6bfcc9ed33b327a3c1585e79a962b597deaed4c523a1ee98b9d4b45c1a19",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 956
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 432,
+        "seconds": 17.28
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Geconcentreerde vakman bij houtverbinding; duidelijk materiaal en werkcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "actie",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "db18e46f3d9c7e6c883af27129ea373c3121461f01c5802ede37552ac1c467bf",
+      "bytes": 79274,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/db18e46f3d9c7e6c883af27129ea373c3121461f01c5802ede37552ac1c467bf.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:24.374Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
