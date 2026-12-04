@@ -2594,6 +2594,54 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "profextru-zakelijk-portret-clip-77224f536813",
+      "filename": "profextru-zakelijk-portret-clip.mp4",
+      "media_type": "video",
+      "client": "Profextru",
+      "role": null,
+      "sector": "Technische productie / klantservice",
+      "source": {
+        "filename": "ksenia_9x16_v1_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "fe57a40643696d9cc35e63305c5483fa575dc436b3273cad17c63bad63b4c605"
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": 2.8,
+      "source_timestamps": {
+        "start_seconds": 33.6,
+        "end_seconds_exclusive": 36.4,
+        "start_frame": 840,
+        "end_frame_exclusive": 910
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Langzame toenadering en glimlach, herkenbaar zakelijk portret; ondertiteling uitgesneden.",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_montage",
+        "homepage_card",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "77224f536813b863fbac75b654fce0b475927b2e51f95b259518b274f838ee45",
+      "bytes": 336540,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/77224f536813b863fbac75b654fce0b475927b2e51f95b259518b274f838ee45.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:28.290Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
