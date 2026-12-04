@@ -3363,6 +3363,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-2af898ad702f83006490ad3a",
+      "filename": "ts-team.webp",
+      "media_type": "image",
+      "client": "T&S Klimaattechniek",
+      "role": "Projectleider",
+      "sector": "Klimaattechniek",
+      "source": {
+        "filename": "t&s_klimaattechniek_9-16_-_projectleider_v2_v1 (720p).mp4",
+        "sha256": "7d79961e9ca2be6ee824d4f48a0bd3210baf2dfdf92760829ecfdc239f965a2c",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 24,
+        "frame_index": 600
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Twee collega’s in gesprek op technische locatie; informele interactie, brede mix. Crop verwijdert tekst.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "team",
+        "sector_page",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "2af898ad702f83006490ad3a8d9b345a8e9890715c1503cf00ba63c0e2176d7b",
+      "bytes": 56938,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/2af898ad702f83006490ad3a8d9b345a8e9890715c1503cf00ba63c0e2176d7b.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:40.032Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
