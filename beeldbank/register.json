@@ -3905,6 +3905,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-base-projectleider-image-4a16f058cff94a78",
+      "filename": "base-projectleider-inspectie-2556.webp",
+      "media_type": "image",
+      "client": "Base Consultancy",
+      "role": "Senior projectleider",
+      "sector": "Bouwadvies / consultancy",
+      "source": {
+        "filename": "senior_projectleider_def_9x16_v1 (720p).mp4",
+        "sha256": "6e74bf6a53dc238b56241489e099d5bf177e6b63043e4aba187689e882c81f8c",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 25.56,
+        "frame_index": 639
+      },
+      "crop_xywh": null,
+      "quality_notes": "Projectleider voert inspectie uit, filmisch natuurlijk licht.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "4a16f058cff94a78b6f60a2042385fc4c4678246c538704b8dde628b82faaf18",
+      "bytes": 181380,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/4a16f058cff94a78b6f60a2042385fc4c4678246c538704b8dde628b82faaf18.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:27.175Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
