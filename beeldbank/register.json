@@ -5757,6 +5757,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "belisol-portret-a152629bf70d",
+      "filename": "belisol-portret.webp",
+      "media_type": "image",
+      "client": "Belisol",
+      "role": "Kozijnmonteur",
+      "sector": "Bouw/installatie",
+      "source": {
+        "filename": "9-16_-_belisol_den_haag_-_kozijnmonteur_v3_v1 (720p).mp4",
+        "sha256": "71f5402a2964f22910e5a575f31604938895877e86b3c06d2f7c257e70c10b40",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 638,
+        "seconds": 25.52
+      },
+      "crop_xywh": null,
+      "quality_notes": "Scherp, ontspannen blik; origineel kader zonder ondertiteling.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "case",
+        "portret"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a152629bf70d207a9f138898140cb67b0f40c6d7f47b8536ae68dfffc119541e",
+      "bytes": 97836,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a152629bf70d207a9f138898140cb67b0f40c6d7f47b8536ae68dfffc119541e.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:51.721Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
