@@ -2726,6 +2726,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "nooren-stal-actie-clip-cda68fbab1b6",
+      "filename": "nooren-stal-actie-clip.mp4",
+      "media_type": "video",
+      "client": "Nooren",
+      "role": null,
+      "sector": "Agrarische techniek",
+      "source": {
+        "filename": "werken_bij_nooren_-_wervingsfilm_-_v3_1080x1920_v1 (720p).mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "sha256": "ca4da841a784b8c571e7bed82a61b64546921e3504cc3c8efbc53915e7dada0f"
+      },
+      "width": 720,
+      "height": 800,
+      "duration_seconds": 1.04,
+      "source_timestamps": {
+        "start_seconds": 16.44,
+        "end_seconds_exclusive": 17.48,
+        "start_frame": 411,
+        "end_frame_exclusive": 437
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        800
+      ],
+      "quality_notes": "Medewerkers bij koe in stal, korte beweging; ondertiteling uitgesneden, middentonen opgelicht; vooral casemateriaal.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "case",
+        "actie"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "cda68fbab1b67c48319d618990618c10c3329a0949a248868600646fc8261fd9",
+      "bytes": 223865,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/cda68fbab1b67c48319d618990618c10c3329a0949a248868600646fc8261fd9.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:41:40.299Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
