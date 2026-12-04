@@ -6053,6 +6053,46 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "bp-larissa-portret-de0eb7218bfc",
+      "filename": "bp-larissa-portret.webp",
+      "media_type": "image",
+      "client": "BP",
+      "role": "Tankstationmedewerker",
+      "sector": "Retail/tankstation",
+      "source": {
+        "filename": "larissa_story_v1 (720p).mp4",
+        "sha256": "d8894401f5623b6f978b785b043cf77d2dc70add34ad8f0c313bb4eb8f043dd0",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 319,
+        "seconds": 12.76
+      },
+      "crop_xywh": null,
+      "quality_notes": "Buitenportret met natuurlijke glimlach; net vóór tekstoverlay.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "de0eb7218bfcb7bd576c2cc1b9d2f41d4e955f9055c5cbc7f5d8ad9b50c0f2e9",
+      "bytes": 50346,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/de0eb7218bfcb7bd576c2cc1b9d2f41d4e955f9055c5cbc7f5d8ad9b50c0f2e9.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:46:14.847Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
