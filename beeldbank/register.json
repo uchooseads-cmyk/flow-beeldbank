@@ -3946,6 +3946,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-base-werken-bij-image-78d98b2743488190",
+      "filename": "base-werken-bij-portret-3700.webp",
+      "media_type": "image",
+      "client": "Base Consultancy",
+      "role": null,
+      "sector": "Bouwadvies / consultancy",
+      "source": {
+        "filename": "werken_bij_def_9x16_v1 (720p).mp4",
+        "sha256": "64144b6051416b6f345e39cdef519f148efc4dd051f961b92c6fe24e8e949412",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 37,
+        "frame_index": 925
+      },
+      "crop_xywh": null,
+      "quality_notes": "Rustig portret van medewerker in bedrijfsomgeving.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "78d98b2743488190f92e02dfada40677227d5258d6af8b41ccd812ae5e34dee4",
+      "bytes": 73372,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/78d98b2743488190f92e02dfada40677227d5258d6af8b41ccd812ae5e34dee4.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:43:30.103Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
