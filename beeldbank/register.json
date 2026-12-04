@@ -5663,6 +5663,53 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "civil-support-buitenoverleg-ac07a3a5e8f65cd2",
+      "filename": "civil-support-buitenoverleg.webp",
+      "media_type": "image",
+      "client": "Civil Support",
+      "role": null,
+      "sector": "Civiele techniek / openbare ruimte",
+      "source": {
+        "filename": "civil_support_-_1080x1080_-_bas_-_v1_v1 (720p).mp4",
+        "sha256": "1f77cab421bada61e89760a3ae11d20d7a39bfff70f1d962b78a7c79c87be03d",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "duration_seconds": 37,
+        "campaign_role": null
+      },
+      "width": 720,
+      "height": 600,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 18.4,
+        "frame_index_zero_based": 460
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        600
+      ],
+      "quality_notes": "Twee medewerkers overleggen buiten; herkenbare werkcontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website_general",
+        "case_image"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "ac07a3a5e8f65cd2b7530a472deb4624a09c50eb3e8c2240377af6ebc1e8d579",
+      "bytes": 77110,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/ac07a3a5e8f65cd2b7530a472deb4624a09c50eb3e8c2240377af6ebc1e8d579.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:45:45.632Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
