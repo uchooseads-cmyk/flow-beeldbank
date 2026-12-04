@@ -7561,6 +7561,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "as-kwadraat-outdoor-still-0125-f9ffa27a458e",
+      "filename": "as-kwadraat-outdoor-still-0125.webp",
+      "media_type": "image",
+      "client": "AS Kwadraat",
+      "role": null,
+      "sector": null,
+      "source": {
+        "filename": "askwadraat_zeyneb_v1 (720p).mp4",
+        "width": 720,
+        "height": 720,
+        "fps": 25,
+        "sha256": "c2041ef0e9008392c7544267e70ab658888b4ad1c0cc8155a30bf7d36b4725a0"
+      },
+      "width": 720,
+      "height": 480,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 5
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        480
+      ],
+      "quality_notes": "Rustig zijprofiel met moderne architectuur. Onderste beeldzone verwijderd om tekst te vermijden. Veel ruimte boven het hoofd door de tekstcrop.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "general_image_bank",
+        "homepage_card_poster"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "f9ffa27a458ec6f1b4533a494e9f22b76deb8ad2e38a2126a5d4b7df3f545a71",
+      "bytes": 15202,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/f9ffa27a458ec6f1b4533a494e9f22b76deb8ad2e38a2126a5d4b7df3f545a71.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:54:42.568Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
