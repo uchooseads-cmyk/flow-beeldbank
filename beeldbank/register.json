@@ -3319,6 +3319,50 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "campaign-a618fce8ffc75e54933a12f8",
+      "filename": "tcr-wiel-detail.webp",
+      "media_type": "image",
+      "client": "TCR",
+      "role": "Monteur",
+      "sector": "Luchthavenmaterieel",
+      "source": {
+        "filename": "tcr_brain_v2_9x16_v1 (720p).mp4",
+        "sha256": "0ac260149cc416d5d99f74d1e1ac0d115eff18e4839693842c93239927bd3570",
+        "fps": 25
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 4.76,
+        "frame_index": 119
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        900
+      ],
+      "quality_notes": "Herkenbaar detail van gereedschap en wiel; authentiek werk in beeld. Crop verwijdert tekst.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "action_detail",
+        "sector_page",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "a618fce8ffc75e54933a12f8c6a16dc50b1cd589d8851ec3c6e744e6f8a5caf3",
+      "bytes": 74868,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/a618fce8ffc75e54933a12f8c6a16dc50b1cd589d8851ec3c6e744e6f8a5caf3.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:36.547Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
