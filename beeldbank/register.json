@@ -4983,6 +4983,51 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "batch-20261204-hellemans-energieadvies-installatie-fdf48e83e7a0",
+      "filename": "hellemans-energieadvies-installatie.webp",
+      "media_type": "image",
+      "client": "Hellemans Energy Consultancy",
+      "role": null,
+      "sector": "Energieadvies",
+      "source": {
+        "filename": "werken_bij_hellemans_-_(9x16)_v2 (720p).mp4",
+        "sha256": "6d8a435c5b59f21219c2980f07b5c4f1d9354351230584b4a833bafb758cec32",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1080,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame": 25
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        1080
+      ],
+      "quality_notes": "Collega’s bij installatie; concrete technische adviescontext.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "website",
+        "case",
+        "algemene-beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "fdf48e83e7a0b70df2b68f5eb5c83395f67ab1fe730ee44c5ccf5d570a58fcca",
+      "bytes": 107396,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/fdf48e83e7a0b70df2b68f5eb5c83395f67ab1fe730ee44c5ccf5d570a58fcca.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:44:56.911Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
