@@ -1242,5 +1242,444 @@
     ],
     "date": "2026-12-04",
     "historical_inventory_fully_reconciled": false
-  }
+  },
+  "pending_assets": [
+    {
+      "asset_id": "flow-aviaco-video-e6c02eeba540eb00",
+      "filename": "aviaco-techniek-actie-1552.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 3.76,
+      "source_timestamps": {
+        "start_seconds": 15.52,
+        "end_seconds": 19.28,
+        "end_exclusive": true
+      },
+      "quality_notes": "Technische handeling, werkplaats en detail; tekstvrij, zonder audio.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "e6c02eeba540eb00ea872aae475a97f0afe10f0987d212f8c5d345b41120c138",
+      "status": "pending_upload_rights",
+      "bytes": 1284455,
+      "crop_xyxy": null,
+      "relative_path": "clips/aviaco-techniek-actie-1552.mp4"
+    },
+    {
+      "asset_id": "flow-aviaco-video-054a40c4ee23997e",
+      "filename": "aviaco-menselijk-portret-4016.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 3.12,
+      "source_timestamps": {
+        "start_seconds": 40.16,
+        "end_seconds": 43.28,
+        "end_exclusive": true
+      },
+      "quality_notes": "Spontane lach naar direct portret; tekstvrij, zonder audio.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "054a40c4ee23997ea410525db03b7ece18d9cd359da0ee69e65bf5fb6e736b5a",
+      "status": "pending_upload_rights",
+      "bytes": 1057230,
+      "crop_xyxy": null,
+      "relative_path": "clips/aviaco-menselijk-portret-4016.mp4"
+    },
+    {
+      "asset_id": "flow-kabouterhuis-video-53ed2c6b93154f17",
+      "filename": "kabouterhuis-zorg-portret-3724.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.96,
+      "source_timestamps": {
+        "start_seconds": 37.24,
+        "end_seconds": 39.2,
+        "end_exclusive": true
+      },
+      "quality_notes": "Natuurlijke glimlach in gesprek en rustig buitenportret; korte loop.",
+      "homepage_card_score": 8,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "53ed2c6b93154f17610f7cdd64f0d26054f0f9872b19c5458b2f1286ddc7995b",
+      "status": "pending_upload_rights",
+      "bytes": 585351,
+      "crop_xyxy": null,
+      "relative_path": "clips/kabouterhuis-zorg-portret-3724.mp4"
+    },
+    {
+      "asset_id": "flow-base-projectleider-video-3b183cf5767bf690",
+      "filename": "base-projectleider-inspectie-2484.mp4",
+      "media_type": "video",
+      "source": {
+        "filename": "senior_projectleider_def_9x16_v1 (720p).mp4",
+        "sha256": "6e74bf6a53dc238b56241489e099d5bf177e6b63043e4aba187689e882c81f8c",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Base Consultancy",
+      "role": "Senior projectleider",
+      "sector": "Bouwadvies / consultancy",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 1.4,
+      "source_timestamps": {
+        "start_seconds": 24.84,
+        "end_seconds": 26.24,
+        "end_exclusive": true
+      },
+      "quality_notes": "Projectleider inspecteert vloer op locatie; korte continue handeling.",
+      "homepage_card_score": 7,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "3b183cf5767bf690ae38b4fd738673a6727e6a01ae864bd4ea7511dad753b65e",
+      "status": "pending_upload_rights",
+      "bytes": 484488,
+      "crop_xyxy": null,
+      "relative_path": "clips/base-projectleider-inspectie-2484.mp4"
+    },
+    {
+      "asset_id": "flow-aviaco-image-55a1d61bf00ec9ae",
+      "filename": "aviaco-werkbank-1620.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 16.2,
+        "frame_index": 405
+      },
+      "quality_notes": "Authentieke technische actie, handen en gezicht zichtbaar.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "55a1d61bf00ec9ae11b07f81d91d7ae1c85ebb51882b39f3ebe4d0319e8f87d7",
+      "status": "pending_upload_rights",
+      "bytes": 161284,
+      "crop_xyxy": null,
+      "relative_path": "stills/aviaco-werkbank-1620.webp"
+    },
+    {
+      "asset_id": "flow-aviaco-image-12fe35ca570aa89d",
+      "filename": "aviaco-lassen-2412.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 24.12,
+        "frame_index": 603
+      },
+      "quality_notes": "Licht en vonken, technische context.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "12fe35ca570aa89d3594745939bc3f514312bafb9eb79d8f5541eb8c6508b100",
+      "status": "pending_upload_rights",
+      "bytes": 96800,
+      "crop_xyxy": null,
+      "relative_path": "stills/aviaco-lassen-2412.webp"
+    },
+    {
+      "asset_id": "flow-aviaco-image-4498e29684124086",
+      "filename": "aviaco-portret-4264.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 42.64,
+        "frame_index": 1066
+      },
+      "quality_notes": "Ontspannen glimlach, sterke compositie met werkplaats.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "4498e29684124086507517aa07642c0e85b54cfe0fa78dcd308da7a95d9f048d",
+      "status": "pending_upload_rights",
+      "bytes": 130204,
+      "crop_xyxy": null,
+      "relative_path": "stills/aviaco-portret-4264.webp"
+    },
+    {
+      "asset_id": "flow-aviaco-image-7c0d0eb47316aa86",
+      "filename": "aviaco-bewerking-2860.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 28.6,
+        "frame_index": 715
+      },
+      "quality_notes": "Tweede technicus in actie; werkplaats en gereedschap.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "7c0d0eb47316aa86c439f0fd84f3ffc22bbd9291f81d18c5b0ad0720f06385d8",
+      "status": "pending_upload_rights",
+      "bytes": 147706,
+      "crop_xyxy": null,
+      "relative_path": "stills/aviaco-bewerking-2860.webp"
+    },
+    {
+      "asset_id": "flow-kabouterhuis-image-c7265fd2dfa9ca94",
+      "filename": "kabouterhuis-buitenportret-3784.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 37.84,
+        "frame_index": 946
+      },
+      "quality_notes": "Ontspannen glimlach tijdens gesprek.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "c7265fd2dfa9ca94ed979c1ef552e0d5a0aa17da1290b83b7343d4a11147a989",
+      "status": "pending_upload_rights",
+      "bytes": 96638,
+      "crop_xyxy": null,
+      "relative_path": "stills/kabouterhuis-buitenportret-3784.webp"
+    },
+    {
+      "asset_id": "flow-kabouterhuis-image-3217b5648da4adec",
+      "filename": "kabouterhuis-teamoverleg-3340.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "9-16_-_'t_kabouterhuis_-_gz_psycholoog_jonge_kind_v2_v1 (720p).mp4",
+        "sha256": "9f6723f92c0493d8921365db09f1b12bf4b980c7e7045a7550870468dbeeb844",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "'t Kabouterhuis",
+      "role": "GZ-psycholoog jonge kind",
+      "sector": "Geestelijke gezondheidszorg",
+      "width": 720,
+      "height": 960,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 33.4,
+        "frame_index": 835
+      },
+      "quality_notes": "Twee collega's in overleg; uitsnede zonder ondertitels.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "3217b5648da4adec846ec91a8cd690a1dac47ac6bc337671f621cfb274217827",
+      "status": "pending_upload_rights",
+      "bytes": 90732,
+      "crop_xyxy": [
+        0,
+        0,
+        720,
+        960
+      ],
+      "relative_path": "stills/kabouterhuis-teamoverleg-3340.webp"
+    },
+    {
+      "asset_id": "flow-base-projectleider-image-4a16f058cff94a78",
+      "filename": "base-projectleider-inspectie-2556.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "senior_projectleider_def_9x16_v1 (720p).mp4",
+        "sha256": "6e74bf6a53dc238b56241489e099d5bf177e6b63043e4aba187689e882c81f8c",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Base Consultancy",
+      "role": "Senior projectleider",
+      "sector": "Bouwadvies / consultancy",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 25.56,
+        "frame_index": 639
+      },
+      "quality_notes": "Projectleider voert inspectie uit, filmisch natuurlijk licht.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "4a16f058cff94a78b6f60a2042385fc4c4678246c538704b8dde628b82faaf18",
+      "status": "pending_upload_rights",
+      "bytes": 181380,
+      "crop_xyxy": null,
+      "relative_path": "stills/base-projectleider-inspectie-2556.webp"
+    },
+    {
+      "asset_id": "flow-base-werken-bij-image-78d98b2743488190",
+      "filename": "base-werken-bij-portret-3700.webp",
+      "media_type": "image",
+      "source": {
+        "filename": "werken_bij_def_9x16_v1 (720p).mp4",
+        "sha256": "64144b6051416b6f345e39cdef519f148efc4dd051f961b92c6fe24e8e949412",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "client": "Base Consultancy",
+      "role": null,
+      "sector": "Bouwadvies / consultancy",
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_seconds": 37,
+        "frame_index": 925
+      },
+      "quality_notes": "Rustig portret van medewerker in bedrijfsomgeving.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "beeldbank",
+        "poster",
+        "website"
+      ],
+      "rights_status": "unverified",
+      "blob_url": null,
+      "sha256": "78d98b2743488190f92e02dfada40677227d5258d6af8b41ccd812ae5e34dee4",
+      "status": "pending_upload_rights",
+      "bytes": 73372,
+      "crop_xyxy": null,
+      "relative_path": "stills/base-werken-bij-portret-3700.webp"
+    }
+  ]
 }
