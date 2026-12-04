@@ -3490,6 +3490,47 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "flow-aviaco-video-e6c02eeba540eb00",
+      "filename": "aviaco-techniek-actie-1552.mp4",
+      "media_type": "video",
+      "client": "Aviaco",
+      "role": null,
+      "sector": "Luchtvaartondersteuning / techniek",
+      "source": {
+        "filename": "9-16_-_aviaco_-_werken_bij_v2_v1 (720p).mp4",
+        "sha256": "aca0b53ea5c138f1bd125f0201483421e4102d4d38e8723cfaa35e167556471f",
+        "width": 720,
+        "height": 1280,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 1280,
+      "duration_seconds": 3.76,
+      "source_timestamps": {
+        "start_seconds": 15.52,
+        "end_seconds": 19.28,
+        "end_exclusive": true
+      },
+      "crop_xywh": null,
+      "quality_notes": "Zichtbare technische handeling, werkplaats en detail; drie natuurlijke cuts.",
+      "homepage_card_score": 9,
+      "suggested_uses": [
+        "homepage_videocard",
+        "beeldbank"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "e6c02eeba540eb00ea872aae475a97f0afe10f0987d212f8c5d345b41120c138",
+      "bytes": 1284455,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/e6c02eeba540eb00ea872aae475a97f0afe10f0987d212f8c5d345b41120c138.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:42:51.489Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
