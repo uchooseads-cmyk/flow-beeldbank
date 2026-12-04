@@ -1273,6 +1273,44 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "customs-office-smile-1116-5763053d4ff3",
+      "filename": "customs-office-smile-1116.mp4",
+      "media_type": "video",
+      "client": "Customs Support",
+      "role": "Douanedeclarant",
+      "sector": "Logistiek en douane",
+      "source": {
+        "filename": "4-5_-_optie_1_-_customs_support_-_script_blijf_niet_achter_v2_v1 (720p).mp4",
+        "width": 720,
+        "height": 900,
+        "fps": 25
+      },
+      "width": 720,
+      "height": 900,
+      "duration_seconds": 2.2,
+      "source_timestamps": {
+        "start_seconds": 44.64,
+        "end_seconds_exclusive": 46.84
+      },
+      "crop_xywh": null,
+      "quality_notes": "Natuurlijke glimlach in kantoor, subtiele camerabeweging; geen ondertiteling",
+      "homepage_card_score": 8.5,
+      "suggested_uses": [
+        "homepage_card"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "5763053d4ff3f56dfc772af4c761b0925946ecec638ab82ab50882c5a05d99f2",
+      "bytes": 368495,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/clips/5763053d4ff3f56dfc772af4c761b0925946ecec638ab82ab50882c5a05d99f2.mp4",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:34:26.479Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
