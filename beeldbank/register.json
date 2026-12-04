@@ -6883,6 +6883,52 @@
         "bytes": true,
         "method": "download_hash"
       }
+    },
+    {
+      "asset_id": "innova-ggz-psychiater-0b2b6dd4d077",
+      "filename": "innova-ggz-psychiater.webp",
+      "media_type": "image",
+      "client": "Innova GGZ",
+      "role": "Psychiater",
+      "sector": "GGZ",
+      "source": {
+        "filename": "innova_video-2_9x16_v1 (720p).mp4",
+        "sha256": "4c75040ed980d81675b2911507206ba34609185d71522371b3447a44b51862f8",
+        "width": 720,
+        "height": 1280,
+        "fps": 25,
+        "frame_count": 864
+      },
+      "width": 720,
+      "height": 940,
+      "duration_seconds": null,
+      "source_timestamps": {
+        "frame_index": 690,
+        "seconds": 27.6
+      },
+      "crop_xywh": [
+        0,
+        0,
+        720,
+        940
+      ],
+      "quality_notes": "Rustig zittend portret van psychiater; neutrale professionele setting.",
+      "homepage_card_score": null,
+      "suggested_uses": [
+        "portret",
+        "case"
+      ],
+      "rights_status": "user_confirmed_for_flow_website",
+      "sha256": "0b2b6dd4d077320514ec6f23b10ce924902a2cfd4b98063a1f0ac62c5545a03e",
+      "bytes": 71248,
+      "blob_url": "https://cpaykzqcn56bqprk.public.blob.vercel-storage.com/stills/0b2b6dd4d077320514ec6f23b10ce924902a2cfd4b98063a1f0ac62c5545a03e.webp",
+      "status": "uploaded_verified",
+      "verified_at": "2026-12-04T21:47:18.079Z",
+      "verification": {
+        "sha256": true,
+        "bytes": true,
+        "method": "download_hash"
+      }
     }
   ],
   "migration": {
