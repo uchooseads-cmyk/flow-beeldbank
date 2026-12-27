@@ -12313,5 +12313,94 @@
         }
       ]
     }
+  ],
+  "external_stock_assets": [
+    {
+      "asset_id": "flow-business-consultant-stock-mixkit-309",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "01-Bellende-man-309.mp4",
+      "description": "Bellende man",
+      "width": 1920,
+      "height": 1080,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/man-in-suit-making-a-phone-call-outside-309/",
+        "filename": "309-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/309/309-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 1.32,
+        "end_seconds": 3
+      },
+      "duration_seconds": 27.069,
+      "sha256": "448c4716db85a1652c523ff5f1ade29dbf0c96667fdc2dd4165b4f26591df520",
+      "bytes": 85604155,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock.zip"
+    },
+    {
+      "asset_id": "flow-business-consultant-stock-mixkit-42628",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "02-Bellende-vrouw-42628.mp4",
+      "description": "Bellende vrouw",
+      "width": 1920,
+      "height": 1080,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/business-woman-on-call-while-working-42628/",
+        "filename": "42628-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/42628/42628-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 0.12,
+        "end_seconds": 1.76
+      },
+      "duration_seconds": 10.511,
+      "sha256": "a0efd27b89633484e27e1c38e24b2407b4d206ddd24c8e97c303adfab9c24907",
+      "bytes": 34612695,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock.zip"
+    },
+    {
+      "asset_id": "flow-business-consultant-stock-mixkit-256",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "03-Vrouw-uit-lift-256.mp4",
+      "description": "Vrouw uit lift",
+      "width": 1920,
+      "height": 1080,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/woman-exits-an-elevator-256/",
+        "filename": "256-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/256/256-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 3.25,
+        "end_seconds": 5.45
+      },
+      "duration_seconds": 39.706,
+      "sha256": "456081c20367be585bfd9aa8256a7fa2f724710522116869e2020c9ddb769026",
+      "bytes": 119646708,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock.zip"
+    }
   ]
 }
