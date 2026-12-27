@@ -12316,6 +12316,103 @@
   ],
   "external_stock_assets": [
     {
+      "asset_id": "flow-business-consultant-stock-mixkit-40701",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "B1-Wolkenkrabber-vanaf-straat-40701.mp4",
+      "description": "Wolkenkrabber vanaf straat",
+      "width": 1080,
+      "height": 1920,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/skyscraper-in-the-city-seen-when-walking-the-street-40701/",
+        "filename": "40701-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/40701/40701-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 0.5,
+        "end_seconds": 5.94
+      },
+      "duration_seconds": 10.135,
+      "sha256": "d1d3e2ddb3b5e3b746bd420157e59fbc5fac66c667717b47c12a9c3e4dafe042",
+      "bytes": 34632451,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock-Broll.zip",
+      "selection": "FLOW Stockmix V4 B1",
+      "speed_multiplier": 4,
+      "crop_center_x_fraction": 0.5
+    },
+    {
+      "asset_id": "flow-business-consultant-stock-mixkit-914",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "B4-Vol-kantoor-in-beweging-914.mp4",
+      "description": "Vol kantoor in beweging",
+      "width": 1920,
+      "height": 1080,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/open-office-space-914/",
+        "filename": "914-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/914/914-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 0.4,
+        "end_seconds": 9.52
+      },
+      "duration_seconds": 20.646,
+      "sha256": "c85a6b27feb04779b9c20a67ac70447689f9b9abf3da9dbbc55a7ba6cf0847f3",
+      "bytes": 61764156,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock-Broll.zip",
+      "selection": "FLOW Stockmix V4 B4",
+      "speed_multiplier": 6,
+      "crop_center_x_fraction": 0.51,
+      "edit_note": "Voorkeur bij de zin “Wij veranderen hoe Nederland aan personeel komt.”"
+    },
+    {
+      "asset_id": "flow-business-consultant-stock-mixkit-49845",
+      "collection": "FLOW business consultant stock",
+      "client": "FLOW",
+      "role": "Business Consultant",
+      "media_type": "video",
+      "filename": "B5-Skyline-bij-avondlicht-49845.mp4",
+      "description": "Skyline bij avondlicht",
+      "width": 1920,
+      "height": 1080,
+      "source": {
+        "provider": "Mixkit",
+        "url": "https://mixkit.co/free-stock-video/aerial-view-of-the-glass-corporate-buildings-of-a-big-49845/",
+        "filename": "49845-1080.mp4",
+        "download_url": "https://assets.mixkit.co/videos/49845/49845-1080.mp4"
+      },
+      "source_timestamps": {
+        "start_seconds": 1.5,
+        "end_seconds": 11.1
+      },
+      "duration_seconds": 20.896,
+      "sha256": "68cb7cfbfe657bcf33dd48cbd56db34193df38146aeabc5e04b71256bdc54223",
+      "bytes": 73111820,
+      "rights_status": "Mixkit Stock Video Free License",
+      "license_url": "https://mixkit.co/license/modal/videoFree/",
+      "storage": "external_stock",
+      "blob_url": null,
+      "private_archive": "FLOW-Business-Consultant-Stock-Broll.zip",
+      "selection": "FLOW Stockmix V4 B5",
+      "speed_multiplier": 6,
+      "crop_center_x_fraction": 0.535
+    },
+    {
       "asset_id": "flow-business-consultant-stock-mixkit-309",
       "collection": "FLOW business consultant stock",
       "client": "FLOW",
